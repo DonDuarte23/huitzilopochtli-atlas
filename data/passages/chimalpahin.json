@@ -1,0 +1,2003 @@
+[
+ {
+  "id": "M01",
+  "source": "chimalpahin",
+  "work": "Memorial breve",
+  "part": "Memorial breve",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 20v",
+  "page": "pp. 18–19",
+  "locator": "Memorial breve, pp. 18–19, fol. 20v; year entry: 1 técpatl, 1064",
+  "title": "Huitziltzin, called Huitzilopochtli because he is left-handed",
+  "tags": [
+   "man",
+   "epith",
+   "carry"
+  ],
+  "themes": [
+   "Man and god (euhemerism)",
+   "Names and epithets",
+   "Teomama, image and bundle"
+  ],
+  "episode": [
+   "Aztlan and the departure",
+   "Teomamaque, bundle and carried god",
+   "The god's name and the name Mexica",
+   "Euhemerism and colonial polemic"
+  ],
+  "text_nahuatl": "auh yn huey tlamacazqui Teopixqui yn oquihualmama yhuan yn oquihualtlacanotztia diablo tetzauhteotl ytoca huitziltzin. ynin ça tepan ohtlipan oquitocayotique huitzilopochtli ypampa opochmaye catca",
+  "text_spanish": "Y el gran tlamacazqui teopixqui que lo trajo a cuestas y al que vino hablando como persona el diablo Tetzauhtéotl, el de nombre Huitziltzin, fue a quien, finalmente, por el camino le dieron el nombre de Huitzilopochtli por razón de que era zurdo.",
+  "summary_en": "Opening of the account of the departure from Aztlan. The text names the god who brought the mexitin Tetzauhteotl and separates him from the great priest who carried him and to whom he spoke in human form, Huitziltzin. On the road this priest is given the name Huitzilopochtli because he is left-handed. The next lines add that he also led the mexitin like a ruler.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Memorial breve acerca de la fundación de la ciudad de Culhuacan, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1991), 18–19, fol. 20v.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/memorial/04_02_memorial_breve.pdf#page=19",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/memorial/04_02_memorial_breve.pdf#page=19"
+  ],
+  "images": [],
+  "related": [
+   "M12",
+   "S09",
+   "M02"
+  ],
+  "page_fields": {
+   "b": "mem",
+   "y": "1 técpatl, 1064",
+   "np": "18",
+   "sp": "19",
+   "pp": "18–19",
+   "fol": "20v",
+   "up": "18"
+  },
+  "source_date_in_text": "1 técpatl, 1064"
+ },
+ {
+  "id": "M02",
+  "source": "chimalpahin",
+  "work": "Memorial breve",
+  "part": "Memorial breve",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fols. 22r–22v",
+  "page": "pp. 22–23",
+  "locator": "Memorial breve, pp. 22–23, fols. 22r–22v; year entry: 1 técpatl, 1064",
+  "title": "The teomama Huitziltzin at the lakeshore",
+  "tags": [
+   "man",
+   "migr",
+   "voice"
+  ],
+  "themes": [
+   "Man and god (euhemerism)",
+   "Aztlan and migration",
+   "Speeches and commands"
+  ],
+  "episode": [
+   "Aztlan and the departure",
+   "Migration",
+   "Teomamaque, bundle and carried god"
+  ],
+  "text_nahuatl": "niman ic oncan quihto yn Teomama tlamacazqui huitziltzin. tocnihuane nopilhuane quimilhui [22v] yn Mexica ma ye yc otihuallaque ma ye yc otihualquizque yn tochan aztlan auh quitlacamatque yn Mexica in huey teopixqui huitziltzin",
+  "text_spanish": "de inmediato dijo el teomama tlamacazqui Huitziltzin: —¡Amigos, hijos míos! —dijo a los mexica— ya con esto llegamos, ya con esto logramos salir de nuestro territorio en Aztlan. Y los mexica obedecieron al gran teopixqui Huitziltzin.",
+  "summary_en": "The teomama tlamacazqui Huitziltzin tells the Mexica that they have now left their land, Aztlan. They obey him and settle on the shore, where they fish. The editor notes that Tezozómoc's Crónica mexicáyotl has the same story with Mexi Chalchiuhtlatonac as the speaker.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Memorial breve acerca de la fundación de la ciudad de Culhuacan, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1991), 22–23, fols. 22r–22v.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/memorial/04_02_memorial_breve.pdf#page=23",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/memorial/04_02_memorial_breve.pdf#page=23"
+  ],
+  "images": [],
+  "related": [
+   "M01",
+   "M03"
+  ],
+  "page_fields": {
+   "b": "mem",
+   "y": "1 técpatl, 1064",
+   "np": "22",
+   "sp": "23",
+   "pp": "22–23",
+   "fol": "22r–22v",
+   "up": "22"
+  },
+  "source_date_in_text": "1 técpatl, 1064"
+ },
+ {
+  "id": "M03",
+  "source": "chimalpahin",
+  "work": "Memorial breve",
+  "part": "Memorial breve",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 23v",
+  "page": "pp. 24–25",
+  "locator": "Memorial breve, pp. 24–25, fol. 23v; year entry: 1 técpatl, 1064",
+  "title": "Second version: the bird's call and six commandments",
+  "tags": [
+   "man",
+   "voice",
+   "migr"
+  ],
+  "themes": [
+   "Man and god (euhemerism)",
+   "Speeches and commands",
+   "Aztlan and migration"
+  ],
+  "episode": [
+   "Aztlan and the departure",
+   "Migration"
+  ],
+  "text_nahuatl": "ynin quitzallito Eilhuitl huel yehuatl yn teopixcatlahtohuani tlamacazqui yn itoca huitziltzin ynic yehuatl hualcuauhtlahtotiaz hualteyacanaz.",
+  "text_spanish": "Esto le fue a gritar por tres días al mismo que manda como teopixqui, al tlamacazqui de nombre Huitziltzin, para que venga ordenando rústicamente y guíe a la gente para acá.",
+  "summary_en": "A second version of the departure. For three days a bird calls to the mexitin at dawn, addressing the tlamacazqui Huitziltzin, who is to lead them. Because the devil Tetzauhteotl yaotequihua speaks to him in human form, he receives six commandments, which he is to carry out and teach. The seven calpolli then leave Aztlan behind him.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Memorial breve acerca de la fundación de la ciudad de Culhuacan, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1991), 24–25, fol. 23v.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/memorial/04_02_memorial_breve.pdf#page=25",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/memorial/04_02_memorial_breve.pdf#page=25"
+  ],
+  "images": [],
+  "related": [
+   "M02",
+   "M04"
+  ],
+  "page_fields": {
+   "b": "mem",
+   "y": "1 técpatl, 1064",
+   "np": "24",
+   "sp": "25",
+   "pp": "24–25",
+   "fol": "23v",
+   "up": "24"
+  },
+  "source_date_in_text": "1 técpatl, 1064"
+ },
+ {
+  "id": "M04",
+  "source": "chimalpahin",
+  "work": "Memorial breve",
+  "part": "Memorial breve",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 28r",
+  "page": "pp. 24–25",
+  "locator": "Memorial breve, pp. 24–25, fol. 28r; year entry: 1 técpatl, 1064",
+  "title": "Huitzilopochtli 107 years old at the departure",
+  "tags": [
+   "man"
+  ],
+  "themes": [
+   "Man and god (euhemerism)"
+  ],
+  "episode": [
+   "Aztlan and the departure",
+   "Euhemerism and colonial polemic"
+  ],
+  "text_nahuatl": "in ihcuac yn ompa hualehuaque aztlan yn huitzilopochtli ye iuh nepa macuilpohualli ipan chiconxivitl nemi tlalticpac.",
+  "text_spanish": "Para cuando vinieron a partir de allá de Aztlan, Huitzilopochtli tenía ciento siete años de vivir en la tierra.",
+  "summary_en": "A single sentence: when they left Aztlan, Huitzilopochtli had lived 107 years on earth. The editor's note dates his supposed birth to 11 calli, 957, and refers to the 1285 entry, where the note adds up a lifespan of 160 years.",
+  "named_or_inferred": "named",
+  "check_note": "In the edition this sentence follows the folio marker [28r] and is printed in italics. Check the edition's apparatus for where it stands in the manuscript before citing the folio.",
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Memorial breve acerca de la fundación de la ciudad de Culhuacan, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1991), 24–25, fol. 28r.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/memorial/04_02_memorial_breve.pdf#page=25",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/memorial/04_02_memorial_breve.pdf#page=25"
+  ],
+  "images": [],
+  "related": [
+   "M12",
+   "S09"
+  ],
+  "page_fields": {
+   "b": "mem",
+   "y": "1 técpatl, 1064",
+   "np": "24",
+   "sp": "25",
+   "pp": "24–25",
+   "fol": "28r",
+   "up": "24"
+  },
+  "source_date_in_text": "1 técpatl, 1064"
+ },
+ {
+  "id": "M05",
+  "source": "chimalpahin",
+  "work": "Memorial breve",
+  "part": "Memorial breve",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 31r",
+  "page": "pp. 32–33",
+  "locator": "Memorial breve, pp. 32–33, fol. 31r; year entry: 1 técpatl, 1064",
+  "title": "\"Land of others\": the great tlacatecolotl speaks to Huitzilopochtli",
+  "tags": [
+   "man",
+   "voice",
+   "migr"
+  ],
+  "themes": [
+   "Man and god (euhemerism)",
+   "Speeches and commands",
+   "Aztlan and migration"
+  ],
+  "episode": [
+   "Aztlan and the departure",
+   "Migration"
+  ],
+  "text_nahuatl": "Auh in yehuatl yn huey tlacatecolotl niman quimottiti ynic oquitlacanotz yn huitzilopochtlacatecolopixqui tlaciuhqui ytetlaecolticauh quilhui nomacehuale huitzitle ca huel nelli ca cenca tinechtlaocoltia … ca tetlalpan ca ye nohuian onohuac ca aocmo cana cactimani",
+  "text_spanish": "Y éste, el gran tlacatecólotl, enseguida se mostró al hablarle como persona a Huitzilopochtli, guardián del tlacatecólotl, el tlaciuhqui, servidor suyo; le dijo: —¡Macehual mío, Huitzilin! Verdaderamente es mucha pena la que me causas … es ciertamente tierra de otros, que por todas partes está poblada, que en ninguna parte está deshabitada.",
+  "summary_en": "The oppressed mexitin pray to their god to save them and give them land. The great tlacatecolotl shows himself in human form to Huitzilopochtli, 'guardian of the tlacatecolotl', and calls him 'my macehual, Huitzilin'. He promises a place like Aztlan, with a great lake, but says it is land belonging to others and that only later generations will reach it. The manuscript's forms huitzilopochtlacatecolopixqui and huitzitle are kept as printed; the editor's notes read them as huitzilopochtli tlacatecolopixqui and Huitzille.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Memorial breve acerca de la fundación de la ciudad de Culhuacan, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1991), 32–33, fol. 31r.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/memorial/04_02_memorial_breve.pdf#page=33",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/memorial/04_02_memorial_breve.pdf#page=33"
+  ],
+  "images": [],
+  "related": [
+   "M06",
+   "T03"
+  ],
+  "page_fields": {
+   "b": "mem",
+   "y": "1 técpatl, 1064",
+   "np": "32",
+   "sp": "33",
+   "pp": "32–33",
+   "fol": "31r",
+   "up": "32"
+  },
+  "source_date_in_text": "1 técpatl, 1064"
+ },
+ {
+  "id": "M06",
+  "source": "chimalpahin",
+  "work": "Memorial breve",
+  "part": "Memorial breve",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 31v",
+  "page": "pp. 32–35",
+  "locator": "Memorial breve, pp. 32–35, fol. 31v; year entry: 1 técpatl, 1064",
+  "title": "The tlamacazqui Huitzilopochtli leads them out",
+  "tags": [
+   "man",
+   "migr",
+   "carry"
+  ],
+  "themes": [
+   "Man and god (euhemerism)",
+   "Aztlan and migration",
+   "Teomama, image and bundle"
+  ],
+  "episode": [
+   "Aztlan and the departure",
+   "Migration",
+   "Teomamaque, bundle and carried god"
+  ],
+  "text_nahuatl": "Auh ye niman oquinhualquixti yn huitzilopochtli tlamacazqui yn Mexitin azteca yn aztlan. … çan huel yehuatl yn teyacanqui yn ohualcuauhtlahtotia tlamacazqui huitzilopochtli yn oquihualnotztia diablo.",
+  "text_spanish": "Y con esto, enseguida el tlamacazqui Huitzilopochtli hizo salir a los mexitin azteca de Aztlan … Sólo el mismo que guió a la gente, el que vino hablando rústicamente, el tlamacazqui Huitzilopochtli, vino hablando con el diablo.",
+  "summary_en": "The tlamacazqui Huitzilopochtli brings the mexitin azteca out of Aztlan by canoe to Chicomoztoc. In the same passage it is the devil Tetzauhteotl yaotequihua who brings them out. Two pages later the text repeats that Huitzilopochtli, the guide, came speaking with the devil.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Memorial breve acerca de la fundación de la ciudad de Culhuacan, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1991), 32–35, fol. 31v.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/memorial/04_02_memorial_breve.pdf#page=33",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/memorial/04_02_memorial_breve.pdf#page=33"
+  ],
+  "images": [],
+  "related": [
+   "M05",
+   "M07"
+  ],
+  "page_fields": {
+   "b": "mem",
+   "y": "1 técpatl, 1064",
+   "np": "32, 34",
+   "sp": "33, 35",
+   "pp": "32–35",
+   "fol": "31v",
+   "up": "32"
+  },
+  "source_date_in_text": "1 técpatl, 1064"
+ },
+ {
+  "id": "M07",
+  "source": "chimalpahin",
+  "work": "Memorial breve",
+  "part": "Memorial breve",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 24v",
+  "page": "pp. 36–37",
+  "locator": "Memorial breve, pp. 36–37, fol. 24v; year entry: 2 ácatl, 1091",
+  "title": "First binding of the years",
+  "tags": [
+   "man",
+   "migr"
+  ],
+  "themes": [
+   "Man and god (euhemerism)",
+   "Aztlan and migration"
+  ],
+  "episode": [
+   "Migration"
+  ],
+  "text_nahuatl": "yece huel ipan in yn omoteneuh xihuitl ynic ceppa quilpique ypan yn inteyacancauh yn incuauhtlahtocauh tlamacazqui huitzilopuchtli ynteopixcatlahtocauh hualmochiuhtia ahnoço mochiuhtihuitz.",
+  "text_spanish": "precisamente en este año mencionado fue la primera vez que los ataron, en tiempos de su guía, de quien los manda rústicamente, del tlamacazqui Huitzilopuchtli que vino, o acaso viene, constituyéndose en quien los manda como teopixqui.",
+  "summary_en": "The first binding of the years: at Acahualtzinco near San Juan del Río, or, according to other old Mexica, at Teoculhuacan. Either way it falls in the time of their guide, the tlamacazqui Huitzilopuchtli, who led them as a priest-ruler.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Memorial breve acerca de la fundación de la ciudad de Culhuacan, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1991), 36–37, fol. 24v.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/memorial/04_02_memorial_breve.pdf#page=37",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/memorial/04_02_memorial_breve.pdf#page=37"
+  ],
+  "images": [],
+  "related": [
+   "M06",
+   "M09"
+  ],
+  "page_fields": {
+   "b": "mem",
+   "y": "2 ácatl, 1091",
+   "np": "36",
+   "sp": "37",
+   "pp": "36–37",
+   "fol": "24v",
+   "up": "36"
+  },
+  "source_date_in_text": "2 ácatl, 1091"
+ },
+ {
+  "id": "M08",
+  "source": "chimalpahin",
+  "work": "Memorial breve",
+  "part": "Memorial breve",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 35r",
+  "page": "pp. 56–57",
+  "locator": "Memorial breve, pp. 56–57, fol. 35r; year entry: 1209",
+  "title": "Retrospect in the 1209 entry: \"when Huitzilopochtli brought them\"",
+  "tags": [
+   "migr"
+  ],
+  "themes": [
+   "Aztlan and migration"
+  ],
+  "episode": [
+   "Aztlan and the departure",
+   "Migration"
+  ],
+  "text_nahuatl": "yn ipan ce tecpatl xihuitl yn huehuetque azteca Mexica Teochichimeca ynic ompa quinhualquixti huitzilopochtli",
+  "text_spanish": "en el año 1 técpatl [1064], los antiguos azteca mexica teochichimeca, cuando de allí los trajo Huitzilopochtli",
+  "summary_en": "A retrospective count in the 1209 entry: 146 years have passed since the ancient Mexica left Aztlan Chicomoztoc in 1 técpatl [1064], 'when Huitzilopochtli brought them'. The bracketed year is the editor's.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Memorial breve acerca de la fundación de la ciudad de Culhuacan, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1991), 56–57, fol. 35r.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/memorial/04_02_memorial_breve.pdf#page=57",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/memorial/04_02_memorial_breve.pdf#page=57"
+  ],
+  "images": [],
+  "related": [
+   "C01",
+   "M06"
+  ],
+  "page_fields": {
+   "b": "mem",
+   "y": "1209",
+   "np": "56",
+   "sp": "57",
+   "pp": "56–57",
+   "fol": "35r",
+   "up": "56"
+  },
+  "source_date_in_text": "1209"
+ },
+ {
+  "id": "M09",
+  "source": "chimalpahin",
+  "work": "Memorial breve",
+  "part": "Memorial breve",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 52r",
+  "page": "pp. 84–85",
+  "locator": "Memorial breve, pp. 84–85, fol. 52r; year entry: 2 ácatl, 1247",
+  "title": "Tecpatzin, Huitzilopochtli's fellow guide",
+  "tags": [
+   "man",
+   "migr"
+  ],
+  "themes": [
+   "Man and god (euhemerism)",
+   "Aztlan and migration"
+  ],
+  "episode": [
+   "Migration"
+  ],
+  "text_nahuatl": "yn inehuana Tlamacazqui huitzillopuchtli ompa aztlan chicomoztoc quinhualquixtique Mexica.",
+  "text_spanish": "uno de los dos guías de los mexica que, juntamente con el tlamacazqui Huitzilopuchtli, de allá de Aztlan Chicomóztoc vinieron a sacar a los mexica.",
+  "summary_en": "Tecpayocan takes its name from Tecpatzin, who dies there. He was one of the two guides who, together with the tlamacazqui Huitzilopuchtli, brought the Mexica out of Aztlan Chicomoztoc.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Memorial breve acerca de la fundación de la ciudad de Culhuacan, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1991), 84–85, fol. 52r.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/memorial/04_02_memorial_breve.pdf#page=85",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/memorial/04_02_memorial_breve.pdf#page=85"
+  ],
+  "images": [],
+  "related": [
+   "M07",
+   "M01"
+  ],
+  "page_fields": {
+   "b": "mem",
+   "y": "2 ácatl, 1247",
+   "np": "84",
+   "sp": "85",
+   "pp": "84–85",
+   "fol": "52r",
+   "up": "84"
+  },
+  "source_date_in_text": "2 ácatl, 1247"
+ },
+ {
+  "id": "M10",
+  "source": "chimalpahin",
+  "work": "Memorial breve",
+  "part": "Memorial breve",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fols. 58r–58v",
+  "page": "pp. 128–29",
+  "locator": "Memorial breve, pp. 128–29, fols. 58r–58v; year entry: 9 técpatl, 1280",
+  "title": "The teomama Cuauhtlequetzqui reaches Chapultepec",
+  "tags": [
+   "carry",
+   "man"
+  ],
+  "themes": [
+   "Teomama, image and bundle",
+   "Man and god (euhemerism)"
+  ],
+  "episode": [
+   "Coatepec as a migration station",
+   "Migration",
+   "Teomamaque, bundle and carried god",
+   "Chapultepec"
+  ],
+  "text_nahuatl": "oc no tehuan oncann acico yn yn tlamacazqui Teomama Cuauhtlequetzqui [58v] yn ihcuac yn o yuh ye nepa chicuepohualxihuitl ipan macuilxihuitl oncan callaquico yn cohuatepec ynahuac Tullan.",
+  "text_spanish": "Además, en compañía de la gente vino llegando el tlamacazqui teomama Cuauhtlequetzqui. Fue entonces a los ciento sesenta y cinco años de haberse venido a meter a Cohuatépec, en las inmediaciones de Tullan,",
+  "summary_en": "With the Mexica at Chapultepec comes the tlamacazqui teomama Cuauhtlequetzqui. The passage counts back 165 years to their entry into Cohuatepec near Tullan in 1 técpatl [1116], when he took up his office. Huitzilopochtli is not named here; the link is the teomama office, which the 1285 entry ties to 'the image of Huitzilopuchtli'.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Memorial breve acerca de la fundación de la ciudad de Culhuacan, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1991), 128–29, fols. 58r–58v.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/memorial/04_02_memorial_breve.pdf#page=129",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/memorial/04_02_memorial_breve.pdf#page=129"
+  ],
+  "images": [],
+  "related": [
+   "M13",
+   "M12"
+  ],
+  "page_fields": {
+   "b": "mem",
+   "y": "9 técpatl, 1280",
+   "np": "128",
+   "sp": "129",
+   "pp": "128–29",
+   "fol": "58r–58v",
+   "up": "128"
+  },
+  "source_date_in_text": "9 técpatl, 1280"
+ },
+ {
+  "id": "M11",
+  "source": "chimalpahin",
+  "work": "Memorial breve",
+  "part": "Memorial breve",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 59v",
+  "page": "pp. 132–33",
+  "locator": "Memorial breve, pp. 132–33, fol. 59v; year entry: 1281",
+  "title": "\"Our god Huitzilopuchtli\" and Copil's heart",
+  "tags": [
+   "found",
+   "voice",
+   "carry"
+  ],
+  "themes": [
+   "Founding of Tenochtitlan",
+   "Speeches and commands",
+   "Teomama, image and bundle"
+  ],
+  "episode": [
+   "Copil",
+   "Founding of Tenochtitlan"
+  ],
+  "text_nahuatl": "yuh nechilhuia yn toteouh huitzilopuchtli oncan yxhuaz yn iyollo copil,",
+  "text_spanish": "Según me dice nuestro dios Huitzilopuchtli, allí germinará el corazón de Cópil.",
+  "summary_en": "Ténuch is sent to look at the place among the reeds where he buried Copil's heart. 'According to what our god Huitzilopuchtli tells me', the heart will sprout there, and he will find the tenochtli growing from it, with an eagle standing on it.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Memorial breve acerca de la fundación de la ciudad de Culhuacan, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1991), 132–33, fol. 59v.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/memorial/04_02_memorial_breve.pdf#page=133",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/memorial/04_02_memorial_breve.pdf#page=133"
+  ],
+  "images": [],
+  "related": [
+   "T10",
+   "M13"
+  ],
+  "page_fields": {
+   "b": "mem",
+   "y": "1281",
+   "np": "132",
+   "sp": "133",
+   "pp": "132–33",
+   "fol": "59v",
+   "up": "132"
+  },
+  "source_date_in_text": "1281"
+ },
+ {
+  "id": "M12",
+  "source": "chimalpahin",
+  "work": "Memorial breve",
+  "part": "Memorial breve",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 60r",
+  "page": "pp. 132–33",
+  "locator": "Memorial breve, pp. 132–33, fol. 60r; year entry: 1 calli, 1285",
+  "title": "Death of the great priest Huitzilopochtli at Cohuatepec",
+  "tags": [
+   "man"
+  ],
+  "themes": [
+   "Man and god (euhemerism)"
+  ],
+  "episode": [
+   "Coatepec as a migration station",
+   "Death of the leader Huitzilopochtli; bones and bundle",
+   "Euhemerism and colonial polemic"
+  ],
+  "text_nahuatl": "yn ipan ce tecpatl xihuitl yhcuac oncan momiquillico yn huey teopixqui tlamacazqui huitzilopochtli",
+  "text_spanish": "durante el año 1 técpatl [1116], que fue cuando allí vino a morir el gran teopixqui tlamacazqui Huitzilopochtli;",
+  "summary_en": "A retrospect in the 1285 entry: 170 years earlier, in a year 1 técpatl, the Mexica entered Cohuatepec near Tullan, and there the great teopixqui tlamacazqui Huitzilopochtli died. The year [1116] is the editor's correlation. The editor's note adds up a lifespan of 160 years (957–1116) and compares other sources.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Memorial breve acerca de la fundación de la ciudad de Culhuacan, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1991), 132–33, fol. 60r.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/memorial/04_02_memorial_breve.pdf#page=133",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/memorial/04_02_memorial_breve.pdf#page=133"
+  ],
+  "images": [],
+  "related": [
+   "S09",
+   "M04",
+   "M01"
+  ],
+  "page_fields": {
+   "b": "mem",
+   "y": "1 calli, 1285",
+   "np": "132",
+   "sp": "133",
+   "pp": "132–33",
+   "fol": "60r",
+   "up": "132"
+  },
+  "source_date_in_text": "1 calli, 1285"
+ },
+ {
+  "id": "M13",
+  "source": "chimalpahin",
+  "work": "Memorial breve",
+  "part": "Memorial breve",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fols. 60r–60v",
+  "page": "pp. 134–35",
+  "locator": "Memorial breve, pp. 134–35, fols. 60r–60v; year entry: 1 calli, 1285",
+  "title": "Cuauhtlequetzqui speaks to \"the image of Huitzilopuchtli\"",
+  "tags": [
+   "carry",
+   "man"
+  ],
+  "themes": [
+   "Teomama, image and bundle",
+   "Man and god (euhemerism)"
+  ],
+  "episode": [
+   "Teomamaque, bundle and carried god",
+   "Death of the leader Huitzilopochtli; bones and bundle"
+  ],
+  "text_nahuatl": "auh ynic teomama amo quicauh ca huel yehuatl in yn oquihualnotztia yn diablo yxiptla huitzilopuchtli ynic nohuian ohualnentiaque",
+  "text_spanish": "pero no lo dejó en tanto teomama, puesto que él mismo le vino hablando al diablo, a la imagen de Huitzilopuchtli, desde que por doquier vinieron vagando por lugares peligrosos,",
+  "summary_en": "After the priest's death the teomama Cuauhtlequetzqui leads the Mexica for 38 years. When he gives up the leadership he keeps the office of teomama, because he is the one who has been speaking to the devil, the image (yxiptla) of Huitzilopuchtli, throughout the wanderings.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Memorial breve acerca de la fundación de la ciudad de Culhuacan, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1991), 134–35, fols. 60r–60v.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/memorial/04_02_memorial_breve.pdf#page=135",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/memorial/04_02_memorial_breve.pdf#page=135"
+  ],
+  "images": [],
+  "related": [
+   "M10",
+   "T05"
+  ],
+  "page_fields": {
+   "b": "mem",
+   "y": "1 calli, 1285",
+   "np": "134",
+   "sp": "135",
+   "pp": "134–35",
+   "fol": "60r–60v",
+   "up": "134"
+  },
+  "source_date_in_text": "1 calli, 1285"
+ },
+ {
+  "id": "M14",
+  "source": "chimalpahin",
+  "work": "Memorial breve",
+  "part": "Memorial breve",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 64r",
+  "page": "pp. 148–49",
+  "locator": "Memorial breve, pp. 148–49, fol. 64r; year entry: 1299",
+  "title": "Captives in Culhuacan invoke Huitzilopuchtli",
+  "tags": [
+   "voice",
+   "war"
+  ],
+  "themes": [
+   "Speeches and commands",
+   "War and rulers"
+  ],
+  "episode": [
+   "Culhuacan: the princess demanded and flayed"
+  ],
+  "text_nahuatl": "camo tiçia ca tiçatl yhuitl amatl yn ipan otechiuh yn huitzilopuchtli ca otlenamacac",
+  "text_spanish": "—¡No lo admitimos! Porque Huitzilopuchtli formó a la gente en la tiza, el plumón y el amate. Porque ofreció fuego.",
+  "summary_en": "When the rulers of Culhuacan agree that the captured Mexica (among them Huitzilihuitl and his daughter) shall not die, the captives answer 'We do not accept it!' and invoke Huitzilopuchtli, who 'formed the people in the chalk, the down and the paper' and 'offered fire'. The editor explains the phrase as 'in the example, in the warning'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Memorial breve acerca de la fundación de la ciudad de Culhuacan, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1991), 148–49, fol. 64r.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/memorial/04_02_memorial_breve.pdf#page=149",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/memorial/04_02_memorial_breve.pdf#page=149"
+  ],
+  "images": [],
+  "related": [
+   "T11"
+  ],
+  "page_fields": {
+   "b": "mem",
+   "y": "1299",
+   "np": "148",
+   "sp": "149",
+   "pp": "148–49",
+   "fol": "64r",
+   "up": "148"
+  },
+  "source_date_in_text": "1299"
+ },
+ {
+  "id": "T01",
+  "source": "chimalpahin",
+  "work": "Tercera relación",
+  "part": "Tercera relación",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 68r",
+  "page": "pp. [2]–[3]",
+  "locator": "Tercera relación, pp. [2]–[3], fol. 68r; year entry: 1 técpatl, 1064",
+  "title": "Born and manifested at Aztlan",
+  "tags": [
+   "epith",
+   "migr"
+  ],
+  "themes": [
+   "Names and epithets",
+   "Aztlan and migration"
+  ],
+  "episode": [
+   "Aztlan and the departure",
+   "Euhemerism and colonial polemic"
+  ],
+  "text_nahuatl": "Nican ypan in, yn iuh quitohua huehuetque, ypan in yn xihuitl yn tlacat, ynic ompa monexti yn tlacatecolotl yn itoca tetzahuitl Huitzillopochtli, yn itocayocan Aztlan;",
+  "text_spanish": "Aquí en éste, según dicen los antiguos, fue el año en que nació, el momento en que se manifestó el tlacatecólotl, el de nombre tetzáhuitl Huitzilopochtli, en el lugar que tiene por nombre Aztlan;",
+  "summary_en": "The first entry of the surviving text. According to 'the ancients', in this year the tlacatecolotl called tetzahuitl Huitzilopochtli was born (Nahuatl tlacat) and showed himself at Aztlan, near Colhuacatepec.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Primer amoxtli libro: 3ª relación de las Différentes histoires originales, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1997), [2]–[3], fol. 68r.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_02_PrimerAmoxtli_1.pdf#page=4",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_02_PrimerAmoxtli_1.pdf#page=4"
+  ],
+  "images": [],
+  "related": [
+   "T02",
+   "C01",
+   "S01"
+  ],
+  "page_fields": {
+   "b": "r3",
+   "y": "1 técpatl, 1064",
+   "np": "[2]",
+   "sp": "[3]",
+   "pp": "[2]–[3]",
+   "fol": "68r",
+   "up": "[2]"
+  },
+  "source_date_in_text": "1 técpatl, 1064"
+ },
+ {
+  "id": "T02",
+  "source": "chimalpahin",
+  "work": "Tercera relación",
+  "part": "Tercera relación",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 68v",
+  "page": "pp. 4–5",
+  "locator": "Tercera relación, pp. 4–5, fol. 68v; year entry: 1 técpatl, 1064",
+  "title": "Heard but not seen",
+  "tags": [
+   "voice",
+   "polemic",
+   "epith"
+  ],
+  "themes": [
+   "Speeches and commands",
+   "Christian polemic",
+   "Names and epithets"
+  ],
+  "episode": [
+   "Aztlan and the departure",
+   "Euhemerism and colonial polemic"
+  ],
+  "text_nahuatl": "ye oquimiztlacahuico tlacatecolotl, [68v] yn yehuatl yn quitocayotiaya tetzahuitl Huitzillopochtli, quicaquia yn tlatohuaya yn azteca, auh yhuan quinanquilliaya, auh yn amo quittaya.",
+  "text_spanish": "cuando los vino a engañar el tlacatecólotl [68v], al que nombraban tetzáhuitl Huitzilopochtli, al que los azteca oían lo que hablaba y también le respondían, pero no lo veían.",
+  "summary_en": "Chimalpahin calls this year the beginning of 'the great folly'. The tlacatecolotl tetzahuitl Huitzilopochtli deceives the Azteca: they hear him speak and answer him, but never see him. He then addresses their leader, Iztac Mixcohuatzin.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Primer amoxtli libro: 3ª relación de las Différentes histoires originales, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1997), 4–5, fol. 68v.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_02_PrimerAmoxtli_1.pdf#page=6",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_02_PrimerAmoxtli_1.pdf#page=6"
+  ],
+  "images": [],
+  "related": [
+   "T01",
+   "T03"
+  ],
+  "page_fields": {
+   "b": "r3",
+   "y": "1 técpatl, 1064",
+   "np": "4",
+   "sp": "5",
+   "pp": "4–5",
+   "fol": "68v",
+   "up": "4"
+  },
+  "source_date_in_text": "1 técpatl, 1064"
+ },
+ {
+  "id": "T03",
+  "source": "chimalpahin",
+  "work": "Tercera relación",
+  "part": "Tercera relación",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 68v",
+  "page": "pp. 4–5",
+  "locator": "Tercera relación, pp. 4–5, fol. 68v; year entry: 1 técpatl, 1064",
+  "title": "The promise of conquest",
+  "tags": [
+   "voice",
+   "war",
+   "migr"
+  ],
+  "themes": [
+   "Speeches and commands",
+   "War and rulers",
+   "Aztlan and migration"
+  ],
+  "episode": [
+   "Aztlan and the departure",
+   "Pact and commands of the god",
+   "War, conquest and empire"
+  ],
+  "text_nahuatl": "Auh ca yehica ypampa ca tiazque yn axcan, ca titotecatihui, ca titotlallitihui yhuan titepehuatihui; tiquinpehuatihui yn ipan nohuian cemanahuatl yn ye onoque macehualtin.",
+  "text_spanish": "Y la razón de esto es que partiremos ahora, que nos iremos extendiendo, que nos iremos asentando y conquistando a otros; iremos conquistando por todas partes del mundo a los macehuales que ya están asentados.",
+  "summary_en": "Huitzilopochtli's speech to Iztac Mixcohuatzin: they will set out, spread, settle and conquer the macehuales already settled everywhere. The speech goes on to promise rulers and nobles, dependants and precious tribute.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Primer amoxtli libro: 3ª relación de las Différentes histoires originales, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1997), 4–5, fol. 68v.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_02_PrimerAmoxtli_1.pdf#page=6",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_02_PrimerAmoxtli_1.pdf#page=6"
+  ],
+  "images": [],
+  "related": [
+   "T02",
+   "M05"
+  ],
+  "page_fields": {
+   "b": "r3",
+   "y": "1 técpatl, 1064",
+   "np": "4",
+   "sp": "5",
+   "pp": "4–5",
+   "fol": "68v",
+   "up": "4"
+  },
+  "source_date_in_text": "1 técpatl, 1064"
+ },
+ {
+  "id": "T04",
+  "source": "chimalpahin",
+  "work": "Tercera relación",
+  "part": "Tercera relación",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 69r",
+  "page": "pp. 6–7",
+  "locator": "Tercera relación, pp. 6–7, fol. 69r; year entry: 1 técpatl, 1064",
+  "title": "Seven calpolli, other gods and Malinalxoch",
+  "tags": [
+   "migr"
+  ],
+  "themes": [
+   "Aztlan and migration"
+  ],
+  "episode": [
+   "Aztlan and the departure",
+   "Migration",
+   "Malinalxoch"
+  ],
+  "text_nahuatl": "auh no ceceyaca quinpieya cece ynteohuan, ynic mitohua motenehua ca oc no cequintin yn quihualhuicaque yn inteohuan. … yhuan quihualhuicaque y mochintin hualcepayaque yn ihueltiuh yn Huitzillopochtli, ytoca Mallinalxoch,",
+  "text_spanish": "por lo cual se dice y se refiere que trajeron también a sus otros dioses. … además, al partir todos juntos para acá, vinieron acompañando a la hermana mayor de Huitzilopochtli, de nombre Malinálxoch, a la que dejaron al pasar por Michhuacan, en Pátzcuaro,",
+  "summary_en": "Following Huitzilopochtli's speech, Iztac Mixcohuatzin leads the seven calpolli out of Aztlan, and each keeps its own god, so they bring other gods too. Huitzilopochtli's elder sister Malinalxoch travels with them; she is left at Pátzcuaro and later settles at Malinalco.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Primer amoxtli libro: 3ª relación de las Différentes histoires originales, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1997), 6–7, fol. 69r.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_02_PrimerAmoxtli_1.pdf#page=8",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_02_PrimerAmoxtli_1.pdf#page=8"
+  ],
+  "images": [],
+  "related": [
+   "T03",
+   "T05"
+  ],
+  "page_fields": {
+   "b": "r3",
+   "y": "1 técpatl, 1064",
+   "np": "6",
+   "sp": "7",
+   "pp": "6–7",
+   "fol": "69r",
+   "up": "6"
+  },
+  "source_date_in_text": "1 técpatl, 1064"
+ },
+ {
+  "id": "T05",
+  "source": "chimalpahin",
+  "work": "Tercera relación",
+  "part": "Tercera relación",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 70r",
+  "page": "pp. 10–11",
+  "locator": "Tercera relación, pp. 10–11, fol. 70r; year entry: 1 técpatl, 1064",
+  "title": "Four teomamaque carry Huitzilopochtli",
+  "tags": [
+   "carry",
+   "migr"
+  ],
+  "themes": [
+   "Teomama, image and bundle",
+   "Aztlan and migration"
+  ],
+  "episode": [
+   "Aztlan and the departure",
+   "Migration",
+   "Teomamaque, bundle and carried god"
+  ],
+  "text_nahuatl": "Auh ynic hualleuhque yn oncan Teocolhuacan, ca nahuintin yn quihualmamaque yn diablo, yn itoca tetzahuitl Huitzillopochtli yn ye quimoteotia azteca.",
+  "text_spanish": "Y al momento en que partieron de allí de Teocolhuacan, ciertamente cuatro vinieron cargando al diablo, al de nombre tetzáhuitl Huitzilopochtli que tienen por dios los azteca.",
+  "summary_en": "It was at Colhuacan (Teocolhuacan) that they took up 'the devil' tetzahuitl Huitzilopochtli, and a woman, Chimalma, came with them from Aztlan. Four teomamaque carry him from Teocolhuacan, and the text names them. At the tree (1068) they are Cuauhcohuatl, Apanecatl, Tezcacohuacatl and Chimalma.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Primer amoxtli libro: 3ª relación de las Différentes histoires originales, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1997), 10–11, fol. 70r.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_02_PrimerAmoxtli_1.pdf#page=12",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_02_PrimerAmoxtli_1.pdf#page=12"
+  ],
+  "images": [],
+  "related": [
+   "T06",
+   "T08",
+   "M13"
+  ],
+  "page_fields": {
+   "b": "r3",
+   "y": "1 técpatl, 1064",
+   "np": "10",
+   "sp": "11",
+   "pp": "10–11",
+   "fol": "70r",
+   "up": "10"
+  },
+  "source_date_in_text": "1 técpatl, 1064"
+ },
+ {
+  "id": "T06",
+  "source": "chimalpahin",
+  "work": "Tercera relación",
+  "part": "Tercera relación",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 70v",
+  "page": "pp. 12–13",
+  "locator": "Tercera relación, pp. 12–13, fol. 70v; year entry: 5 técpatl, 1068",
+  "title": "The great tree breaks",
+  "tags": [
+   "carry",
+   "voice"
+  ],
+  "themes": [
+   "Teomama, image and bundle",
+   "Speeches and commands"
+  ],
+  "episode": [
+   "Migration",
+   "Teomamaque, bundle and carried god"
+  ],
+  "text_nahuatl": "nimann oncan contlallique ytzintla yn intlalmomoz ypan contlallique yn diablo Huitzillopochtli.",
+  "text_spanish": "luego, allí en su base, colocaron su momoztli de tierra en el que asentaron al diablo Huitzilopochtli.",
+  "summary_en": "The Azteca reach a great tree. The teomamaque build an earthen momoztli at its foot and set Huitzilopochtli on it. As they are about to eat, the tree breaks over them; after a long silence, Huitzilopochtli calls to them.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Primer amoxtli libro: 3ª relación de las Différentes histoires originales, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1997), 12–13, fol. 70v.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_02_PrimerAmoxtli_1.pdf#page=14",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_02_PrimerAmoxtli_1.pdf#page=14"
+  ],
+  "images": [],
+  "related": [
+   "T05",
+   "T07",
+   "T08"
+  ],
+  "page_fields": {
+   "b": "r3",
+   "y": "5 técpatl, 1068",
+   "np": "12",
+   "sp": "13",
+   "pp": "12–13",
+   "fol": "70v",
+   "up": "12"
+  },
+  "source_date_in_text": "5 técpatl, 1068"
+ },
+ {
+  "id": "T07",
+  "source": "chimalpahin",
+  "work": "Tercera relación",
+  "part": "Tercera relación",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 71r",
+  "page": "pp. 14–15",
+  "locator": "Tercera relación, pp. 14–15, fol. 71r; year entry: 5 técpatl, 1068",
+  "title": "\"Now you are mexitin\"",
+  "tags": [
+   "voice",
+   "epith"
+  ],
+  "themes": [
+   "Speeches and commands",
+   "Names and epithets"
+  ],
+  "episode": [
+   "Migration",
+   "The god's name and the name Mexica"
+  ],
+  "text_nahuatl": "Auh nimann oncan quincuepilli yn intoca yn azteca, oquimilhui: — Yn axcan caocmo amotoca yn amazteca. Nimechmaca yancuic amotoca, ye anmexitin.",
+  "text_spanish": "Y enseguida cambió allí su nombre a los azteca; les dijo: — Ahora ya no es el nombre de ustedes el de azteca. Yo les doy un nuevo nombre: ahora son mexitin.",
+  "summary_en": "After the tree breaks, Huitzilopochtli sends the Azteca to seize those lying at the foot of the huei comitl, who will be 'the first to work'. Then he changes their name: they are no longer Azteca but mexitin. Their ears are feathered, and they receive arrow, bow, shield and chitatli.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Primer amoxtli libro: 3ª relación de las Différentes histoires originales, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1997), 14–15, fol. 71r.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_02_PrimerAmoxtli_1.pdf#page=16",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_02_PrimerAmoxtli_1.pdf#page=16"
+  ],
+  "images": [],
+  "related": [
+   "T06",
+   "T08"
+  ],
+  "page_fields": {
+   "b": "r3",
+   "y": "5 técpatl, 1068",
+   "np": "14",
+   "sp": "15",
+   "pp": "14–15",
+   "fol": "71r",
+   "up": "14"
+  },
+  "source_date_in_text": "5 técpatl, 1068"
+ },
+ {
+  "id": "T08",
+  "source": "chimalpahin",
+  "work": "Tercera relación",
+  "part": "Tercera relación",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fols. 71r–71v",
+  "page": "pp. 14–15",
+  "locator": "Tercera relación, pp. 14–15, fols. 71r–71v; year entry: 5 técpatl, 1068",
+  "title": "Another version: inside what they carried",
+  "tags": [
+   "carry",
+   "polemic"
+  ],
+  "themes": [
+   "Teomama, image and bundle",
+   "Christian polemic"
+  ],
+  "episode": [
+   "Migration",
+   "Teomamaque, bundle and carried god"
+  ],
+  "text_nahuatl": "oquinnotz yn tlacatecolotl, yn Huitzillopochtli, oytic callac yn pepechtzin yn totecuiyo Dios yn oquihualmamatiaque; … ayamoh ompa quihualmamatiaque yn diablo [71v] Huitzillopochtli, ye quin, huell otlipan, quihuallantiquizque,",
+  "text_spanish": "los llamó el tlacatecólotl, el Huitzilopochtli, que en el camino se introdujo en el lecho de nuestro señor Dios que trajeron a cuestas; … todavía no venían cargando al diablo [71v] Huitzilopochtli, ya que fue después, precisamente en el camino, que lo tomaron de paso,",
+  "summary_en": "A version from 'other ancients'. The folly began when the tree broke: the tlacatecolotl Huitzilopochtli had entered the pepechtzin (rendered 'lecho') of 'our Lord God' that they carried. Some ancients say the Azteca did not carry him from Aztlan but picked him up on the way. The text goes on to weigh whether they at first believed in the true God.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Primer amoxtli libro: 3ª relación de las Différentes histoires originales, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1997), 14–15, fols. 71r–71v.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_02_PrimerAmoxtli_1.pdf#page=16",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_02_PrimerAmoxtli_1.pdf#page=16"
+  ],
+  "images": [],
+  "related": [
+   "T05",
+   "T06"
+  ],
+  "page_fields": {
+   "b": "r3",
+   "y": "5 técpatl, 1068",
+   "np": "14",
+   "sp": "15",
+   "pp": "14–15",
+   "fol": "71r–71v",
+   "up": "14"
+  },
+  "source_date_in_text": "5 técpatl, 1068"
+ },
+ {
+  "id": "T10",
+  "source": "chimalpahin",
+  "work": "Tercera relación",
+  "part": "Tercera relación",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fols. 93r–93v",
+  "page": "pp. 74–77",
+  "locator": "Tercera relación, pp. 74–77, fols. 93r–93v; year entry: 1325–1326",
+  "title": "Tlaloc: \"my son Huitzilopochtli has arrived\"",
+  "tags": [
+   "found",
+   "voice"
+  ],
+  "themes": [
+   "Founding of Tenochtitlan",
+   "Speeches and commands"
+  ],
+  "episode": [
+   "Founding of Tenochtitlan"
+  ],
+  "text_nahuatl": "— Ca oniquittato yn Tlalloc ca onechnotz; ca quitohua: Oquimihiyohuilti, ca ohuacico yn nopiltzin yn Huitzillopochtli. Ca nican ychan yez; … — Oquimihiyohuilti yn tlacatl; ca omaxitico yn Huitzillopochtli, ca yehuatl [93v] ontlaçotiz.",
+  "text_spanish": "— Ciertamente fui a ver a Tláloc porque me llamó; dice esto: “Padeció por ello, ha llegado mi hijo Huitzilopochtli. Es cierto que aquí estará su morada; … — Padeció por ello la persona; puesto que logró llegar Huitzilopochtli, él [93v] será valioso.",
+  "summary_en": "At the founding site, Axolohua tells his companions that Tlaloc called him and said that his son Huitzilopochtli has arrived and will have his home here. Cuauhtliquetzqui then repeats that Huitzilopochtli has arrived.",
+  "named_or_inferred": "named",
+  "check_note": "The editor notes (n. 101) that Manuscript 85 reads 'my friend Huitzilopochtli' instead of 'my son'.",
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Primer amoxtli libro: 3ª relación de las Différentes histoires originales, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1997), 74–77, fols. 93r–93v.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_03_PrimerAmoxtli_2.pdf#page=14",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_03_PrimerAmoxtli_2.pdf#page=14"
+  ],
+  "images": [],
+  "related": [
+   "M11"
+  ],
+  "page_fields": {
+   "b": "r3",
+   "y": "1325–1326",
+   "np": "74, 76",
+   "sp": "75, 77",
+   "pp": "74–77",
+   "fol": "93r–93v",
+   "up": "74"
+  },
+  "source_date_in_text": "1325–1326"
+ },
+ {
+  "id": "T11",
+  "source": "chimalpahin",
+  "work": "Tercera relación",
+  "part": "Tercera relación",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 91v",
+  "page": "pp. 134–37",
+  "locator": "Tercera relación, pp. 134–37, fol. 91v; year entry: 13 ácatl, 1427",
+  "title": "\"Do not be troubled\": the Mexica against Maxtlaton",
+  "tags": [
+   "voice",
+   "war"
+  ],
+  "themes": [
+   "Speeches and commands",
+   "War and rulers"
+  ],
+  "episode": [
+   "War, conquest and empire"
+  ],
+  "text_nahuatl": "Auh nimann ic ye quinnotza yn diablo Huitzillopochtli, quimilhui: — Macamo ximotequipachocan. Mochihuaz yn tle yn quitlani Maxtlaton. … no ceppa oncan quimilhui yn diablo Huitzillopochtli: — Maca ximotequipachocan, tla toncuicacan.",
+  "text_spanish": "Pero enseguida los llama el diablo Huitzilopochtli; les dijo: —¡No se angustien! Se hará lo que demandó Maxtlaton. … una vez más les dijo allí el diablo Huitzilopochtli: — No se angustien, ¡vamos a cantar!",
+  "summary_en": "Maxtlaton of Azcapotzalco demands that the Mexica bring him a chinampa that produces as it travels. When they despair, the devil Huitzilopochtli tells them not to be troubled. Later, ordered to sing, they are again told not to be troubled and to sing; their song offends Maxtlaton, and further advice from Huitzilopochtli follows.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Primer amoxtli libro: 3ª relación de las Différentes histoires originales, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1997), 134–37, fol. 91v.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_04_PrimerAmoxtli_3.pdf#page=22",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_04_PrimerAmoxtli_3.pdf#page=22"
+  ],
+  "images": [],
+  "related": [
+   "M14",
+   "S03"
+  ],
+  "page_fields": {
+   "b": "r3",
+   "y": "13 ácatl, 1427",
+   "np": "134, 136",
+   "sp": "135, 137",
+   "pp": "134–37",
+   "fol": "91v",
+   "up": "134"
+  },
+  "source_date_in_text": "13 ácatl, 1427"
+ },
+ {
+  "id": "T12",
+  "source": "chimalpahin",
+  "work": "Tercera relación",
+  "part": "Tercera relación",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 95v",
+  "page": "pp. 152–53",
+  "locator": "Tercera relación, pp. 152–53, fol. 95v; year entry: 6 tochtli, 1446",
+  "title": "Timber for the house of Huitzilopochtli",
+  "tags": [
+   "temple",
+   "chalco",
+   "war"
+  ],
+  "themes": [
+   "Temple building",
+   "Chalco and labour",
+   "War and rulers"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": "Yn moteuhctitlanito yntencopa yn huehue Moteuhcçoma Ylhuicamina yhuan yn Tlacayelel cihuacohuatl, onmocnoytohuaya huehuey quahuitl, yn tictocayotia huepantli yhuan huapalli, yn itech monequiz ynic motlapachoz yn ical yn Huitzillopochtli.",
+  "text_spanish": "Los que fueron a cumplir el cargo de teuhctli por disposición del huehue Moteuhczoma Ilhuicamina y del cihuacóhuatl Tlacayélel, iban a solicitar humildemente grandes maderos, de los que nombramos huepantli y huapalli, los que se requiera para cubrir la casa de Huitzilopochtli.",
+  "summary_en": "Four Mexica nobles, sent by Moteuhczoma Ilhuicamina and the cihuacohuatl Tlacaelel, go to Chalco to ask for great beams to roof the house of Huitzilopochtli. The entry presents this as how the war with Chalco began, with Chalco 'closed' for twenty years.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Primer amoxtli libro: 3ª relación de las Différentes histoires originales, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1997), 152–53, fol. 95v.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_04_PrimerAmoxtli_3.pdf#page=40",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_04_PrimerAmoxtli_3.pdf#page=40"
+  ],
+  "images": [],
+  "related": [
+   "S04",
+   "T13"
+  ],
+  "page_fields": {
+   "b": "r3",
+   "y": "6 tochtli, 1446",
+   "np": "152",
+   "sp": "153",
+   "pp": "152–53",
+   "fol": "95v",
+   "up": "152"
+  },
+  "source_date_in_text": "6 tochtli, 1446"
+ },
+ {
+  "id": "T13",
+  "source": "chimalpahin",
+  "work": "Tercera relación",
+  "part": "Tercera relación",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 97r",
+  "page": "pp. 158–59",
+  "locator": "Tercera relación, pp. 158–59, fol. 97r; year entry: 11 calli, 1451",
+  "title": "Temple labour and revolt",
+  "tags": [
+   "temple",
+   "chalco"
+  ],
+  "themes": [
+   "Temple building",
+   "Chalco and labour"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": "Auh ca yehuatl yc oquallanque ynic hualcohuatequitia yn nican Tenochtitlan, ynic ye quihualchihua yn ical yn diablo Huitzillopochtli yhuan yn tlahtocacalli in ye quiquetza,",
+  "text_spanish": "Y por lo que se enojaron fue porque al venir a trabajar en común aquí en Tenochtitlan, al venir a construir la casa del diablo Huitzilopochtli y a levantar la casa del que manda,",
+  "summary_en": "In the second year of famine, the Colhuaque, Huexotlaca, Cuauhnahuaca, Xochimilca, Azcapotzalca, Tepaneca and, 'they say', the Chalca would have besieged the Mexica. They were angry at the communal labour in Tenochtitlan, building the house of the devil Huitzilopochtli and the ruler's house, from which they were dying of exhaustion.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Primer amoxtli libro: 3ª relación de las Différentes histoires originales, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1997), 158–59, fol. 97r.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_04_PrimerAmoxtli_3.pdf#page=46",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_04_PrimerAmoxtli_3.pdf#page=46"
+  ],
+  "images": [],
+  "related": [
+   "T12",
+   "S06"
+  ],
+  "page_fields": {
+   "b": "r3",
+   "y": "11 calli, 1451",
+   "np": "158",
+   "sp": "159",
+   "pp": "158–59",
+   "fol": "97r",
+   "up": "158"
+  },
+  "source_date_in_text": "11 calli, 1451"
+ },
+ {
+  "id": "T14",
+  "source": "chimalpahin",
+  "work": "Tercera relación",
+  "part": "Tercera relación",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 100r",
+  "page": "pp. 170–71",
+  "locator": "Tercera relación, pp. 170–71, fol. 100r; year entry: 1 ácatl, 1467",
+  "title": "The house begun again",
+  "tags": [
+   "temple"
+  ],
+  "themes": [
+   "Temple building"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": "Nican ypan in yn peuh ynic coppahuique yn ical yn diablo Huitzillopochtli; yn quichiuhque mexica. (Ynin ye nelli.)",
+  "text_spanish": "Aquí en éste reiniciaron el aposento del diablo Huitzilopochtli; lo hicieron los mexica. Esto es cierto.",
+  "summary_en": "A short entry: the Mexica begin the house of the devil Huitzilopochtli again. The parenthesis 'this is true' is part of the text. The same entry records Moteuhczoma's conquest of the Tlatlauhquitepeca.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Primer amoxtli libro: 3ª relación de las Différentes histoires originales, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1997), 170–71, fol. 100r.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_04_PrimerAmoxtli_3.pdf#page=58",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_04_PrimerAmoxtli_3.pdf#page=58"
+  ],
+  "images": [],
+  "related": [
+   "S05",
+   "T15"
+  ],
+  "page_fields": {
+   "b": "r3",
+   "y": "1 ácatl, 1467",
+   "np": "170",
+   "sp": "171",
+   "pp": "170–71",
+   "fol": "100r",
+   "up": "170"
+  },
+  "source_date_in_text": "1 ácatl, 1467"
+ },
+ {
+  "id": "T15",
+  "source": "chimalpahin",
+  "work": "Tercera relación",
+  "part": "Tercera relación",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 102r",
+  "page": "pp. 182–83",
+  "locator": "Tercera relación, pp. 182–83, fol. 102r; year entry: 2 calli, 1481",
+  "title": "Tizocicatzin builds only half",
+  "tags": [
+   "temple"
+  ],
+  "themes": [
+   "Temple building"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": "(Auh quin huel yehuatl, quipevalti yn Tiçocicatzin yn ical Huitzilopochtli, ca çan oc centlacol yn quichiuh yn Tiçocicatzin.)",
+  "text_spanish": "Y después de él, Tizocicatzin dio comienzo al aposento de Huitzilopochtli, pues solamente la otra mitad hizo Tizocicatzin.",
+  "summary_en": "In the entry on Axayacatzin's death, a sentence in parentheses says that after him Tizocicatzin began the house of Huitzilopochtli but built only one half.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Primer amoxtli libro: 3ª relación de las Différentes histoires originales, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1997), 182–83, fol. 102r.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_05_PrimerAmoxtli_4.pdf#page=12",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_05_PrimerAmoxtli_4.pdf#page=12"
+  ],
+  "images": [],
+  "related": [
+   "S06",
+   "T16"
+  ],
+  "page_fields": {
+   "b": "r3",
+   "y": "2 calli, 1481",
+   "np": "182",
+   "sp": "183",
+   "pp": "182–83",
+   "fol": "102r",
+   "up": "182"
+  },
+  "source_date_in_text": "2 calli, 1481"
+ },
+ {
+  "id": "T16",
+  "source": "chimalpahin",
+  "work": "Tercera relación",
+  "part": "Tercera relación",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 103r",
+  "page": "pp. 186–87",
+  "locator": "Tercera relación, pp. 186–87, fol. 103r; year entry: 4 ácatl, 1483",
+  "title": "The temple's floor is laid",
+  "tags": [
+   "temple",
+   "sacr"
+  ],
+  "themes": [
+   "Temple building",
+   "Captives and feasts"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": "Nican ypan in yn quitetzonmanque yn ical catca yn diablo Huitzillopochtli; cozcacuauhtenanca, Tlaollan tlaca yn inca momamal.",
+  "text_spanish": "Aquí en éste colocaron el firme a la casa que habitaba el diablo Huitzilopochtli; se estrenó gracias a los cozcacuauhtenanca, a la gente de Tlaollan.",
+  "summary_en": "The floor (firme) is laid on the house of the devil Huitzilopochtli and inaugurated with the Cozcacuauhtenanca and the people of Tlaollan.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Primer amoxtli libro: 3ª relación de las Différentes histoires originales, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1997), 186–87, fol. 103r.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_05_PrimerAmoxtli_4.pdf#page=16",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_05_PrimerAmoxtli_4.pdf#page=16"
+  ],
+  "images": [],
+  "related": [
+   "T15",
+   "T17"
+  ],
+  "page_fields": {
+   "b": "r3",
+   "y": "4 ácatl, 1483",
+   "np": "186",
+   "sp": "187",
+   "pp": "186–87",
+   "fol": "103r",
+   "up": "186"
+  },
+  "source_date_in_text": "4 ácatl, 1483"
+ },
+ {
+  "id": "T17",
+  "source": "chimalpahin",
+  "work": "Tercera relación",
+  "part": "Tercera relación",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fols. 106r–106v",
+  "page": "pp. 198–99",
+  "locator": "Tercera relación, pp. 198–99, fols. 106r–106v; year entry: 8 ácatl, 1487",
+  "title": "Dedication of the temple",
+  "tags": [
+   "temple",
+   "sacr"
+  ],
+  "themes": [
+   "Temple building",
+   "Captives and feasts"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": "Nican ypan in omomamal yn teocalli, yn ical catca tlacatecolotl Huitzillopochtli. … (Yvan yn oncan micque in tlahtoque yn ica ilhuiuh quiz Huitzilopochtli; yn inca momamal yn altepetl yteocal Huitzilopochtli Mexico",
+  "text_spanish": "Aquí en éste se dedicó el templo, la casa que ocupaba el tlacatecólotl Huitzilopochtli. … Además, allí murieron tlahtoque cuando ocurrió la fiesta de Huitzilopochtli; se dedicó el templo de Huitzilopochtli en el pueblo de Mexico",
+  "summary_en": "The temple, the house of the tlacatecolotl Huitzilopochtli, is dedicated with Tziuhcohuaca, Mazateca and Tlapaneca captives gathered from many places. The entry gives totals: 16,000 Tzapoteca, 24,000 Tlapaneca, 16,000 Huexotzinca and 24,600 Tziuhcohuaca. Lords of the Cozcacuauhtenanca, Tziuhcohuaca and Cuauhnahuaca also die 'at the feast of Huitzilopochtli'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Primer amoxtli libro: 3ª relación de las Différentes histoires originales, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1997), 198–99, fols. 106r–106v.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_05_PrimerAmoxtli_4.pdf#page=28",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_05_PrimerAmoxtli_4.pdf#page=28"
+  ],
+  "images": [],
+  "related": [
+   "S07",
+   "T16"
+  ],
+  "page_fields": {
+   "b": "r3",
+   "y": "8 ácatl, 1487",
+   "np": "198",
+   "sp": "199",
+   "pp": "198–99",
+   "fol": "106r–106v",
+   "up": "198"
+  },
+  "source_date_in_text": "8 ácatl, 1487"
+ },
+ {
+  "id": "T18",
+  "source": "chimalpahin",
+  "work": "Tercera relación",
+  "part": "Tercera relación",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fols. 115r–115v",
+  "page": "pp. 234–35",
+  "locator": "Tercera relación, pp. 234–35, fols. 115r–115v; year entry: 1520",
+  "title": "1520: the tzohualli figure on the temple",
+  "tags": [
+   "carry",
+   "conq"
+  ],
+  "themes": [
+   "Teomama, image and bundle",
+   "Conquest (1520)"
+  ],
+  "episode": [
+   "Statue, images and attire",
+   "Dough image of the god",
+   "Conquest of 1519–1521",
+   "Toxcatl massacre (1520)"
+  ],
+  "text_nahuatl": "Ye ye peuh, oquichiuhque oquitlacatillique yn tzohualli, yn oquipantlazque yn ipan yn icpac yn iteocal yn Huitzilopochtli, niman ye ye yauh yn capitan, [115v] ypan otlecoc, yn tzohualli oquittac yn iuhqui yn quichihuaya, oquihuitec yxayacapan in diablo yxiptla.",
+  "text_spanish": "Ya que comenzó [la celebración], que transformaron y dieron forma humana al tzohualli, al que descubrieron en lo alto del templo de Huitzilopochtli, enseguida se dirige allí el capitán, [115v] subió en él, miró la forma que habían dado al tzohualli, y golpeó sobre la máscara de la imagen del diablo.",
+  "summary_en": "During the feast in Tenochtitlan, the Mexica shape the tzohualli (amaranth dough) into a human figure and set it up on top of Huitzilopochtli's temple. Pedro de Alvarado climbs up, looks at it and strikes the mask of 'the image (yxiptla) of the devil'. Fighting breaks out, and the Spaniards kill the dancers.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Primer amoxtli libro: 3ª relación de las Différentes histoires originales, ed. and trans. Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1997), 234–35, fols. 115r–115v.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_05_PrimerAmoxtli_4.pdf#page=64",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/329/329_04_05_PrimerAmoxtli_4.pdf#page=64"
+  ],
+  "images": [],
+  "related": [
+   "T17"
+  ],
+  "page_fields": {
+   "b": "r3",
+   "y": "1520",
+   "np": "234",
+   "sp": "235",
+   "pp": "234–35",
+   "fol": "115r–115v",
+   "up": "234"
+  },
+  "source_date_in_text": "1520"
+ },
+ {
+  "id": "C01",
+  "source": "chimalpahin",
+  "work": "Cuarta relación",
+  "part": "Cuarta relación",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 119v",
+  "page": "pp. 70–71",
+  "locator": "Cuarta relación, pp. 70–71, fol. 119v; year entry: 1 técpatl, 1064",
+  "title": "The year foretold by Huitzilopochtli",
+  "tags": [
+   "migr",
+   "voice"
+  ],
+  "themes": [
+   "Aztlan and migration",
+   "Speeches and commands"
+  ],
+  "episode": [
+   "Aztlan and the departure",
+   "Founding of Tenochtitlan"
+  ],
+  "text_nahuatl": "yn iuh necitiuh tlatzintla yn tle yn ipan xihuitl acico quinhualnotztia yn inteouh ytoca Huitzilopochtli.",
+  "text_spanish": "tal como va a mostrarse abajo, el año en que llegaron es el que les vino diciendo su dios de nombre Huitzilopochtli.",
+  "summary_en": "In the account of the departure from Aztlan after 1,014 years there, the Mexica come slowly, settling along the way. The year in which they reached Tenochtitlan was the one their god Huitzilopochtli kept telling them.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, “Cuarta relación,” in Primera, segunda, cuarta, quinta y sexta relaciones de las Différentes histoires originales, ed. Josefina García Quintana, Silvia Limón, Miguel Pastrana and Víctor M. Castillo F. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 2003), 70–71, fol. 119v.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/404/404_04_04_CuartaRelacion.pdf#page=15",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/404/404_04_04_CuartaRelacion.pdf#page=15"
+  ],
+  "images": [],
+  "related": [
+   "M08",
+   "T01"
+  ],
+  "page_fields": {
+   "b": "r4",
+   "y": "1 técpatl, 1064",
+   "np": "70",
+   "sp": "71",
+   "pp": "70–71",
+   "fol": "119v",
+   "up": "70"
+  },
+  "source_date_in_text": "1 técpatl, 1064"
+ },
+ {
+  "id": "S01",
+  "source": "chimalpahin",
+  "work": "Séptima relación",
+  "part": "Séptima relación",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 145r",
+  "page": "pp. 4–5",
+  "locator": "Séptima relación, pp. 4–5, fol. 145r; year entry: Opening",
+  "title": "Huitzilopochtli as Tezcatlipoca",
+  "tags": [
+   "epith"
+  ],
+  "themes": [
+   "Names and epithets"
+  ],
+  "episode": [],
+  "text_nahuatl": "Yn Huitzilopochtli quitocayoti in ihcuac hualla tlahtocateotl. Yn Tezcatlipoca ypan ihcac yteyacancauh yn tlahtocayotl, in pillotl, yn teuhcyotl, yn petlatl, yn icpalli. Yhuan quitocayoti yn Huitzilopochtli. Y yehuatl Telpochtli, Yaotl, Tezcatlipoca.",
+  "text_spanish": "A Huitzilopochtli lo llamaron dios supremo cuando vino. En Tezcatlipoca está, de él es el liderazgo del tlahtocáyotl, de la nobleza, del teúhcyotl, de la estera, de la silla. También lo llamaron Huitzilopochtli. Él es Telpochtli, Yáotl, Tezcatlipoca.",
+  "summary_en": "In the opening on the Nonohualca Teotlixca Tlacochcalca, who worshipped Tlatlauhqui Tezcatlipoca, a paragraph says that Huitzilopochtli was called tlahtocateotl (supreme god) when he came. It equates him with Telpochtli, Yaotl, Tezcatlipoca, the source of rulership and knowledge.",
+  "named_or_inferred": "named",
+  "check_note": "The editor notes that this paragraph is written in the left margin with no sign for where it belongs; placing it here is the editor's interpolation (n. 2 to the Nahuatl). The parentheses in the Spanish are the translator's, not the author's.",
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Séptima relación de las Différentes histoires originales, ed. and trans. Josefina García Quintana (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 2003), 4–5, fol. 145r.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/septima_relacion/405_04_02_Inicio.pdf#page=5",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/septima_relacion/405_04_02_Inicio.pdf#page=5"
+  ],
+  "images": [],
+  "related": [
+   "T01"
+  ],
+  "page_fields": {
+   "b": "r7",
+   "y": "Opening",
+   "np": "4",
+   "sp": "5",
+   "pp": "4–5",
+   "fol": "145r",
+   "up": "4"
+  },
+  "source_date_in_text": "Opening"
+ },
+ {
+  "id": "S02",
+  "source": "chimalpahin",
+  "work": "Séptima relación",
+  "part": "Séptima relación",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 165v",
+  "page": "pp. 104–5",
+  "locator": "Séptima relación, pp. 104–5, fol. 165v; year entry: 11 tochtli, 1438",
+  "title": "The tehuehuelli (editor's note: Huitzilopochtli's shield)",
+  "tags": [
+   "war",
+   "epith"
+  ],
+  "themes": [
+   "War and rulers",
+   "Names and epithets"
+  ],
+  "episode": [],
+  "text_nahuatl": "ynic conollinique y[n o]tlanamitl [165v] yn tehuehuelli yn Totequixtzin, teohuateuhctli, yhuan Cuateotl, tlatquic.",
+  "text_spanish": "por eso movieron el otlanámitl, [165v] el tehuehuelli Totequixtzin, teohuateuhctli, y Cuatéotl, tlátquic.",
+  "summary_en": "When Nezahualcoyotl comes to see the Chalcan rulers, Totequixtzin and Cuateotl 'move the otlanamitl, the tehuehuelli'. The editor's note says that tehuehuelli is the name of Huitzilopochtli's shield and that the metaphor may be an invitation to an alliance for war. Huitzilopochtli is not named in Chimalpahin's text.",
+  "named_or_inferred": "inferred",
+  "check_note": "The identification with Huitzilopochtli's shield is the editor's (n. 128), with the query '¿Insignias guerreras?' after Siméon (1889).",
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Séptima relación de las Différentes histoires originales, ed. and trans. Josefina García Quintana (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 2003), 104–5, fol. 165v.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/septima_relacion/405_04_04_1401-1450.pdf#page=34",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/septima_relacion/405_04_04_1401-1450.pdf#page=34"
+  ],
+  "images": [],
+  "related": [
+   "S03"
+  ],
+  "page_fields": {
+   "b": "r7",
+   "y": "11 tochtli, 1438",
+   "np": "104",
+   "sp": "105",
+   "pp": "104–5",
+   "fol": "165v",
+   "up": "104"
+  },
+  "source_date_in_text": "11 tochtli, 1438"
+ },
+ {
+  "id": "S03",
+  "source": "chimalpahin",
+  "work": "Séptima relación",
+  "part": "Séptima relación",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 166r",
+  "page": "pp. 108–9",
+  "locator": "Séptima relación, pp. 108–9, fol. 166r; year entry: 13 técpatl, 1440",
+  "title": "Tlacaelel and the god who calls",
+  "tags": [
+   "war",
+   "voice"
+  ],
+  "themes": [
+   "War and rulers",
+   "Speeches and commands"
+  ],
+  "episode": [
+   "War, conquest and empire"
+  ],
+  "text_nahuatl": "Yhuan huel no yehuatl oquichiuhtine[n] yn tlacatecolotl Huitzilopochtli, yn inteouh mexica, yn oquinnotztinen",
+  "text_spanish": "Y también él acostumbró que el tlacatecólotl Huitzilopochtli, dios de los mexica, los anduviera llamando.",
+  "summary_en": "In the praise of Tlacaelel as the man without whom Tenochtitlan would not have become great, the text adds that he also made it a custom that the tlacatecolotl Huitzilopochtli, god of the Mexica, 'went about calling them'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Séptima relación de las Différentes histoires originales, ed. and trans. Josefina García Quintana (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 2003), 108–9, fol. 166r.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/septima_relacion/405_04_04_1401-1450.pdf#page=38",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/septima_relacion/405_04_04_1401-1450.pdf#page=38"
+  ],
+  "images": [],
+  "related": [
+   "T11",
+   "S02"
+  ],
+  "page_fields": {
+   "b": "r7",
+   "y": "13 técpatl, 1440",
+   "np": "108",
+   "sp": "109",
+   "pp": "108–9",
+   "fol": "166r",
+   "up": "108"
+  },
+  "source_date_in_text": "13 técpatl, 1440"
+ },
+ {
+  "id": "S04",
+  "source": "chimalpahin",
+  "work": "Séptima relación",
+  "part": "Séptima relación",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 167v",
+  "page": "pp. 114–15",
+  "locator": "Séptima relación, pp. 114–15, fol. 167v; year entry: 6 tochtli, 1446",
+  "title": "Stone for the temple; war with Chalco",
+  "tags": [
+   "temple",
+   "chalco",
+   "war"
+  ],
+  "themes": [
+   "Temple building",
+   "Chalco and labour",
+   "War and rulers"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": "… ihcuac yn yn conitlania huehue Moteuhcçomatzin Ylhuicamina yhuan cihuacouatl yn tetl ynic quiteocaltizque ynteouh Huitzilopochtli, yn ayemo yn tepehualpan mexica, auh yehuatl ipampa yn ynic cuallanque Chalco tlahtoque.",
+  "text_spanish": "Cuando Moteuhczoma Ilhuicamina y el cihuacóatl solicitaron piedra para hacer el templo de su dios Huitzilopochtli, aún no eran gente conquistada por los mexica, y por esa causa los tlahtoque de Chalco se encolerizaron.",
+  "summary_en": "According to 'some ancient Mexica', the great war with Chalco begins this year. When Moteuhczoma Ilhuicamina and the cihuacoatl ask for stone for the temple of their god Huitzilopochtli, the Chalca are not yet conquered, and their rulers are angered.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Séptima relación de las Différentes histoires originales, ed. and trans. Josefina García Quintana (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 2003), 114–15, fol. 167v.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/septima_relacion/405_04_04_1401-1450.pdf#page=44",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/septima_relacion/405_04_04_1401-1450.pdf#page=44"
+  ],
+  "images": [],
+  "related": [
+   "T12"
+  ],
+  "page_fields": {
+   "b": "r7",
+   "y": "6 tochtli, 1446",
+   "np": "114",
+   "sp": "115",
+   "pp": "114–15",
+   "fol": "167v",
+   "up": "114"
+  },
+  "source_date_in_text": "6 tochtli, 1446"
+ },
+ {
+  "id": "S05",
+  "source": "chimalpahin",
+  "work": "Séptima relación",
+  "part": "Séptima relación",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 171v",
+  "page": "pp. 132–33",
+  "locator": "Séptima relación, pp. 132–33, fol. 171v; year entry: 1 ácatl, 1467",
+  "title": "The house begun a second time",
+  "tags": [
+   "temple"
+  ],
+  "themes": [
+   "Temple building"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": "Nican peuh ynic coppahuique yn ical in diablo yn Huitzilopochtli; yn quichiuhque yn mexica tenuchca.",
+  "text_spanish": "Aquí comenzó por segunda vez el trabajo de la casa del diablo Huitzilopochtli; lo hicieron los mexica tenuchca.",
+  "summary_en": "The same notice as in the Tercera relación for 1467: the Mexica Tenochca begin work on the house of the devil Huitzilopochtli a second time.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Séptima relación de las Différentes histoires originales, ed. and trans. Josefina García Quintana (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 2003), 132–33, fol. 171v.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/septima_relacion/405_04_05_1451-1500.pdf#page=18",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/septima_relacion/405_04_05_1451-1500.pdf#page=18"
+  ],
+  "images": [],
+  "related": [
+   "T14"
+  ],
+  "page_fields": {
+   "b": "r7",
+   "y": "1 ácatl, 1467",
+   "np": "132",
+   "sp": "133",
+   "pp": "132–33",
+   "fol": "171v",
+   "up": "132"
+  },
+  "source_date_in_text": "1 ácatl, 1467"
+ },
+ {
+  "id": "S06",
+  "source": "chimalpahin",
+  "work": "Séptima relación",
+  "part": "Séptima relación",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 177v",
+  "page": "pp. 154–55",
+  "locator": "Séptima relación, pp. 154–55, fol. 177v; year entry: 3 tochtli, 1482",
+  "title": "Tizocicatzin enlarges the temple; Chalca haul timber",
+  "tags": [
+   "temple",
+   "chalco"
+  ],
+  "themes": [
+   "Temple building",
+   "Chalco and labour"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": "Ypan in mohuiton panhuetz yn teocalli, yn ical Huitzilopochtli. Yehuatl quihueylli ypan tlahto yn tlahtohuani Tiçococatzin. Auh no yhcuac yancuica techtequiuhti tlahuillantli yn tichalca yn tlahtohuani Tiçococatzin;",
+  "text_spanish": "En éste fue cuando se derrumbó y se elevó el templo, la casa de Huitzilopochtli. Lo engrandeció por su orden el tlahtohuani Tizocicatzin. Y también entonces por primera vez nos hizo trabajar en el acarreo a nosotros los chalca, el tlahtohuani Tizocicatzin;",
+  "summary_en": "The temple, the house of Huitzilopochtli, is pulled down and raised again, and Tizocicatzin enlarges it. For the first time he makes 'us Chalca' do hauling labour: great trees are dragged from the slopes of Popocatepetl.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Séptima relación de las Différentes histoires originales, ed. and trans. Josefina García Quintana (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 2003), 154–55, fol. 177v.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/septima_relacion/405_04_05_1451-1500.pdf#page=40",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/septima_relacion/405_04_05_1451-1500.pdf#page=40"
+  ],
+  "images": [],
+  "related": [
+   "T15",
+   "T13"
+  ],
+  "page_fields": {
+   "b": "r7",
+   "y": "3 tochtli, 1482",
+   "np": "154",
+   "sp": "155",
+   "pp": "154–55",
+   "fol": "177v",
+   "up": "154"
+  },
+  "source_date_in_text": "3 tochtli, 1482"
+ },
+ {
+  "id": "S07",
+  "source": "chimalpahin",
+  "work": "Séptima relación",
+  "part": "Séptima relación",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 180v",
+  "page": "pp. 164–65",
+  "locator": "Séptima relación, pp. 164–65, fol. 180v; year entry: 8 ácatl, 1487",
+  "title": "Dedication: \"image of Huitzilopochtli\"",
+  "tags": [
+   "temple",
+   "sacr",
+   "carry"
+  ],
+  "themes": [
+   "Temple building",
+   "Captives and feasts",
+   "Teomama, image and bundle"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": "Auh ça no ypan in yn omomamal, yn omochalli yn teocalli, yn ical [c]atca tlacatecolotl yxiptla Huitzilopochtli; huel hueylhuitl yn quichiuhque yn mexica tenuchca",
+  "text_spanish": "Y también en este [año] se horadó, se estrenó el templo, la que era casa del tlacatecólotl imagen de Huitzilopochtli; muy grande fiesta hicieron los mexica tenuchca y allí mataron cautivos;",
+  "summary_en": "In the year of Ahuitzotzin's campaign against Tziuhcohuac, the temple, 'house of the tlacatecolotl, image of Huitzilopochtli', is pierced and inaugurated. The Mexica Tenochca hold a great feast and kill captives gathered from many places.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Séptima relación de las Différentes histoires originales, ed. and trans. Josefina García Quintana (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 2003), 164–65, fol. 180v.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/septima_relacion/405_04_05_1451-1500.pdf#page=50",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/septima_relacion/405_04_05_1451-1500.pdf#page=50"
+  ],
+  "images": [],
+  "related": [
+   "T17"
+  ],
+  "page_fields": {
+   "b": "r7",
+   "y": "8 ácatl, 1487",
+   "np": "164",
+   "sp": "165",
+   "pp": "164–65",
+   "fol": "180v",
+   "up": "164"
+  },
+  "source_date_in_text": "8 ácatl, 1487"
+ },
+ {
+  "id": "S08",
+  "source": "chimalpahin",
+  "work": "Séptima relación",
+  "part": "Séptima relación",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 187r",
+  "page": "pp. 188–89",
+  "locator": "Séptima relación, pp. 188–89, fol. 187r; year entry: 4 calli, 1509",
+  "title": "Envoys of \"the portent Huitzilopochtli\"",
+  "tags": [
+   "voice",
+   "chalco",
+   "epith"
+  ],
+  "themes": [
+   "Speeches and commands",
+   "Chalco and labour",
+   "Names and epithets"
+  ],
+  "episode": [],
+  "text_nahuatl": "otechhualmihualli yn amotlahtocauh yn tetzahuitl yn Huitzilopochtli; yn tolihtic yn acatl ihtic yn ihiyotl yn quimati; conmihtalhuia:",
+  "text_spanish": "nos ha enviado vuestro tlahtohuani el portento Huitzilopochtli; dentro de los tules, dentro de las cañas dispone su aliento, allí él dice:",
+  "summary_en": "Four envoys of Moteuhczoma tell Itzcahuatzin and Necuametzin of Tlalmanalco that 'your tlahtohuani, the portent (tetzahuitl) Huitzilopochtli' has sent them, and pass on his words to 'my grandfather Itzcahua and Necuametl'. Afterwards the Mexica mark out and take Chalcan land at Malinaltepec, Tenanyocan and Tlacuilocan for Moteuhczoma.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Séptima relación de las Différentes histoires originales, ed. and trans. Josefina García Quintana (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 2003), 188–89, fol. 187r.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/septima_relacion/405_04_06_1501-1549.pdf#page=10",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/septima_relacion/405_04_06_1501-1549.pdf#page=10"
+  ],
+  "images": [],
+  "related": [
+   "S04",
+   "T02"
+  ],
+  "page_fields": {
+   "b": "r7",
+   "y": "4 calli, 1509",
+   "np": "188",
+   "sp": "189",
+   "pp": "188–89",
+   "fol": "187r",
+   "up": "188"
+  },
+  "source_date_in_text": "4 calli, 1509"
+ },
+ {
+  "id": "S09",
+  "source": "chimalpahin",
+  "work": "Séptima relación",
+  "part": "Séptima relación",
+  "book": null,
+  "chapter": null,
+  "folio": "BnF, Ms. Mexicain 74, fol. 212v",
+  "page": "pp. 286–87",
+  "locator": "Séptima relación, pp. 286–87, fol. 212v; year entry: [1567], retrospect",
+  "title": "Huitzilton, \"later called Huitzilopochtli\"",
+  "tags": [
+   "man"
+  ],
+  "themes": [
+   "Man and god (euhemerism)"
+  ],
+  "episode": [
+   "Coatepec as a migration station",
+   "Death of the leader Huitzilopochtli; bones and bundle",
+   "Euhemerism and colonial polemic"
+  ],
+  "text_nahuatl": "ynic ce Huitzilton, <ynin> yn çatepan oquitocayotique Huitzilopochtli yn ohualcuauhtlahtotia, ynin oncan omiquico Cohuatepec, yn ihuicpa Tullan; … auh yn oyuh mic, quin oncan in quiteomatque yn mexica;",
+  "text_spanish": "el primero que venía fungiendo como su dirigente fue Huitzilton, a quien a la postre llamaron Huitzilopochtli y que venía como cuauhtlato; éste murió en Cohuatépec, hacia Tullan; los dirigió 53 años; y luego que murió, en seguida los mexica lo reconocieron allí como dios;",
+  "summary_en": "In a list of the leaders who brought the Mexica from Aztlan, the first is Huitzilton, 'later called Huitzilopochtli', who led them as cuauhtlato for 53 years and died at Cohuatepec, towards Tullan. Only after his death did the Mexica recognise him as a god. Cuauhtlequetzqui succeeded him. The editor's note gives 1064–1116, after the Memorial breve.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Domingo Francisco de San Antón Muñón Chimalpain Cuauhtlehuanitzin, Séptima relación de las Différentes histoires originales, ed. and trans. Josefina García Quintana (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 2003), 286–87, fol. 212v.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/septima_relacion/405_04_07_1550-1591.pdf#page=28",
+  "source_links": [
+   "https://historicas.unam.mx/publicaciones/publicadigital/libros/septima_relacion/405_04_07_1550-1591.pdf#page=28"
+  ],
+  "images": [],
+  "related": [
+   "M12",
+   "M01",
+   "M04"
+  ],
+  "page_fields": {
+   "b": "r7",
+   "y": "[1567], retrospect",
+   "np": "286",
+   "sp": "287",
+   "pp": "286–87",
+   "fol": "212v",
+   "up": "286"
+  },
+  "source_date_in_text": "[1567], retrospect"
+ }
+]

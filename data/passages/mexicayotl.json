@@ -1,0 +1,3109 @@
+[
+ {
+  "id": "MY-010",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§10",
+  "folio": null,
+  "page": "p. 12",
+  "locator": "Principio de la crónica, §10, p. 12",
+  "title": "Their inheritance: praying to Tetzahuitl Huitzilopochtli",
+  "tags": [
+   "polem",
+   "speech"
+  ],
+  "themes": [
+   "Christian polemic & “devil”",
+   "The god speaks & commands"
+  ],
+  "episode": [
+   "Euhemerism and colonial polemic"
+  ],
+  "text_nahuatl": "auh yn tlapial catca quitlatlauhtiaya quiteomatia yn aquin quitocayotiaya. tetzahuitl huitzilopochtli. catlahtohuaya. quinnotzaya. yhuan oyntlanne oquin mocniuhtiaya. in yehuantin Azteca. ynic yehica ynixpolihuia. yniz quitzonxiquipilli in teyollia yn teanimazhuan yn quinhuicaya ompa mictlan",
+  "text_spanish": "Era su herencia el rogar y rezar a quien se denominaba Tetzahuitl Huitzilopochtli, pues que él les hablaba, les aconsejaba, vivía entre ellos, y se hacía amigo de los aztecas; y por ello se perdían tantísimas almas que se llevaba al infierno.",
+  "summary_en": "The Aztecs' charge is to pray to and revere Tetzahuitl Huitzilopochtli, who speaks to them, counsels them and lives among them; the chronicler adds that through him countless souls went to hell.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 12, §10.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n40/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 12",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n40/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-012",
+   "MY-013",
+   "MY-025",
+   "MY-046"
+  ],
+  "page_fields": {
+   "n": 10,
+   "sec": 1,
+   "pr": "12",
+   "fp": "p. 12",
+   "np": "p. 12",
+   "src": [
+    [
+     "12",
+     40
+    ]
+   ],
+   "edition_paragraph_number": 10
+  }
+ },
+ {
+  "id": "MY-012",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§12",
+  "folio": null,
+  "page": "p. 13",
+  "locator": "Principio de la crónica, §12, p. 13",
+  "title": "The devil and the souls of the Mexica",
+  "tags": [
+   "polem"
+  ],
+  "themes": [
+   "Christian polemic & “devil”"
+  ],
+  "episode": [
+   "Euhemerism and colonial polemic"
+  ],
+  "text_nahuatl": "Auh cayuhqui yn ynquenin yniuhqui macicama yn yehuatl yn tlacatecolotl yniquiuh yehuantin Mexicayezque in cenca machioque yezque ynic tlamamauhtizque. ymacaxozque yn yenican nohuian yhuan ynixquich ynamoçanquezqui tzonxiquipilli in teyollia in te animahuan. in quinhuicaz ompa mictlan ynin ca Mexica. ynicconan ynin yeliz ynin tlamanitiliz. ynihu nican motocatoc tecpantoc.",
+  "text_spanish": "Y ya que de este modo comprende perfectamente el diablo, que entonces serán los mexicanos ejemplarísimos, para que se espanten, se amedrenten, por todas partes se llevará al infierno un infinito número de almas de ellos los mexicanos, cuando toma su vida y usos, como está asentado y arreglado aquí.",
+  "summary_en": "Continues the Christian frame of §10: the devil, understanding the Mexica would become exemplary, takes their souls to hell as their way of life is recorded here.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 13, §12.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n41/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 13",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n41/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-010",
+   "MY-013",
+   "MY-025",
+   "MY-046"
+  ],
+  "page_fields": {
+   "n": 12,
+   "sec": 1,
+   "pr": "13",
+   "fp": "p. 13",
+   "np": "p. 13",
+   "src": [
+    [
+     "13",
+     41
+    ]
+   ],
+   "edition_paragraph_number": 12
+  },
+  "why_included": "Not named in this paragraph; it continues the statement about Tetzahuitl Huitzilopochtli in §10–11."
+ },
+ {
+  "id": "MY-013",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§13",
+  "folio": null,
+  "page": "pp. 13–14",
+  "locator": "Principio de la crónica, §13, pp. 13–14",
+  "title": "Chapter 1: the departure, and the god's sister Malinalxoch",
+  "tags": [
+   "polem",
+   "migr",
+   "kin"
+  ],
+  "themes": [
+   "Christian polemic & “devil”",
+   "Migration from Aztlan",
+   "Malinalxoch & Copil"
+  ],
+  "episode": [
+   "Aztlan and the departure",
+   "Migration",
+   "Malinalxoch"
+  ],
+  "text_nahuatl": "Capitulo achto oncan mitohua ynin huallaliz ynimecoliz in yehuantin Mixica yn nican ypan yancuic Nueva España. yhuan ynixquich tlacatl ynoquin hualhuicaque calpolleque. yhuan ynquenin quihualhuicac ytlanhualla inyehuatl ynçan tlapic teutl huitzilopochtli. ynihueltiuh y tocaMalinalxoch.",
+  "text_spanish": "Capítulo primero, en que se habla de la salida, de la llegada de los mexicanos aquí a la Nueva España, y de cuánta gente trajeron acá, los que componían los \"calpulli\"; y de qué manera la trajo, vino con él la hermana del falso dios Huitzilopochtli, la llamada Malinalxoch.",
+  "summary_en": "Heading of the first chapter: the departure of the Mexica, the people of the calpulli they brought, and how the sister of the false god Huitzilopochtli, Malinalxoch, came with them.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 13–14, §13.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n41/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 13",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n41/mode/1up"
+   },
+   {
+    "label": "Page image, p. 14",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n42/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-010",
+   "MY-012",
+   "MY-025",
+   "MY-038"
+  ],
+  "page_fields": {
+   "n": 13,
+   "sec": 1,
+   "pr": "13–14",
+   "fp": "pp. 13–14",
+   "np": "pp. 13–14",
+   "src": [
+    [
+     "13",
+     41
+    ],
+    [
+     "14",
+     42
+    ]
+   ],
+   "edition_paragraph_number": 13
+  }
+ },
+ {
+  "id": "MY-025",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§25",
+  "folio": null,
+  "page": "p. 18",
+  "locator": "Principio de la crónica, §25, p. 18",
+  "title": "Leaving Aztlan carrying the \"devil\" Tetzahuitl Huitzilopochtli",
+  "tags": [
+   "polem",
+   "bundle",
+   "migr"
+  ],
+  "themes": [
+   "Christian polemic & “devil”",
+   "Teomamas & the carried god",
+   "Migration from Aztlan"
+  ],
+  "episode": [
+   "Aztlan and the departure",
+   "Migration",
+   "Teomamaque, bundle and carried god"
+  ],
+  "text_nahuatl": "Auh inic hualpanoque in Aztlan in Azteca Mexitin, acico oncan in Culhuacan quin oncan quihualantiquizque in Diablo tetzahuitl Huitzilopochtli in huallaque ce cihuatl itoca Chimalma ompaqui hualhuicaque in Aztlan Chicocca hualquiztiaque inic hualenenque.",
+  "text_spanish": "Cuando los aztecas, los mexicanos, pasaron de Aztlán acá, llegaron a Colhuacan; después salieron de allá para acá asiendo al \"diablo Tetzahuitl Huitzilopochtli\"; cuando vinieron, trajeron de Aztlan Chicoccan a una mujer llamada Chimalma, cuando salieron y caminaron hacia aquí.",
+  "summary_en": "The Aztecs pass from Aztlan to Colhuacan and set out carrying \"the devil Tetzahuitl Huitzilopochtli\"; they bring a woman named Chimalma from Aztlan Chicomoztoc.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 18, §25.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n46/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 18",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n46/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-013",
+   "MY-026",
+   "MY-027",
+   "MY-029"
+  ],
+  "page_fields": {
+   "n": 25,
+   "sec": 1,
+   "pr": "18",
+   "fp": "p. 18",
+   "np": "p. 18",
+   "src": [
+    [
+     "18",
+     46
+    ]
+   ],
+   "edition_paragraph_number": 25
+  }
+ },
+ {
+  "id": "MY-026",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§26",
+  "folio": null,
+  "page": "pp. 18–19",
+  "locator": "Principio de la crónica, §26, pp. 18–19",
+  "title": "Four teomamas carry the god in a chest",
+  "tags": [
+   "bundle",
+   "migr"
+  ],
+  "themes": [
+   "Teomamas & the carried god",
+   "Migration from Aztlan"
+  ],
+  "episode": [
+   "Migration",
+   "Teomamaque, bundle and carried god"
+  ],
+  "text_nahuatl": "Auh in ompa ic huallehuaque Azteca in Culhuacan nahuintin inquihualmamaque in tetzahuitl Huitzilopochtli toncohualonotia in teomamaque ce tlacatl itoca Iztacmixcohuatzin, auh inic ome itoca Apanecatl, inic ey itoca Tetzcacohuacatl, inic nahui cihuatl itoca Chimalma yehuantinin imotenehua teomamaque.",
+  "text_spanish": "Por eso, cuando partieron de Culhuacan acá los aztecas, fueron cuatro quienes cargaron al \"Tetzahuitl Huitzilopochtli\", quien venía en un cofre; los \"teomamas\" eran: una persona llamada Iztac Mixcoatzin, una segunda llamada Apanecatl, una tercera llamada Tetzcacoatl, y la cuarta la mujer llamada Chimalma; a éstos es a quienes se llama los \"teomamas\".",
+  "summary_en": "From Culhuacan four people carry Tetzahuitl Huitzilopochtli, who travels in a chest: Iztac Mixcoatzin, Apanecatl, Tetzcacoatl and the woman Chimalma. The carriers are called teomamas.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 18–19, §26.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n46/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 18",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n46/mode/1up"
+   },
+   {
+    "label": "Page image, p. 19",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n47/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-025",
+   "MY-027",
+   "MY-029",
+   "MY-049"
+  ],
+  "page_fields": {
+   "n": 26,
+   "sec": 1,
+   "pr": "18–19",
+   "fp": "pp. 18–19",
+   "np": "pp. 18–19",
+   "src": [
+    [
+     "18",
+     46
+    ],
+    [
+     "19",
+     47
+    ]
+   ],
+   "edition_paragraph_number": 26
+  }
+ },
+ {
+  "id": "MY-027",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§27",
+  "folio": null,
+  "page": "pp. 19–20",
+  "locator": "Principio de la crónica, §27, pp. 19–20",
+  "title": "The altar at the foot of the ahuehuete",
+  "tags": [
+   "temple",
+   "migr"
+  ],
+  "themes": [
+   "Temple, altar & cult",
+   "Migration from Aztlan"
+  ],
+  "episode": [
+   "Migration"
+  ],
+  "text_nahuatl": "Auh in oacico in quahuitl ytzintla, niman ye iquitzintlan oncan on motlallique in oncanicac cenca tomahuac in quauhuitl in ahuehuetl niman oncan contlallique in tlamomoztli ipan quitlallique in tetzahuitl Huitzilopochtli, inoocontlallique auh in ye iquezquilhuitiyoc niman conmanilique inimitac, niman yetlaquazquia, niman ye quicaqui aquin quinnotza inicpac huallahtohua ahuehuetl quimilhuia in oncan ancateonximica nican, amo amo panhuetziz, camotztlahuetizin ahuehuetl niman ic quicauhque in quiquaya cenca huecauh in totoloticatca niman içomiquanique Oquitlalcahuique in ahuehuetl, oneltic inotlahuic omotzineuh ininpan poztec in quahuitl in ahuehuetl, oncan oc nauhxiuhtique incatca Azteca Mexitin, inic oncan motlallico itzitlan mocehuiaya in ahuehuetl",
+  "text_spanish": "Cuando llegaron a donde se alza un árbol muy grueso, un ahuehuete, se asentaron inmediatamente a su pie; luego levantaron allá un pequeño altar, en el que pusieron y asentaron también al \"Tetzahuitl Huitzilopochtli\"; después de hallarse allí por varios días le ofrendaron luego sus provisiones, e inmediatamente, cuado ya iban a comer, oyeron que alguien, desde lo alto del ahuehuete, les hablaba, les decía: \"Venid acá quienes ahí estáis, no sea que caiga sobre vosotros, ya que mañana se derrumbará el árbol\"; por esto dejaron de inmediato lo que comían; y duró mucho lo que estaban ingiriendo; inmediatamente se apartaron, abandonaron la tierra y el ahuehuete; y sucedió que cuando amaneció se desgajó y rompió sobre de ellos el árbol, el ahuehuete; todavía permanecieron allá por cuatro años los aztecas, los mexicanos, cuando se establecieron, descansaron al pie del árbol.",
+  "summary_en": "At a great ahuehuete the migrants set up a small altar for Tetzahuitl Huitzilopochtli and make offerings; a voice from the tree warns them it will fall, and the tree breaks the next morning.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 19–20, §27.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n47/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 19",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n47/mode/1up"
+   },
+   {
+    "label": "Page image, p. 20",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n48/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-025",
+   "MY-026",
+   "MY-029",
+   "MY-049"
+  ],
+  "page_fields": {
+   "n": 27,
+   "sec": 1,
+   "pr": "19–20",
+   "fp": "pp. 19–20",
+   "np": "pp. 19–20",
+   "src": [
+    [
+     "19",
+     47
+    ],
+    [
+     "20",
+     48
+    ]
+   ],
+   "edition_paragraph_number": 27
+  }
+ },
+ {
+  "id": "MY-029",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§29",
+  "folio": null,
+  "page": "pp. 21–22",
+  "locator": "Principio de la crónica, §29, pp. 21–22",
+  "title": "The mimixcoa and the god's first command",
+  "tags": [
+   "speech",
+   "sacr",
+   "migr",
+   "polem"
+  ],
+  "themes": [
+   "The god speaks & commands",
+   "Sacrifice & killing",
+   "Migration from Aztlan",
+   "Christian polemic & “devil”"
+  ],
+  "episode": [
+   "Migration",
+   "Pact and commands of the god"
+  ],
+  "text_nahuatl": "Auh ye omito in quahuitl itzintla huecauhtica in ocompa catca in Azteca Zatepan in ohualpeuhque inotlica inpan oacico in tlatlatecollo huey comitl itlahuehuetztoque, ihuan cequintin mizquitl itzintlan huehuetztoque yehuantin inquintocayotia mimixcohua chicomentin in ce tlacatl itoca Xiuhneltzin, inic ome itoca Mimichtzin, inic ey in cihuatl inhueltiuh itoca Teoxahual, auh inoc nahuintin amohuelmomati inintoca Tlatlacatecollo oncan oquinnotz in Huitzilopochtli in yehuantin in Azteca in motenehuan teomamaque initemamacahuan inin itzlacateutl ye otiquitoque tlacpac inin toca teomamaque, no ihuan oquinotz in yehuatl inin teyacancauh inin tlatocauh in yehuantin Azteca Mexitin inompa catca onoya inipan inihtic in cenca huey altepetl Ciudad Aztlan Chicomoztoc yuhquimati quitocan inipan altepetl Aztlan Aztatlan imonoyan in Aztame inic motenehua Aztlan, inompacatqui in axcan in azo ye ompa in huel itlan inahuac in cenca hueyatentli, huey atoyatentli in quitocayotia in axcan in yehuantin Españoles in yancuic Mexico, Aztlan Chicomoztoc ye omito oncan quinnotz in Huitzilopochtli in Azteca in teomamaque quimilhui xiquimonanacan in huey comitl itlan cate yehuantin in yacato tequitizque.",
+  "text_spanish": "Ya se dijo que hace mucho que estuvieron los aztecas al pie del árbol, y después, cuando vinieron acá, cayeron sobre de ellos en el camino los demonios, que vinieron a caer junto a la biznaga, y algunos al pie del mezquite, los llamados \"mimixcoa\"; ocho de ellos, el primero de nombre Xiuhneltzin, el segundo de nombre Mimichtzin, el tercero, mujer, su hermana, de nombre Teoxahual, y no se sabe bien los nombres de los otros cuatro; allá llamó Huitzilopochtli a los aztecas denominados \"teomamas\" —arriba dijimos ya que a los cargadores de este falso dios se les denominaba \"teomamas\"—, así como al caudillo, al rey de los aztecas, de los mexicanos que estaban y radicaban en la gran \"ciudad\" de Aztlan Chicomoztoc, así como, digamos, en la ciudad de Aztlan Aztatlan, asiento de las garzas, que por eso se llama Aztlan —era allá por donde ahora quede tal vez muy próximo de las extensas costas, las extensas riberas, donde ahora llaman los \"españoles\" Nuevo México, Aztlan Chicomoztoc—, ya se dijo que llamó Huitzilopochtli a los aztecas \"teomamas\", y les dijo: \"Asid a aquellos que están al pie de la biznaga; ellos serán quienes primeramente paguen el tributo de su vida.\"",
+  "summary_en": "Demons called mimixcoa fall by the biznaga and the mesquite; Huitzilopochtli calls the teomamas and the ruler and orders them to seize those at the foot of the biznaga, who will be the first to pay the tribute of their lives. Includes the chronicler's remarks on the location of Aztlan.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 21–22, §29.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n49/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 21",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n49/mode/1up"
+   },
+   {
+    "label": "Page image, p. 22",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n50/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-026",
+   "MY-027",
+   "MY-030",
+   "MY-031"
+  ],
+  "page_fields": {
+   "n": 29,
+   "sec": 1,
+   "pr": "21–22",
+   "fp": "pp. 21–22",
+   "np": "pp. 21–22",
+   "src": [
+    [
+     "21",
+     49
+    ],
+    [
+     "22",
+     50
+    ]
+   ],
+   "edition_paragraph_number": 29
+  }
+ },
+ {
+  "id": "MY-030",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§30",
+  "folio": null,
+  "page": "p. 22",
+  "locator": "Principio de la crónica, §30, p. 22",
+  "title": "Huitzilopochtli gives the Mexica their name",
+  "tags": [
+   "name",
+   "migr"
+  ],
+  "themes": [
+   "Naming the Mexica",
+   "Migration from Aztlan"
+  ],
+  "episode": [
+   "Migration",
+   "The god's name and the name Mexica"
+  ],
+  "text_nahuatl": "Auh yuhquitotihui in huehuetque in ompa Aztlan ic hualquizque in Azteca ayemo intocacatca Mexitin zano quixquich ic monotza inic Azteca, auh yequin oncan inin titlatohua in quicuique intoca inic yemonotza Mexitin, auh yuhqui in inic macoque inyuhquitotihui huehuetque, yehuatl quintoca macac in Huitzilopochtli.",
+  "text_spanish": "Según cuentan los ancianos, cuando los aztecas vinieron de Aztlan no se llamaban todavía mexicanos, sino que aún se llamaban todos aztecas, y hasta después de esto que relatamos fué cuando tomaron el nombre, y se denominan mexicanos. Según esto, entonces se les dió dicho nombre: como dicen los ancianos, quien les dió el nombre fué Huitzilopochtli.",
+  "summary_en": "The elders say the Aztecs were not yet called Mexica when they left Aztlan; it was Huitzilopochtli who gave them the name.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 22, §30.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n50/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 22",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n50/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-029",
+   "MY-031",
+   "MY-032"
+  ],
+  "page_fields": {
+   "n": 30,
+   "sec": 1,
+   "pr": "22",
+   "fp": "p. 22",
+   "np": "p. 22",
+   "src": [
+    [
+     "22",
+     50
+    ]
+   ],
+   "edition_paragraph_number": 30
+  }
+ },
+ {
+  "id": "MY-031",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§31",
+  "folio": null,
+  "page": "pp. 22–23",
+  "locator": "Principio de la crónica, §31, pp. 22–23",
+  "title": "New name, bow, arrow and net",
+  "tags": [
+   "name",
+   "war"
+  ],
+  "themes": [
+   "Naming the Mexica",
+   "War & conquest"
+  ],
+  "episode": [
+   "The god's name and the name Mexica"
+  ],
+  "text_nahuatl": "Auh ça niman oncan oquin cuepilli inintoca in Azteca oquimilin axcan aocmo amotoca in amazteca yean Mexitin oncan noquin nacazpotonique inic oquicuique inintoca Mexitin inic axcan yemitohua Mexica, ihuan oncan noquin macac in mitl, ihuan tlahuitolli, ihuan chitatli in tle in acoyauh huel quimina in Mexitin.",
+  "text_spanish": "Entonces les cambió de inmediato el nombre a los aztecas, y les dijo: \"Ahora no os llamaréis ya aztecas, vosotros sois ya mexicanos\"; entonces, cuando tomaron el nombre de mexicanos, ahora se llaman mexicas, les embizmó las orejas, y también allá les dió la flecha, el arco y la redecilla con que lo que veían a lo alto lo flechaban muy bien los mexicanos.",
+  "summary_en": "The god tells them they are no longer Aztecs but Mexica, smears their ears with bird lime and gives them arrow, bow and net to shoot what they see above.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 22–23, §31.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n50/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 22",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n50/mode/1up"
+   },
+   {
+    "label": "Page image, p. 23",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n51/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-029",
+   "MY-030",
+   "MY-032"
+  ],
+  "page_fields": {
+   "n": 31,
+   "sec": 1,
+   "pr": "22–23",
+   "fp": "pp. 22–23",
+   "np": "pp. 22–23",
+   "src": [
+    [
+     "22",
+     50
+    ],
+    [
+     "23",
+     51
+    ]
+   ],
+   "edition_paragraph_number": 31
+  },
+  "why_included": "Not named in this paragraph; the speaker is Huitzilopochtli, named as the giver of the name in §30."
+ },
+ {
+  "id": "MY-032",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§32",
+  "folio": null,
+  "page": "pp. 23–25",
+  "locator": "Principio de la crónica, §32, pp. 23–25",
+  "title": "Promise of rule and tribute to Chalchiuhtlatonac",
+  "tags": [
+   "speech",
+   "war",
+   "rule"
+  ],
+  "themes": [
+   "The god speaks & commands",
+   "War & conquest",
+   "Rulers & lineage"
+  ],
+  "episode": [
+   "Pact and commands of the god"
+  ],
+  "text_nahuatl": "Auh in yehuantin Teomamaque quinotzque in yehuatl in tetiachcauh in quinyacana inintlatocauh Azteca Mexitin initoca catca Chalchiuhtlatonac, auh quilhui in yehuatl Huitzilopochtli in Chalchiuhtlatonac, tlaxihuallauh Chalchiuhtlatonactze, zamonequi huel cenca totechmonequi manima xitlatlamachi xitlatecpana inyuh yez, inyuh mochihuaz, intiquinhuicaz miec tlacatl, motlan yazque, auh ma ixquich in chicome calpolli oncan in pialhuan mochiuhtiazque in omoteneuhque in nican oaquimanque in huey comitl itlan, ohuehuetztoca, auh yehuantin in achi cenca tlapaltique chicahuaque Mexitin, mahuel cenca hualca ic ixachintin inic miequintin in macehualtin, yeica ipampa catiazque titotecatihui titotlallitihui, ihuan tiquinpehuatihui, inipan huey cemanahuatl onoque in macehualtin, auh yehica ipampa inehuatl neltiliztica namechilhuia, aompa namechihuatiuh antlatoque, an pipiltin inixquich ica inicnohuian ompa cemanahuac, auh inic antlatoque anyezque, onyezque, an quinpiezque amocan quexquichtin, amotzonquizque, amotlanqueyezque in amomacehualhuan in amech tlacallaquillizque in amech macazque in amo zan quexquich tlapanahuiahualca in Chalchihuitl, in coztic, teocuitlatl, in quetzalli, in quetzalitztli, intapachtli in tlapaltehuilotl, intlazotlaquêtizque, auh in nepapan ihuitl, ihuan amechmacazque in xiuhtototl in tlauhquechol in tzinitzca in ye ixquich in tlazoihuitl, auh itlapalcacahuatl in tlapapal ichcatl, camochianquittazque canelnotequiuh iconihualihualoc, auh yehuatl ica initlatol oquinquixti in yehuatl Chalchiuhtlatonac chicome Calpolli in macehualtin inquinpiaya inin tlapialhuan inin tlaquimilolhuan ininteohuan.",
+  "text_spanish": "Y los teomamas llamaron a su hermano mayor, a quien les acaudillaba y era rey de los mexicanos, cuyo nombre era el de Chalchiuhtlatonac, y le dijo Huitzilopochtli a Chalchiuhtlatonac: \"Ven, oh Chalchiuhtlatonac, y dispón con cuidado y método lo necesario para que lleves a las muchas gentes que contigo irán; y que sean pues herencia de cada uno de los siete \"calpulli\" aquellos que cogierais aquí, quienes habían caído junto a la biznaga; de los más fuertes y recios de los mexicanos, puesto que los naturales serán incontables, porque nos iremos a establecer, a radicar, y conquistaremos a los naturales que están establecidos en el universo; y por tanto os digo en toda verdad que os haré señores, reyes de cuanto hay por doquiera en el mundo; y cuando seáis reyes tendréis allá innumerables, interminables, infinitos vasallos, que os pagarán tributos, os darán innumerables, excelentísimas piedras preciosas, oro, plumas de quetzal, esmeraldas, corales, amatistas, las que vestirán primorosamente, así como las diversas plumas, el cotinga azul, el flamenco rojo, el \"tzinitzcan\", todas las plumas preciadas, y el cacao multicolor, y el algodón polícromo; y todo lo veréis, puesto que esta es en verdad mi tarea y para eso se me envió aquí\"; y por medio de esta plática sacó Chalchiuhtlatonac a los naturales de los siete \"calpulli\", quienes guardaban sus herencias, sus envoltorios, sus dioses.",
+  "summary_en": "Huitzilopochtli tells the leader Chalchiuhtlatonac to take the people of the seven calpulli and promises the Mexica lordship, countless vassals and tribute in precious stones, gold and feathers.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 23–25, §32.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n51/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 23",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n51/mode/1up"
+   },
+   {
+    "label": "Page image, p. 24",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n52/mode/1up"
+   },
+   {
+    "label": "Page image, p. 25",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n53/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-029",
+   "MY-030",
+   "MY-031"
+  ],
+  "page_fields": {
+   "n": 32,
+   "sec": 1,
+   "pr": "23–25",
+   "fp": "pp. 23–25",
+   "np": "pp. 23–25",
+   "src": [
+    [
+     "23",
+     51
+    ],
+    [
+     "24",
+     52
+    ],
+    [
+     "25",
+     53
+    ]
+   ],
+   "edition_paragraph_number": 32
+  }
+ },
+ {
+  "id": "MY-036",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§36",
+  "folio": null,
+  "page": "pp. 26–27",
+  "locator": "Principio de la crónica, §36, pp. 26–27",
+  "title": "Temples for Huitzilopochtli along the route",
+  "tags": [
+   "temple",
+   "migr"
+  ],
+  "themes": [
+   "Temple, altar & cult",
+   "Migration from Aztlan"
+  ],
+  "episode": [
+   "Migration"
+  ],
+  "text_nahuatl": "auh icana cenca huecahuaya, moteocaltiaya oncan quiquetzque inical initeouh in Huitzilopochtli, auh caoc no cequintin in quinhualhuicac inin teohuan inic mitohua in chicome calpolli in Mexica in huallaque, auh inic ce calpolli Yopica, inic ome calpolli, Tlacochcalca, inic yei calpolli, Huitznahuac, inic nahui calpolli, Cihuatecpaneca, inic macuilli calpolli, tlacatecpaneca, inic chicome calpolli, Izquiteca,",
+  "text_spanish": "Donde permanecían por bastante tiempo se hacían templos, erigían la morada de su dios, de Huitzilopochtli; puesto que trajeron además a sus otros dioses, se llaman así los siete \"calpulli\" de los mexicanos que vinieron: el primer \"calpulli\" es el de los \"yopica\", el segundo \"calpulli\" es el de los \"tlacochcalca\", el tercer \"calpulli\" es el de \"Huitznahuac\", el cuarto \"calpulli\" es el de los \"Cihuatecpaneca\" el quinto \"calpulli\" es el de los \"tlacatecpaneca\", y el séptimo \"calpulli\" es el de los \"izquiteca\".",
+  "summary_en": "Wherever they stay for some time they build the house of their god Huitzilopochtli; they also bring the gods of the seven calpulli, whose names follow.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 26–27, §36.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n54/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 26",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n54/mode/1up"
+   },
+   {
+    "label": "Page image, p. 27",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n55/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-042",
+   "MY-093",
+   "MY-094",
+   "MY-102"
+  ],
+  "page_fields": {
+   "n": 36,
+   "sec": 1,
+   "pr": "26–27",
+   "fp": "pp. 26–27",
+   "np": "pp. 26–27",
+   "src": [
+    [
+     "26",
+     54
+    ],
+    [
+     "27",
+     55
+    ]
+   ],
+   "edition_paragraph_number": 36
+  }
+ },
+ {
+  "id": "MY-038",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§38",
+  "folio": null,
+  "page": "pp. 28–29",
+  "locator": "Principio de la crónica, §38, pp. 28–29",
+  "title": "Why Huitzilopochtli abandons Malinalxoch",
+  "tags": [
+   "kin",
+   "migr"
+  ],
+  "themes": [
+   "Malinalxoch & Copil",
+   "Migration from Aztlan"
+  ],
+  "episode": [
+   "Migration",
+   "Malinalxoch"
+  ],
+  "text_nahuatl": "Auh in yehuatl initoca in Malinalxoch inihueltiuh in Huitzilopochtli, inic quicauh in otlipan mochintin initahuan caquicochcauhque ipampa amotlacatl catca cenca tlahuelilocayoti inquimotequiuhtia teyolloquani tecotzanani te ixcuepani teotlaxiliani, tecochmamani tecohuaqualtian, tecoloqualtiani ca mochi quinotza in petlazolcohuatl in tocatl, ihuan tlahuipochin mocuepa ca cenca huey tlahuelilloc, auh ca yehuatl inic amoconnec in Huitzilopochtli, inic amo quihualhuicac inihueltiuh initoca Malinalxoch in mochintin initahuan in zan quin cochcauhque,",
+  "text_spanish": "Cuando Huitzilopochtli dejó a su hermana Malinalxoch dormida en el camino, junto con todos sus padres, fué porque no era una persona humana, sino que se había convertido en una grandísima malvada, que se ocupaba en comer corazones y pantorrillas, en embaucar, adormecer y apartar del buen camino a las gentes, hacerlas que comiesen culebras y buhos, y tenía tratos con todo ciempiés y araña; siendo pues así una hechicera grandemente malvada, por lo que no la quiso Huitzilopochtli, y por ello no trajo acá a su hermana Malinalxoch, dejándola dormida junto con sus padres.",
+  "summary_en": "He leaves his sister Malinalxoch asleep on the road because she has become an evil sorceress who eats hearts and calves and leads people astray.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 28–29, §38.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n56/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 28",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n56/mode/1up"
+   },
+   {
+    "label": "Page image, p. 29",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n57/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-039",
+   "MY-040",
+   "MY-054",
+   "MY-056"
+  ],
+  "page_fields": {
+   "n": 38,
+   "sec": 1,
+   "pr": "28–29",
+   "fp": "pp. 28–29",
+   "np": "pp. 28–29",
+   "src": [
+    [
+     "28",
+     56
+    ],
+    [
+     "29",
+     57
+    ]
+   ],
+   "edition_paragraph_number": 38
+  }
+ },
+ {
+  "id": "MY-039",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§39",
+  "folio": null,
+  "page": "pp. 29–30",
+  "locator": "Principio de la crónica, §39, pp. 29–30",
+  "title": "\"War is my task\": the mission speech",
+  "tags": [
+   "speech",
+   "war",
+   "kin",
+   "migr"
+  ],
+  "themes": [
+   "The god speaks & commands",
+   "War & conquest",
+   "Malinalxoch & Copil",
+   "Migration from Aztlan"
+  ],
+  "episode": [
+   "Teomamaque, bundle and carried god",
+   "Pact and commands of the god"
+  ],
+  "text_nahuatl": "auh niman ohquito in tlamacazqui in Huitzilopochtli, auh quimilhuia initahuan in motenehua in teomamaque yecuel yehuantin initoca Quauhtlequetzqui, inic ome itoca Axollohua tlamacazqui, inic yei itoca Quauhcohuatl, inic nahui itoca Ocacaltzin, auh oquimilhui notahuane ca amonotequiuh in qui motequiuhtia in Malinalxoch in ompa inic oniquizaco inic onihuallihualoc ca mitl ca chimalli inonimacoc ca yaoyotl inotequiuh, auh canel chiquiuh canotzonteco inic niquittaz inohuian in altepetl, auh canitechiaz cani tenamiquiz in nauhcampa cani teatlitiz cani tetlamacaz, canican niquinnechicoz inepapantlaca, auh ca amo zannen cani quinpehua, inic niquittaz in Chalchiuhcalli, in teocuitlacalli, in quetzalcalli, in quetzalitzcalli, in tapachcalli, in tlapaltehuillocalli, inepapan ihuitl, in xiuhtototl, in tlauhquechol, in tzinitzca, in ye ixquich in tlazo ihuitl auh in tlapapalcacahuatl, in tlapapalichcatl camochiniquittaz, canel notequiuh ca iconihuallihualoc, auh inin notahuane ximitacatican matihui an canechca in titlamatihui, auh niman ohuallaque in oncan initocayocan in ocopipillah, niman huallehuaque oncan motlallico initocayocan Acahualtzinco, oncan huecahuaque oncan in xiuhmolpilli chiuhcnahui anozo ome acatl inin xiuhtlapohual in huehuetque. ye omito ihuan oncan quizque, oncan motlallique in Ocopipilla, ihuan initocayocan Acahualtzinco, auh niman icacico in oncan Cohuatepec inihuicpa in Tullan.",
+  "text_spanish": "Inmediatamente dijo Huitzilopochtli, el sacerdote, a sus padres, a los apellidados \"teomamas\", el primero de ellos llamado Cuauhtlequetzqui, el segundo llamado Axolohuâ, sacerdote, el tercero llamado Cuauhcoatl, y al cuarto, llamado Ocacaltzin: \"¡Oh, padres míos!, no es mi tarea el cuidar de Malinalxoch. Cuando salí, fuí enviado acá, diéronseme allá la flecha y el escudo, puesto que la guerra es mi tarea; para que mi voluntad rija en los poblados de todas las partes esperaré, me enfrentaré a, me encontraré con las gentes de los cuatro puntos cardinales, y les daré de beber, les daré algo, pues que reuniré aquí a las diversas gentes; empero, no las conquistaré inútilmente, sino para que vea yo la casa de piedras preciosas, la casa de oro, la casa de plumas de quetzal, la casa de esmeraldas, la casa de coral, la casa de amatistas, las diversas plumas, el cotinga azul, el flamenco rojo, el \"tzinitzcan\", todas las plumas preciadas, el cacao multicolor, y el algodón polícromo; todo lo veré, puesto que en verdad esta es mi tarea y para ello se me envió acá; por esto, ¡oh, padres míos!, avituallaos, y vamos pues, que allá están aquellos a quienes hemos de apresar\"; e incontinenti fueron al lugar llamado Ocopipila, luego vinieron y se asentaron en el lugar llamado Acahualtzinco, en que permanecieron cuando tuvo lugar la \"atadura de años\" 9, ó quizá 2-caña, según el cómputo de los ancianos. Ya se dijo que cuando salieron se asentaron en Ocopipila y en el sitio llamado Acahualtzinco, y en seguida vinieron por eso a salir allá por Coatepec, hacia Tullan.",
+  "summary_en": "Huitzilopochtli tells the teomamas that caring for Malinalxoch is not his task: he was given arrow and shield, war is his work, and he will meet the peoples of the four directions and see the houses of precious stones, gold and feathers. The march continues to Coatepec.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 29–30, §39.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n57/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 29",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n57/mode/1up"
+   },
+   {
+    "label": "Page image, p. 30",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n58/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-038",
+   "MY-040",
+   "MY-054",
+   "MY-056"
+  ],
+  "page_fields": {
+   "n": 39,
+   "sec": 1,
+   "pr": "29–30",
+   "fp": "pp. 29–30",
+   "np": "pp. 29–30",
+   "src": [
+    [
+     "29",
+     57
+    ],
+    [
+     "30",
+     58
+    ]
+   ],
+   "edition_paragraph_number": 39
+  }
+ },
+ {
+  "id": "MY-040",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§40",
+  "folio": null,
+  "page": "pp. 30–31",
+  "locator": "Principio de la crónica, §40, pp. 30–31",
+  "title": "Malinalxoch wakes abandoned",
+  "tags": [
+   "kin",
+   "migr"
+  ],
+  "themes": [
+   "Malinalxoch & Copil",
+   "Migration from Aztlan"
+  ],
+  "episode": [
+   "Malinalxoch"
+  ],
+  "text_nahuatl": "Auh in yehuatl inihueltiuh in Huitzilopochtli initoca Malinalxoch iniquac quicochcauhque inoquicxicauhque inohuallizac niman ye choca in Malinalxoch quimilhuia initahuan notahuan campantiazque canel otechnahualcauh inoquixtiuh in Huitzilopochtli campa nohuia in tlahueliloc auh matic temocan in tlalli in canin tiezque caye nohuian onohuac, auh niman oquittaque in tepetl itoca Texcaltepetl inicpac omotlallique auh quin tlatlauhtique in yehuantin oncan chaneque in Texcaltepeca. Niman oquimilhuique ca ye qualli oncan on ximotlallican icpac in Texcaltepetl, auh in yehuatl in Malinalxoch yeotli yehuey initi. Auh inotlacat iniconeuh in Malinalxoch oquichtli itoca Copil, inita itoca Chimalquauhtli tlatohuani Malinalco.",
+  "text_spanish": "Cuando la hermana de Huitzilopochtli, Malinalxoch, se despertó después de que la dejaron dormida, y a pie, lloró y dijo a sus padres: \"¡Oh, padres míos! ¿A dónde iremos?; puesto que ciertamente nos ha dejado furtivamente mi hermano mayor, Huitzilopochtli; ¿dónde habrá ido el bellaco? Busquemos, por tanto, la tierra a la que tengamos de ir, ya que por doquier hay gentes establecidas\"; en seguida vieron el monte llamado Texcaltepetl, sobre el cual se establecieron, suplicándoselo a los aborígenes del lugar, los texcaltepecanos, quienes de consuno les dijeron: \"Está bien, estableceos sobre el Texcaltepetl.\" Malinalxoch se hallaba ya encinta, y le abultaba mucho el vientre; y entonces nació el hijo de Malinalxoch, quien fué varón, y de nombre Copil, cuyo padre era el llamado Chimalcuauhtli, rey de Malinalco.",
+  "summary_en": "Malinalxoch wakes, laments that her elder brother Huitzilopochtli has left her secretly, and goes with her people to Texcaltepeticpac.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 30–31, §40.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n58/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 30",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n58/mode/1up"
+   },
+   {
+    "label": "Page image, p. 31",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n59/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-038",
+   "MY-039",
+   "MY-054",
+   "MY-056"
+  ],
+  "page_fields": {
+   "n": 40,
+   "sec": 1,
+   "pr": "30–31",
+   "fp": "pp. 30–31",
+   "np": "pp. 30–31",
+   "src": [
+    [
+     "30",
+     58
+    ],
+    [
+     "31",
+     59
+    ]
+   ],
+   "edition_paragraph_number": 40
+  }
+ },
+ {
+  "id": "MY-042",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§42",
+  "folio": null,
+  "page": "p. 32",
+  "locator": "Principio de la crónica, §42, p. 32",
+  "title": "Temple and cuauhxicalli at Coatepec",
+  "tags": [
+   "temple",
+   "coat"
+  ],
+  "themes": [
+   "Temple, altar & cult",
+   "Coatepec, Coyolxauh & the Centzonhuitznahua"
+  ],
+  "episode": [
+   "Coatepec as a migration station"
+  ],
+  "text_nahuatl": "auh in yehuantin in Mexica, niman ye quiquetza inin teocal inichan in Huitzilopochtli, niman ye quimana oncan in Quauhxicalli, ihuan in Yopico, ihuan Tlacochcalco, Huitznahuac, Tlacatecpan, Tzomolco, Atempan, Tezcacohuac, Tlamatzinco, Mollocotitla, Nonohualco, Cihuatecpan, Yzquitlan, Milnahuac, Cohuatlxoxouhcan, Aticpac, cahuel oncan quincenquixti quintecpan, quinpouh in ixquichtin tlatlacatecollo in yehuatl in Huitzilopochtli, cayeica in teyacancauh imachcauh in Diablosme,",
+  "text_spanish": "Erigen luego los mexicanos su templo, morada de Huitzilopochtli, colocan allá el \"cuauhxicalli\", así como a los dioses de los \"calpullis\" de \"Yopico\", y de \"Tlacochcalco\", \"Huitznahuac\", \"Tlacatecpan\". \"Tzomolco\", \"Atempan\", \"Tezcacoac\", \"Tlamatzinco\", \"Molocotitla\", \"Nonoalco\", \"Cihuatecpan\". \"Izquitlan\", \"Milnahuac\", \"Coatl Xoxouhcan\", \"Aticpac\": ciertamente, pues, reunió, arregló y contó Huitzilopochtli a los demonios todos, ya que él es el caudillo y principal de los \"diablos\".",
+  "summary_en": "At Coatepec the Mexica build the temple of Huitzilopochtli and set up the cuauhxicalli and the gods of the calpulli, whose names are listed.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 32, §42.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n60/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 32",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n60/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-043",
+   "MY-044",
+   "MY-045",
+   "MY-046"
+  ],
+  "page_fields": {
+   "n": 42,
+   "sec": 1,
+   "pr": "32",
+   "fp": "p. 32",
+   "np": "p. 32",
+   "src": [
+    [
+     "32",
+     60
+    ]
+   ],
+   "edition_paragraph_number": 42
+  }
+ },
+ {
+  "id": "MY-043",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§43",
+  "folio": null,
+  "page": "pp. 32–33",
+  "locator": "Principio de la crónica, §43, pp. 32–33",
+  "title": "The dammed water, the lake creatures and his songs",
+  "tags": [
+   "coat",
+   "speech",
+   "temple"
+  ],
+  "themes": [
+   "Coatepec, Coyolxauh & the Centzonhuitznahua",
+   "The god speaks & commands",
+   "Temple, altar & cult"
+  ],
+  "episode": [
+   "Coatepec as a migration station"
+  ],
+  "text_nahuatl": "auh in yehuatl in Huitzilopochtli niman ye quiteca, initlach niman ye quimana initzompan, auh niman ye ic queltzacua in atlauhtli, in tlamimilolli, oncan omotecac in atl otentimoma itencopa omochiuh in Huitzilopochtli, auh niman oquimilhui inittahuan yehuantin Mexica notahuane, ca ye omoma in atl xicaquican xictocacan huexotl, ihuan in ahuehuetl, in acatl, in tolli, atlacuezonalaxochitl, ihuan ye quixinachohua in mimichtin, en cueyame in axollome, in acociltin, aneneztin, ahuihuitlame in axaxayacatl in quatecomatl, yoyolli. Auh ihuan inizcahuitli, ihuan itoto me, in canauhtli, in yacacintli, in quechilton, in acatzanatl acollalauhque, tozcacoztizque, auh in Huitzilopochtli niman oquito inin izcahuitli, cahuel nonacayo, neconotlapallo. Auh niman oncan oqueuh inicuic cuicoya nohua mitotia in cuicatl itoca tlaxotecayotl, ihuan tecuilhuicuicatl, in oncan quitlalli.",
+  "text_spanish": "Y Huitzilopochtli planta de inmediato su juego de pelota, coloca su \"tzompantli\". E incontinenti obstruyeron el barranco, y la cuesta empinada, con lo cual se reunió, se represó el agua —esto se hizo por disposición de Huitzilopochtli—; y de inmediato dijo a sus padres, a los mexicanos: \"¡Oh, padres míos! puesto que ya se represó el agua plantad, sembrad sauces, ahuehuetes, cañas, carrizos, la flor del \"atlacuezonalli\";\" echan simiente los peces, las ranas, los renacuajos, los camaroncitos, los \"aneneztes\", los gusanillos de los pantanos, la mosca acuática, el insecto cabezudo, el gusanillo de las lagunas y los pájaros, el pato, el ánade, el \"quechilton\", el tordo, los de espaldas rojas, los de cuellos amarillos; dijo luego Huitzilopochtli: \"Este gusanillo de las lagunas es de veras cuerpo, sangre y color míos.\" Y de inmediato entonó allí sus cantos, que se cantaban y también se bailaban: el canto llamado \"Tlaxotecayotl\" y el \"Tecuilhuicuicatl\", que entonces compuso.",
+  "summary_en": "Huitzilopochtli lays out his ball court and skull rack; the water is dammed by his order and stocked with plants, fish and birds. He calls the izcahuitli \"my flesh, blood and colour\" and composes the songs Tlaxotecayotl and Tecuilhuicuicatl.",
+  "named_or_inferred": "named",
+  "check_note": "The printed Nahuatl reads \"ihuan itoto me\"; the Temoa digital text has \"in totome\". Quoted as printed; check the page before quoting the Nahuatl.",
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 32–33, §43.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n60/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 32",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n60/mode/1up"
+   },
+   {
+    "label": "Page image, p. 33",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n61/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-042",
+   "MY-044",
+   "MY-045",
+   "MY-046"
+  ],
+  "page_fields": {
+   "n": 43,
+   "sec": 1,
+   "pr": "32–33",
+   "fp": "pp. 32–33",
+   "np": "pp. 32–33",
+   "src": [
+    [
+     "32",
+     60
+    ],
+    [
+     "33",
+     61
+    ]
+   ],
+   "edition_paragraph_number": 43
+  }
+ },
+ {
+  "id": "MY-044",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§44",
+  "folio": null,
+  "page": "pp. 33–34",
+  "locator": "Principio de la crónica, §44, pp. 33–34",
+  "title": "The Centzonhuitznahua want to stay at Coatepec",
+  "tags": [
+   "coat"
+  ],
+  "themes": [
+   "Coatepec, Coyolxauh & the Centzonhuitznahua"
+  ],
+  "episode": [
+   "Coatepec: Coyolxauh and the Centzonhuitznahua killed"
+  ],
+  "text_nahuatl": "Auh niman oquitoque initahuan centzonhuitznahuatl quilhuia in yehuatl Huitzilopochtli, tlamacazque, caye nican yez in motequiuh inic tihualla in titechiaz, in tinenamiquiz in nauhcampa in tictotopehuaz in altepetl, inic ticaciz melchiquiuh montzonteco ica, ihuan moyollo mezomo, tlapallo, inic tiquittaz in titechtenehuilli inepapan chalchihuitl, in tlazotetl, in teocuitlatl, in quetzalli inepapan tlazoihuitl, in tlapapalcacahuatl, in tlapapalichcatl, ihuan inepapan xochitl, ihuan inepapan xochiqualli, inepapan netlamachtilli canel oticnelhuayoti, otictzonteconti, imaltepeuh in nican Cohuatepec, maye nican mocentlallica in motahuan imomacehualhuan in Azteca in Mexitin quitlatlauhtia in yehuantin in centzonhuitznahuatl.",
+  "text_spanish": "En seguida le dijeron a Huitzilopochtli sus tíos, los \"Centzonhuitznahuâ\", los sacerdotes: \"Aquí concluirá la tarea para la que viniste, para regir, para enfrentarte a las gentes de los cuatro puntos cardinales, para impulsar el poblado y asirlo con tu poder, para que veas lo que nos prometiste, las diversas gemas, las piedras preciosas, el oro, las plumas de quetzal, las diversas plumas preciosas, el cacao polícromo, el algodón multicolor, así como las varias flores y frutos, las diversas riquezas, ya que con verdad has fundamentado y encabezado tu poblado aquí en Coatepec, pues ya has reunido aquí a tus padres, a tus vasallos, a los aztecas, a los mexicanos\", suplícanle los \"Centzonhuitznahuâ\".",
+  "summary_en": "His uncles, the Centzonhuitznahua, tell Huitzilopochtli that his task is fulfilled here and that the town should remain at Coatepec.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 33–34, §44.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n61/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 33",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n61/mode/1up"
+   },
+   {
+    "label": "Page image, p. 34",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n62/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-042",
+   "MY-043",
+   "MY-045",
+   "MY-046"
+  ],
+  "page_fields": {
+   "n": 44,
+   "sec": 1,
+   "pr": "33–34",
+   "fp": "pp. 33–34",
+   "np": "pp. 33–34",
+   "src": [
+    [
+     "33",
+     61
+    ],
+    [
+     "34",
+     62
+    ]
+   ],
+   "edition_paragraph_number": 44
+  }
+ },
+ {
+  "id": "MY-045",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§45",
+  "folio": null,
+  "page": "pp. 34–35",
+  "locator": "Principio de la crónica, §45, pp. 34–35",
+  "title": "He kills Coyolxauhcihuatl at Teotlachco",
+  "tags": [
+   "coat",
+   "war",
+   "sacr"
+  ],
+  "themes": [
+   "Coatepec, Coyolxauh & the Centzonhuitznahua",
+   "War & conquest",
+   "Sacrifice & killing"
+  ],
+  "episode": [
+   "Coatepec: Coyolxauh and the Centzonhuitznahua killed"
+  ],
+  "text_nahuatl": "Auh niman oquallan in Huitzilopochtli, niman oquimilhui tleinanquitohua cuixamehuan an quimatin cuix amotequiuh cuix an expanahuia ca nehuatl nicmati in tlein nicchihuaz, auh niman ye mochichihua in Huitzilopochtli in oncan inichan in teocalticpac in on mochichiuh inic on moyaoachichiuh zan ic onecuitl inic on moxaxauh in qui mixteyayahualti, ihuan ichimal in concuic inic quinnamic initlahuan, inicmicalque oncan ininan Huitzilopochtli itoca Coyolxauhcihuatl inon moyaochichiuh niman yehuitz, inquinpoloquiuh, in quinmictiquiuh initlahuan in centzonhuitznahuatl oncan in teotlachco in quinqua initlahuan, auh in yehuatl ininan in quimonantica initoca Coyolxauhcihuatl catca niman achtopa itech opeuh in quimicti in oncan teotlachco, quiquechcoton oncan quiqua yehuatl iniyollo in Coyolxauhcihuatl quiqua in Huitzilopochtli.",
+  "text_spanish": "Al punto se enojó Huitzilopochtli y les dijo luego: \"¿Qué es lo que decís? ¿Qué acaso sabéis vosotros, u os compete a vosotros, o tal vez me sobrepujáis? Que yo sé lo que he de hacer\"; e incontinenti apercíbese Huitzilopochtli en su morada, en el templo se aprestó, se armó para la guerra, precisamente con miel fué con lo que se pintó todo; entonces cercó a cada uno, y tomó su escudo, con que se enfrentó a sus tíos, con el que escaramuzaron —estaba allá la madre de Huitzilopochtli, llamada Coyolxauhcihuatl—; en cuanto se preparó para la guerra viene luego, a destruir y matar a sus tíos, a los \"Centzonhuitznahuâ\"; allá en Teotlachco cómese a sus tíos y a su madre, a la que había tomado por madre, la llamada Coyolxauhcihuatl; por ella fué por quien comenzó cuando la mató en Teotlachco, y la degolló y se le comió el corazón.",
+  "summary_en": "Angered, Huitzilopochtli arms himself in his temple, attacks the Centzonhuitznahua at Teotlachco and kills Coyolxauhcihuatl.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 34–35, §45.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n62/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 34",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n62/mode/1up"
+   },
+   {
+    "label": "Page image, p. 35",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n63/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-043",
+   "MY-044",
+   "MY-046",
+   "MY-047"
+  ],
+  "page_fields": {
+   "n": 45,
+   "sec": 1,
+   "pr": "34–35",
+   "fp": "pp. 34–35",
+   "np": "pp. 34–35",
+   "src": [
+    [
+     "34",
+     62
+    ],
+    [
+     "35",
+     63
+    ]
+   ],
+   "edition_paragraph_number": 45
+  }
+ },
+ {
+  "id": "MY-046",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§46",
+  "folio": null,
+  "page": "p. 35",
+  "locator": "Principio de la crónica, §46, p. 35",
+  "title": "The Centzonhuitznahua found with their hearts eaten",
+  "tags": [
+   "coat",
+   "sacr",
+   "polem"
+  ],
+  "themes": [
+   "Coatepec, Coyolxauh & the Centzonhuitznahua",
+   "Sacrifice & killing",
+   "Christian polemic & “devil”"
+  ],
+  "episode": [
+   "Coatepec: Coyolxauh and the Centzonhuitznahua killed"
+  ],
+  "text_nahuatl": "Auh in Coyolxauh ca ihueltiuh catca in centzonhuitznahuatl, auh iniquac inoquin quayohualnepantla, auh inotlathuic tlahuizcalpan, niman oquimittaque initahuan inimacehualhuan in Mexica, zamochielcoyontoque in Coyolxauh, ihuan in centzonhuitznahua, in oncan teotlachco aocmo tley iniyollo mochioquiqua in Huitzilopochtli, ca cenca huey tzitzimitl, huey colleletli omochiuh in Huitzilopochtli.",
+  "text_spanish": "Coyolxauh era la hermana mayor de los \"Centzonhuitznahuâ\"; cuando se los comió era medianoche, y al llegar el alba vieron sus padres, sus vasallos, los mexicanos, que todos están agujerados precisamente del pecho, Coyolxauh y los \"Centzonhuitznahuâ\", allá en Teotlachco; que nada queda ya de sus corazones, que Huitzilopochtli se los comió todos, con lo cual se volvió gran duende, grandísimo diablo.",
+  "summary_en": "At dawn the Mexica find Coyolxauh and the Centzonhuitznahua pierced in the chest at Teotlachco; Huitzilopochtli has eaten their hearts. The chronicler calls him a great devil.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 35, §46.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n63/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 35",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n63/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-044",
+   "MY-045",
+   "MY-047",
+   "MY-048"
+  ],
+  "page_fields": {
+   "n": 46,
+   "sec": 1,
+   "pr": "35",
+   "fp": "p. 35",
+   "np": "p. 35",
+   "src": [
+    [
+     "35",
+     63
+    ]
+   ],
+   "edition_paragraph_number": 46
+  }
+ },
+ {
+  "id": "MY-047",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§47",
+  "folio": null,
+  "page": "pp. 35–36",
+  "locator": "Principio de la crónica, §47, pp. 35–36",
+  "title": "He breaks the dam and the lake dries up",
+  "tags": [
+   "coat",
+   "migr"
+  ],
+  "themes": [
+   "Coatepec, Coyolxauh & the Centzonhuitznahua",
+   "Migration from Aztlan"
+  ],
+  "episode": [
+   "Coatepec: Coyolxauh and the Centzonhuitznahua killed"
+  ],
+  "text_nahuatl": "Auh in Mexica cenca omomauhtique, auh inyehuantin in centzonhuitznahuatl, inic momatia in oncan Cohuatepec oncan yez in altepetl, ye oncan Mexico yez, auh ca amoquinec in yehuatl Huitzilopochtli, niman quicuitlaco yoni in atlquichitinin inic queltzaca in atlauhtli in oncan catca in oncan mania in atl, niman mochihuac in ahuehuetl in huexotl, in acatl, in tolli, in atlacuezonalxochitl, auh mochimicque in anemia in michin, in cueyatl, axollotl, axaxayacatl, in quatecomatl, yoyolli, ihuan acocillin, aneneztin, ihuan opoliuhque omochiyahque in cacanauhtin, yacatzintin, quachiltin, inteotzaname, in aztatl, in acoltlatlauhque, tozcacoztique, in ye ixquich totome,",
+  "text_spanish": "Los mexicanos se espantaron mucho: los \"Centzonhuitznahuâ\" creían que en Coatepec quedaría el poblado, que allí sería México, pero como Huitzilopochtli no lo quiso así, de inmediato horadó lo que contenía el agua, destruyó lo que obstruía el barranco aquél, en que estaba el agua; acto seguido se secó todo: el ahuehuete, el sauce, la caña, el carrizo, el \"atlacuezonalli\", y se murió todo cuanto vivía en el agua: el pez, la rana, el renacuajo, el insecto cabezudo, la mosca pantanera, el camaroncito, los \"aneneztes\"; y se desbandaron, se fueron todos los patos, los ánades, las avefrías, los estorninos, la garza, los de cuellos amarillos, los de las espaldas coloradas, los pájaros todos.",
+  "summary_en": "Because he did not want the town at Coatepec, Huitzilopochtli breaks the dam; the water runs out and the trees, plants and creatures dry up.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 35–36, §47.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n63/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 35",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n63/mode/1up"
+   },
+   {
+    "label": "Page image, p. 36",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n64/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-044",
+   "MY-045",
+   "MY-046",
+   "MY-048"
+  ],
+  "page_fields": {
+   "n": 47,
+   "sec": 1,
+   "pr": "35–36",
+   "fp": "pp. 35–36",
+   "np": "pp. 35–36",
+   "src": [
+    [
+     "35",
+     63
+    ],
+    [
+     "36",
+     64
+    ]
+   ],
+   "edition_paragraph_number": 47
+  }
+ },
+ {
+  "id": "MY-048",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§48",
+  "folio": null,
+  "page": "p. 36",
+  "locator": "Principio de la crónica, §48, p. 36",
+  "title": "Departure from Coatepec; year binding 2-Reed",
+  "tags": [
+   "coat",
+   "migr"
+  ],
+  "themes": [
+   "Coatepec, Coyolxauh & the Centzonhuitznahua",
+   "Migration from Aztlan"
+  ],
+  "episode": [
+   "Coatepec as a migration station"
+  ],
+  "text_nahuatl": "auh niman yehual peuh in Huitzilopochtli in quinhualhuicac initahuan inimacehualhuan in Mexica, auh in oncan Cohuatepec oncan quilpique inin xiuhtlalpohual Ome acatl.",
+  "text_spanish": "En seguida partió Huitzilopochtli, trajo acá a sus padres, a sus vasallos, a los mexicanos. Entonces \"ataron\" los mexicanos, allá en Coatepec, su cuenta anual 2-caña.",
+  "summary_en": "Huitzilopochtli leads the Mexica on from Coatepec; there they bind their years in 2-Reed.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 36, §48.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n64/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 36",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n64/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-044",
+   "MY-045",
+   "MY-046",
+   "MY-047"
+  ],
+  "page_fields": {
+   "n": 48,
+   "sec": 1,
+   "pr": "36",
+   "fp": "p. 36",
+   "np": "p. 36",
+   "src": [
+    [
+     "36",
+     64
+    ]
+   ],
+   "edition_paragraph_number": 48
+  }
+ },
+ {
+  "id": "MY-049",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§49",
+  "folio": null,
+  "page": "pp. 36–37",
+  "locator": "Principio de la crónica, §49, pp. 36–37",
+  "title": "Born in 1-Flint (1168)",
+  "tags": [
+   "bundle",
+   "rule"
+  ],
+  "themes": [
+   "Teomamas & the carried god",
+   "Rulers & lineage"
+  ],
+  "episode": [],
+  "text_nahuatl": "Auh ce tecpatl 1168, in tonalli ipan tlacat in Huitzilopochtli, ipan compehualti in teyacanaliz yotl in teomama initoca Quauhtlequetzqui, inic quin yacan Mexica.",
+  "text_spanish": "1-pedernal, \"1168\", fué el signo en que nació Huitzilopochtli; en él inició el \"caudillaje\" el \"teomama\" llamado Cuauhtlequetzqui, quien acaudilló entonces a los mexicanos.",
+  "summary_en": "1-Flint, 1168, is the sign in which Huitzilopochtli was born; the teomama Cuauhtlequetzqui begins to lead the Mexica.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 36–37, §49.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n64/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 36",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n64/mode/1up"
+   },
+   {
+    "label": "Page image, p. 37",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n65/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-025",
+   "MY-026",
+   "MY-027",
+   "MY-029"
+  ],
+  "page_fields": {
+   "n": 49,
+   "sec": 1,
+   "pr": "36–37",
+   "fp": "pp. 36–37",
+   "np": "pp. 36–37",
+   "src": [
+    [
+     "36",
+     64
+    ],
+    [
+     "37",
+     65
+    ]
+   ],
+   "edition_paragraph_number": 49
+  }
+ },
+ {
+  "id": "MY-053",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§53",
+  "folio": null,
+  "page": "p. 39",
+  "locator": "Principio de la crónica, §53, p. 39",
+  "title": "Orders to the teomamas before Chapultepec",
+  "tags": [
+   "speech",
+   "migr"
+  ],
+  "themes": [
+   "The god speaks & commands",
+   "Migration from Aztlan"
+  ],
+  "episode": [
+   "Migration",
+   "Teomamaque, bundle and carried god",
+   "Chapultepec"
+  ],
+  "text_nahuatl": "Auh niman oncan ye quinnahuatia in Mexica in yehuatl in Huitzilopochtli ye quimilhuia in yehuantin teomamaque initoca Quauhtlequetzqui, inic ome itoca Axollohua tlamacazqui, ihuan inic ey itoca Ococaltzin, auh in yehuantinin in teomamaque oquimilhui in Huitzilopochtli, notahuane in tlein mochihuaz, ocxicchiyecanca anquittazque tlaoc xicchiyecan ca nehuatl nicmati ximochicahuacan, ximotlapallocan, ximochichicahuacan, ximocencahuacan macamo nican in tiezque, oc nechca in titlamatihui in oncan titlapiezque. Ahuinin maoctiquinchiyecan in techpolloquihui ontlamantin in yehuitze.",
+  "text_spanish": "E inmediatamente da Huitzilopochtli órdenes a los \"teomamas\", a los llamados Cuauhtlequetzqui, el segundo Axolohuâ, sacerdote, y el tercero, llamado Ococaltzin; díjoles Huitzilopochtli: \"¡Oh, padres míos!, esperad aún por aquello que ha de hacerse, pues lo veréis, pero esperadlo todavía, que yo lo sé; esforzaos, atreveos, reforzaos, arreglaos, ya que no es aquí donde estaremos, sino que aún más allá están a quienes cautivaremos, a quienes regiremos; y además, esperemos a quienes nos vengan a destruir, que de ellos vienen ya dos clases.\"",
+  "summary_en": "Huitzilopochtli tells the teomamas Cuauhtlequetzqui, Axolohua and Ococaltzin to wait for what is coming and to take courage.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 39, §53.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n67/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 39",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n67/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [],
+  "page_fields": {
+   "n": 53,
+   "sec": 1,
+   "pr": "39",
+   "fp": "p. 39",
+   "np": "p. 39",
+   "src": [
+    [
+     "39",
+     67
+    ]
+   ],
+   "edition_paragraph_number": 53
+  }
+ },
+ {
+  "id": "MY-054",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§54",
+  "folio": null,
+  "page": "pp. 39–41",
+  "locator": "Principio de la crónica, §54, pp. 39–41",
+  "title": "Copil learns of his uncle",
+  "tags": [
+   "kin"
+  ],
+  "themes": [
+   "Malinalxoch & Copil"
+  ],
+  "episode": [
+   "Malinalxoch",
+   "Copil"
+  ],
+  "text_nahuatl": "Auh in yehuatl initoca Mallinalxoch, inihueltiuh in Huitzilopochtli oquilhui iniconeuh in yehuatl initoca Copil quilhuia nonantzine ca cenca nicmati onca moquichtiuh, niman oquilhui caquemaca caonca in motla itoca Huitzilopochtli, inic nechcauh zan nechcochcauh, nechnahualcauh in Otlipan, auh niman ic nican titotlallique in texcal tepeticpac niman oquitto in Copil cayequalli nonantzine ca ye nehuatl nicmati canic temotiuh in cani notla huelmatito, in canin omatlallito canic popollotiuh, canic quatiuh. Auh cani quinpopollotiuh cani quinpehuatiuh inoquinhuicac initahuan inimacehualhuan, auh cacenca nicmati in ixquich in emac initechpouhqui in quittaz in qui mahuizoz inepapan netlamachtilli, auh ca nehuatl niyezcanehuatl nonemachez in ixquich inepapan Chalchihuitl, in teocuitlatl, in quetzalli, inepapan ihuitl in tlapapalcacahuatl intlapapalichcatl, inepapan xochitl, inepapan xochiqualli, auh inin nonantzine macaxitlaxoya yeniyauh nictemotiuh in tlahueliloc notlah, cenca xinechmoxilli",
+  "text_spanish": "A la llamada Malinalxoch, la hermana de Huitzilopochtli, le dijo su hijo, el llamado Copil: \"¡Oh, madre mía!, sé bien que existe un hermano mayor tuyo\"; y díjole ella: \"¡Pues sí!, existe un tu tío, de nombre Huitzilopochtli, que cuando me abandonó secretamente en el camino me dejó dormida precisamente, y por ello nos asentamos después aquí en Texcaltepec\"; y de inmediato dijo Copil: \"Está bien, oh madre mía; puesto que ya lo sé iré a buscarle adonde se fué a acomodar, a asentarse, e iré a destruirle y comérmele, y a desbaratar y conquistar a los que trajo, a sus padres y a sus vasallos; y bien sé ·qué botín corresponde a quien vea, admire la variada riqueza; e iré pues, con conocimiento de todas las diversas piedras preciosas, del oro, de las plumas de \"quetzal\", de la diversa pluma, del cacao polícromo, del algodón multicolor, de las diversas flores y frutos; mas de esto no te lamentes, oh madre mía: voy ya a buscar al bellaco de mi tío; espoléame mucho.\"",
+  "summary_en": "Copil asks his mother Malinalxoch about her elder brother; she tells how Huitzilopochtli abandoned her asleep. Copil sets out to destroy him.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 39–41, §54.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n67/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 39",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n67/mode/1up"
+   },
+   {
+    "label": "Page image, p. 40",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n68/mode/1up"
+   },
+   {
+    "label": "Page image, p. 41",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n69/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-039",
+   "MY-040",
+   "MY-056",
+   "MY-057"
+  ],
+  "page_fields": {
+   "n": 54,
+   "sec": 1,
+   "pr": "39–41",
+   "fp": "pp. 39–41",
+   "np": "pp. 39–41",
+   "src": [
+    [
+     "39",
+     67
+    ],
+    [
+     "40",
+     68
+    ],
+    [
+     "41",
+     69
+    ]
+   ],
+   "edition_paragraph_number": 54
+  }
+ },
+ {
+  "id": "MY-056",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§56",
+  "folio": null,
+  "page": "pp. 42–43",
+  "locator": "Principio de la crónica, §56, pp. 42–43",
+  "title": "Huitzilopochtli kills Copil at Tepetzinco",
+  "tags": [
+   "kin",
+   "sacr"
+  ],
+  "themes": [
+   "Malinalxoch & Copil",
+   "Sacrifice & killing"
+  ],
+  "episode": [
+   "Copil"
+  ],
+  "text_nahuatl": "Auh in yehuatl in Huitzilopochtli, niman huello quimahuelloquitac in ca yehuatl inimach inyehuey initoca Copil, niman oquimilhui initahuan, notahuane ximochichihuacan, ximocencahuacan ca ye huitz in tlahueliloc inomach, yeniyauh nicpopolotiuh nicmictiz, auh niman oquinamiz in oncan itocayocan Tepetzinco, auh inoquittac oquilhui, ac tehuatl campa tihuitz quihualilhui canehuatl occeppa conilhui campa mochan quihualilhui ca ompa in Texcal Tepeticpac, niman oquitto in Huitzilopochtli, ca ye qualli cuix amo tehuatl, inomichiuh inohueltiuh in Malinalxoch, niman oquito in Copil caquemaca canehuatl, auh cani mitzaciz, canimitzpopolotiuh tleipampa in ticochcauh, inticnahualcauh inonantzin, auh ca nimitz tlatlatiz conilhui in Huitzilopochtli, cayequalli tlachihuallauh, niman yeic monahualtotoca, niman ocacique in Copil in oncan Tepetzinco, auh iniquac inomic caniman quiquechcoton, niman ye queltequi inoquel tecconanilli iniyollo, auh icpac quitlalli in Tepetzintli initzonteco in axcan ye itocayocan Acopilco, auh itzonteco in Copil oncan mic.",
+  "text_spanish": "De inmediato ve, sabe Huitzilopochtli que su sobrino, el llamado Copil, ya es grande, y les dice luego a sus padres: \"Oh, padres míos, ¡preparaos, arreglaos, puesto que ya viene el bellaco de mi sobrino!; voy ya a destruirle, daréle muerte\", y acto seguido le encontró allá en el lugar de nombre Tepetzinco, y en cuanto le vió le dijo: \"¿Quién eres?, ¿de dónde vienes?\", y le respondió Copil: \"Pues yo\"; y le dijo nuevamente: \"¿Dónde queda tu morada?\"; le respondió: \"Allá en Texcaltepeticpac\"; después le dijo Huitzilopochtli: \"Está bien; ¿acaso no eres tú a quien diera a luz mi hermana Malinalxoch?\", y Copil dijo luego: \"¡Sí, soy yo!; te apresaré y destruiré porque cuando abandonaste furtivamente a mi madrecita la dejaste dormida\"; \"pues yo te mataré\", le dijo Huitzilopochtli; \"está bien; ¡vente pues!\"; luego se persiguen cautelosamente el uno al otro; luego agarraron a Copil allí, en Tepetzinco; y en cuanto murió le degolló al punto, le abrió el pecho y le tornó el corazón; y la cabeza la puso sobre el cerrito que es ahora el lugar llamado Acopilco, y allí murió la cabeza de Copil.",
+  "summary_en": "Huitzilopochtli warns the Mexica that his nephew Copil is coming, meets him at Tepetzinco, kills and beheads him and takes his heart; the head is placed on the hill now called Acopilco.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 42–43, §56.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n70/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 42",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n70/mode/1up"
+   },
+   {
+    "label": "Page image, p. 43",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n71/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-039",
+   "MY-040",
+   "MY-054",
+   "MY-057"
+  ],
+  "page_fields": {
+   "n": 56,
+   "sec": 1,
+   "pr": "42–43",
+   "fp": "pp. 42–43",
+   "np": "pp. 42–43",
+   "src": [
+    [
+     "42",
+     70
+    ],
+    [
+     "43",
+     71
+    ]
+   ],
+   "edition_paragraph_number": 56
+  }
+ },
+ {
+  "id": "MY-057",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§57",
+  "folio": null,
+  "page": "pp. 43–44",
+  "locator": "Principio de la crónica, §57, pp. 43–44",
+  "title": "Copil's heart thrown into the reeds",
+  "tags": [
+   "kin",
+   "speech",
+   "found"
+  ],
+  "themes": [
+   "Malinalxoch & Copil",
+   "The god speaks & commands",
+   "Founding of Tenochtitlan"
+  ],
+  "episode": [
+   "Teomamaque, bundle and carried god",
+   "Copil"
+  ],
+  "text_nahuatl": "Auh in yehuatl in Huitzilopochtli inoconmicti, niman ye ihualmotlallotia ica, iniyollo in Copil, auh in yehuatl in Teomama initoca Quauhtlequetzqui quinamictiuh in Huitzilopochtli, inoquinamic oquilhui oticmihiyohuilti tlamacazque oquihualilhui tlaxihuallauh Quauhtlequetzque, izca in yollo in tlahueliloc in Copil, ca onicmictito, auh xicmotlalochti in Tollitic in Acahitic ic tiquittaz oncan mani tepetlatl oncan mocehui in Quetzalcohuatl iniquac yah, auh in icpal centetl tlauh ye centetl tlitic, oncan timoquetzaz in tocon mayahuiz in yehuatl iniyollo in Copil, auh niman ye ic huitz in Quauhtlequetzqui in quimayahuitz yollotli inonacico in oncan oquitlatenehuilli, niman oquittac in tepetlatl, oncan moquetz in conmayauh yollotli, niman ompahuetzito in tollotic, in acaihtic, niman ye ic oncan mocuepa in oconmayauhuito in yollotli in yehuatl in Quauhcohuatl, annozo Quauhtlequetzqui contlamantilia inin tlatol huehuetque in ac yehuatl quimayahuico yollotli ipampa ce tlacatl in Quauhtlequetzqui nocetlacatl in Quauhcohuatl inic ocacico tehuan in Tenochtitlan, auh in Quauhtlequetzqui oncan mic in Chapoltepec ipan Ce calli xihuitl 1285 años. Auh in axcan tictocayotia Tlalcocomocco in oncan moquetz in Quauhcohuatl inic quimayahuico yollotli.",
+  "text_spanish": "En cuanto le hubo muerto Huitzilopochtli echó a correr con el corazón de Copil, yendo a encontrarle el teomama llamado Cuauhtlequetzqui, quien al encontrarle le dijo: \"¡Pasaste trabajos, oh sacerdote!\", respondiéndole él: \"Oh, Cuauhtlequetzqui, ven, he aquí el corazón del bellaco de Copil, a quien fuí a matar; corre y llévatelo dentro del tular, del carrizal, donde verás un tepetate sobre el cual descansara Quetzalcoatl cuando se marchó; de sus sillas la una es roja y la otra negra; allí te colocarás en pie cuando arrojes el corazón de Copil.\" Por esto viene Cuauhtlequetzqui de inmediato a arrojar el corazón; cuando hubo llegado a donde había prometido vió inmediatamente el \"tepetate\", se subió sobre él a arrojar el corazón, que fué a caer dentro del tular, del carrizal; luego se regresó de donde fuera a arrojar el corazón, él, Cuauhcoatl, o quizás Cuauhtlequetzqui; divergen en ello las relaciones de los ancianos sobre quién fué el que arrojó el corazón, porque hubo una persona que era Cuauhtlequetzqui, y otra persona que era Cuauhcoatl cuando llegaron a Tenochtitlan acompañados por otras gentes, y Cuauhtlequetzqui murió allá en Chapultepec en el año 1-casa, \"1285 años\"; y ahora llamamos Tlalcocomocco a donde se puso de pie Cuauhcoatl cuando vino a arrojar el corazón.",
+  "summary_en": "Huitzilopochtli gives Copil's heart to the teomama Cuauhtlequetzqui and tells him to throw it from the stone where Quetzalcoatl rested. The chronicler notes that the elders disagree on whether Cuauhtlequetzqui or Cuauhcoatl threw it.",
+  "named_or_inferred": "named",
+  "check_note": "The printed Nahuatl reads \"tlitic\"; the Temoa digital text has \"tliltic\" (black). Quoted as printed; check the page before quoting the Nahuatl.",
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 43–44, §57.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n71/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 43",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n71/mode/1up"
+   },
+   {
+    "label": "Page image, p. 44",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n72/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-039",
+   "MY-040",
+   "MY-054",
+   "MY-056"
+  ],
+  "page_fields": {
+   "n": 57,
+   "sec": 1,
+   "pr": "43–44",
+   "fp": "pp. 43–44",
+   "np": "pp. 43–44",
+   "src": [
+    [
+     "43",
+     71
+    ],
+    [
+     "44",
+     72
+    ]
+   ],
+   "edition_paragraph_number": 57
+  }
+ },
+ {
+  "id": "MY-064",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§64",
+  "folio": null,
+  "page": "pp. 48–50",
+  "locator": "Principio de la crónica, §64, pp. 48–50",
+  "title": "To Coxcoxtli of Culhuacan (Chimalpahin's aside)",
+  "tags": [
+   "speech",
+   "migr",
+   "rule"
+  ],
+  "themes": [
+   "The god speaks & commands",
+   "Migration from Aztlan",
+   "Rulers & lineage"
+  ],
+  "episode": [
+   "Migration",
+   "Culhuacan: the princess demanded and flayed"
+  ],
+  "text_nahuatl": "Auh niman ye ic on miquania in Mexica in oncan Acuezcomac, oncan quinxinque oncan quicuique in atlatl, inic axcan itocayocan Atlacuihuayan, niman ye ic huitze, on motlallico in Mazatlan ihuan in Tepetocan mochi, ic motecaque in Mexica, auh ca niman oncan huallaque in Culhuacan, auh yehuatl in Coxcoxtli tlatohuani in oncan Culhuacan, macihui quimachiyotitihui huehuetque Mexica yehuatl ipan in Achitometl tlatohuani in oncan Culhuacan (yece inehuatl Domingo de Sⁿ Anton Muñon Chimalpahinhuellonic nemilli in Mexica Xiuhtlapohuallamatl oniquittac, inipan omoteneuh tlacpac in ome acatl xihuitl 1299 años, yehuatl in Coxcoxtli tlatocati in oncan Culhuacan) niman oquimilhui in Mexica in Huitzilopochtli, notahuane xictlatlauhtican in Coxcoxtli, canin tiezque niman oquitlatlauhtique in Coxcoxtli, quilhuique tlacatle tlatohuanie, catimitz totlatlauhtilia, campa neltiazque ca onelloticmatque in Matzin in Motepetzin, maxitech motlaocolili achitzin in motlaltzin in oncan ipan tonyezque, niman oquin manquilli oquitto in Coxcoxtli cayequalli.",
+  "text_spanish": "Trasladábanse luego por esto los mexicanos a Acuezcomac, donde labraron y tomaron el \"atlatl\", por lo cual ahora se llama el sitio Atlacuihuayan; vienen luego a asentarse a Mazatlan, y a Tepetocan, todos los mexicanos, se establecen por consiguiente; e inmediatamente fueron a Culhuàcan, donde era rey Coxcoxtli, aunque los ancianos mexicanos indican a Achitometl como el rey de allá de Culhuàcan (pero yo, \"Domingo de San Antón Muñón\" Chimalpain, pude examinar el cómputo de años de los mexicanos, y ví que en el' año arriba mencionado, \"1299 años\", 2-caña, reinó allá en Culhuàcan él, Coxcoxtli); luego dijo Huitzilopochtli a los mexicanos: \"¡Oh padres míos! preguntadle a Coxcoxtli adónde hemos de ir\"; y luego le preguntaron a Coxcoxtli, y le dijeron: \"¡Oh señor, oh rey! preguntámoste: ¿A dónde iremos en verdad?, pues sabemos de cierto que es pueblo tuyo; ¡socórrenos con un poquito de tierra a donde vayamos!\"; y Coxcoxtli les respondió luego, díjoles: \"Está bien.\"",
+  "summary_en": "The Mexica move to Culhuacan; Huitzilopochtli tells them to ask Coxcoxtli where they should go. Contains the first-person note by Domingo de San Antón Muñón Chimalpain on whether Coxcoxtli or Achitometl ruled Culhuacan.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 48–50, §64.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n76/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 48",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n76/mode/1up"
+   },
+   {
+    "label": "Page image, p. 49",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n77/mode/1up"
+   },
+   {
+    "label": "Page image, p. 50",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n78/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-114",
+   "MY-118"
+  ],
+  "page_fields": {
+   "n": 64,
+   "sec": 1,
+   "pr": "48–50",
+   "fp": "pp. 48–50",
+   "np": "pp. 48–49",
+   "src": [
+    [
+     "48",
+     76
+    ],
+    [
+     "49",
+     77
+    ],
+    [
+     "50",
+     78
+    ]
+   ],
+   "edition_paragraph_number": 64
+  }
+ },
+ {
+  "id": "MY-076",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§76",
+  "folio": null,
+  "page": "pp. 54–56",
+  "locator": "Principio de la crónica, §76, pp. 54–56",
+  "title": "\"Yaocihuatl, my grandmother\": the plan for war",
+  "tags": [
+   "speech",
+   "war",
+   "sacr"
+  ],
+  "themes": [
+   "The god speaks & commands",
+   "War & conquest",
+   "Sacrifice & killing"
+  ],
+  "episode": [
+   "Culhuacan: the princess demanded and flayed"
+  ],
+  "text_nahuatl": "Auh in yehuatl niman oquimilhui initahuan in Huitzilopochtli, quimilhui notahuane occe tlacatl in neciz itoca yaocihuatl, canocitzin. Auh cati quixnextizque, auh tlaxicca quican notahuane caomonican in tiezque canechca in titlamatihui in oncan titlapiezque, auh ca amo zannen in tiazque in tiquin tlacahuizque in Culhuaque, caticaco cuizque in tomiuh in tochimal, auh in axcan ximochicahuacan, Ximocencahuacan caohuanquicacque in oncan ixneciz in yaocihuatl in nocitzin, auh canamechnahuatia tlaxihuian xiquitlaniti inipiltzin inichpochin Achitometl, huel yehuatl initlazopiltzin anquitlanilizque ca nehuatl nicmati namechmacaz,",
+  "text_spanish": "Dijo luego Huitzilopochtli a sus padres: \"¡Oh padres míos! ha de aparecer otra persona llamada Yaocihuatl, abuela mía; procurémosla pues; ¡oíd, oh padres míos, que no estaremos aquí, sino más allá aún se hallan quienes apresaremos y dominaremos; mas no iremos inútilmente a tratar familiarmente a los culhuàcanos, sino que iniciaremos la guerra; ahora aplicaos, arreglaos, pues oísteis que allá aparecerá Yaocihuatl, mi abuela; os lo ordeno, pues, id a pedirle a Achitometl su vástago, su hija doncella, su propia hija amada; yo sé, y os lo daré yo.\"",
+  "summary_en": "Huitzilopochtli announces that a woman called Yaocihuatl, his grandmother, will appear, and orders the Mexica to ask Achitometl for his daughter, since they are to begin war with Culhuacan.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 54–56, §76.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n82/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 54",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n82/mode/1up"
+   },
+   {
+    "label": "Page image, p. 55",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n83/mode/1up"
+   },
+   {
+    "label": "Page image, p. 56",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n84/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-077",
+   "MY-078",
+   "MY-080"
+  ],
+  "page_fields": {
+   "n": 76,
+   "sec": 1,
+   "pr": "54–56",
+   "fp": "pp. 54–55",
+   "np": "pp. 54–56",
+   "src": [
+    [
+     "54",
+     82
+    ],
+    [
+     "55",
+     83
+    ],
+    [
+     "56",
+     84
+    ]
+   ],
+   "edition_paragraph_number": 76
+  }
+ },
+ {
+  "id": "MY-077",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§77",
+  "folio": null,
+  "page": "pp. 55–56",
+  "locator": "Principio de la crónica, §77, pp. 55–56",
+  "title": "The order to flay Achitometl's daughter",
+  "tags": [
+   "sacr",
+   "speech"
+  ],
+  "themes": [
+   "Sacrifice & killing",
+   "The god speaks & commands"
+  ],
+  "episode": [
+   "Culhuacan: the princess demanded and flayed"
+  ],
+  "text_nahuatl": "auh niman oyahque in Mexica oquitlanito in ichpoch in Achitometl. O. quitlatlauhtique in Mexica quilhuia nopiltzine tlacatle tlatohuanie, catimitztotlatlauhtilia in timocolhuan in timomacehualhuan, ihuan in ixquichtin in Mexica, catic momacahuilizca titech momaquiliz in mocozqui in moquetzal in mochpochtzin in toxhuiuhtzin in cihuapilli caompa motlapiellitica, in oncan in Tepetitlan Tizaapan, auh niman oquihto in Achitometl, caye qualli Mexicaye Maxic huicacan, niman oquin macac in Mexica oquihuicace in ichpoch in Achitomel caxitique ocontlallito in oncan Tizaapan niman yequitohua in Huitzilopochtli quilhuia inintoca teomamaque axollohua tlamacazqui, ihuan in Quauhtlequetzqui anozo Quauhcohuatl, quimilhuia notahuane namechnahuatia in ichpoch in Achitometl Xicmictican Xicxipehuacan, iniquac ino anquixipeuhque, ce tlacatl xoconaquican in tlamacazqui",
+  "text_spanish": "Incontinenti fueron los mexicanos a pedir a Achitometl su hija doncella; rogáronsela diciéndole: \"¡Oh hijito mío, oh señor, oh rey! nosotros tus abuelos, tus vasallos, y los mexicanos todos te suplicamos nos concedas, nos des tu collar, tu pluma de quetzal, tu hijita doncella, la princesa noble nieta nuestra, que la guardaremos allá en Tepetitlan Tizaapan\"; y al punto dijo Achitometl: \"Está bien, ¡oh mexicanos! lleváosla pues\"; y en cuanto se la dió, trajeron los mexicanos a la hija de Achitometl y la asentaron allá en Tizaapan. Luego dijo Huitzilopochtli a los llamados \"teomamas\", a Axolohuâ, sacerdote, y a Cuauhtlequetzqui, o tal vez Cuauhcoatl: \"'¡Oh padres míos!, matad, desollad, os ordeno, a la hija de Achitometl; y cuando la hayáis desollado vestidle el pellejo a algún sacerdote.\"",
+  "summary_en": "Achitometl gives his daughter; Huitzilopochtli orders the teomamas to kill and flay her and to dress a priest in her skin.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 55–56, §77.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n83/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 55",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n83/mode/1up"
+   },
+   {
+    "label": "Page image, p. 56",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n84/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-076",
+   "MY-078",
+   "MY-080"
+  ],
+  "page_fields": {
+   "n": 77,
+   "sec": 1,
+   "pr": "55–56",
+   "fp": "pp. 55–56",
+   "np": "pp. 55–56",
+   "src": [
+    [
+     "55",
+     83
+    ],
+    [
+     "56",
+     84
+    ]
+   ],
+   "edition_paragraph_number": 77
+  }
+ },
+ {
+  "id": "MY-078",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§78",
+  "folio": null,
+  "page": "p. 56",
+  "locator": "Principio de la crónica, §78, p. 56",
+  "title": "The flaying; Achitometl is summoned",
+  "tags": [
+   "sacr",
+   "speech"
+  ],
+  "themes": [
+   "Sacrifice & killing",
+   "The god speaks & commands"
+  ],
+  "episode": [
+   "Culhuacan: the princess demanded and flayed"
+  ],
+  "text_nahuatl": "auh niman ye quimictia, yequichipehua in cihuapilli inoconxipeuhque iniyehuayo, niman ye conaquia in ce tlacatl tlamacazqui, auh niman oquitto, in Huitzilopochtli notahuane tlaxicnotatzi in Achitometl, niman oyaque in Mexica oquinotzato quilhuia totecuiyoye noxhuiuhtzine, tlacatle tlatohuanie timitztotlahcahualtilizque timitztotlapololtilizque in timomacehualhuan camitz motlatlauhtilia in mocolhuan in Mexica, caquitohua maquimotilliqui, maquimotlapalhuiqui in teotzin, catocon tonochillia;",
+  "text_spanish": "Inmediatamente mataron y desollaron a la princesa, y en cuanto la hubieran desollado al punto vistieron con el pellejo a un sacerdote. Dijo luego Huitzilopochtli: \"¡Oh padres míos! id a llamar a Achitometl\"; inmediatamente fueron los mexicanos a llamarle, y le dijeron: \"¡Oh señor nuestro, oh nieto mío, oh hombre, oh rey!, nosotros tus vasallos haremos que se calme, que rechaces tu pena; tus abuelos, los mexicanos, te ruegan que vayas a admirar, a saludar al venerado dios, que dicen llamarán allá.\"",
+  "summary_en": "The princess is killed and flayed and a priest is dressed in her skin; Huitzilopochtli has Achitometl called to come and worship.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 56, §78.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n84/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 56",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n84/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-076",
+   "MY-077",
+   "MY-080"
+  ],
+  "page_fields": {
+   "n": 78,
+   "sec": 1,
+   "pr": "56",
+   "fp": "p. 56",
+   "np": "p. 56",
+   "src": [
+    [
+     "56",
+     84
+    ]
+   ],
+   "edition_paragraph_number": 78
+  }
+ },
+ {
+  "id": "MY-080",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§80",
+  "folio": null,
+  "page": "pp. 57–58",
+  "locator": "Principio de la crónica, §80, pp. 57–58",
+  "title": "Achitometl recognises the skin; war with Culhuacan",
+  "tags": [
+   "sacr",
+   "war",
+   "speech"
+  ],
+  "themes": [
+   "Sacrifice & killing",
+   "War & conquest",
+   "The god speaks & commands"
+  ],
+  "episode": [
+   "Culhuacan: the princess demanded and flayed"
+  ],
+  "text_nahuatl": "auh ino acic in oncan Tizaapan in yehuatl in Achitometl quilhuia in Mexica, inic yequihualnamiqui otic mihi yohuilti noxhuiuhtzine tlacatle, tlatohuanie cocoliztli timitz tocuitilizque in timocolhuan, in timomacehualhuan maxicmotilli maxicmotlapalhui in moteotzin, niman oquitto caye qualli no colhuane, niman ye conana in olli, in copalli, in xochitl, ini yetl in tlacatlaqualli, yequitlamamaca ixpan quitequillia in Zantlapic iteouh, in yehuatl inoquichipeuhque, auh in yehuatl in Achitometl, niman yeic ixpan quinquechcotona in Zozoltin initeouh, auh ca ayemo huel quittaya, inaqui in ixpan quiquechcotona in zozoltin, niman yeye quitlenamaquilia, quixahuilia in tlemaitl, inon maquitac inehuatl in ce tlacatl inichpoch in Achitometl cenca omomauhti, niman ye ic tzatziquintzatzilia initlatocahuan, ihuan inimacehualhuan quimilhuia aquique in.a. Culhuaquehe, cuix amo anquitta, caoquixipeuhque in ochpotzin amo nican yezque intlahuelliloque, tiquinmictizque, tiquinpopollozque, nican tlamizque in tlahuelliloque, auh niman ye ic moyaotla, niman ye quimilhuia initahuan in Huitzilopochtli, canehuatl nicmati zanihuia Zaniyollic xonquizacan.",
+  "text_spanish": "Cuando Achitometl llegó a Tizaapan le dijeron los mexicanos al encontrarle: \"Padeciste, ¡oh nietecito mío, oh rey!; te confesaremos la falta nosotros tus abuelos y vasallos; ¡admira, saluda a tu venerado dios!\"; y él dijo luego: \"Está bien, oh abuelos míos.\" Tomó luego el hule, el copal, las flores, el tabaco y la comida, y como ofrenda lo puso por frente del fingido dios, de la desollada, por lo cual degolló las codornices frente al dios; todavía no veía bien delante de quién las degollaba; y después, al estar incensando él mismo, alumbró el incensario y reconoció Achitometl el pellejo de su hija doncella, por lo que se espantó grandemente. De inmediato llamó a gritos a sus copríncipes y a sus vasallos, diciéndoles: \"¿Quiénes sois vosotros, ¡oh culhuàcanos! ? ¿Qué no veis que han desollado a mi hija? No durarán aquí los bellacos: ¡matémosles, destruyámosles y perezcan aquí!\" Inmediatamente hubo combates a causa de esto, y al punto dijo Huitzilopochtli a sus padres: \"Yo sé; salíos pausada y cautelosamente.\"",
+  "summary_en": "Achitometl makes offerings before the false god, recognises his daughter's skin by the light of the censer and calls for war; Huitzilopochtli tells the Mexica to withdraw carefully.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 57–58, §80.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n85/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 57",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n85/mode/1up"
+   },
+   {
+    "label": "Page image, p. 58",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n86/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-076",
+   "MY-077",
+   "MY-078"
+  ],
+  "page_fields": {
+   "n": 80,
+   "sec": 1,
+   "pr": "57–58",
+   "fp": "pp. 57–58",
+   "np": "pp. 57–58",
+   "src": [
+    [
+     "57",
+     85
+    ],
+    [
+     "58",
+     86
+    ]
+   ],
+   "edition_paragraph_number": 80
+  }
+ },
+ {
+  "id": "MY-088",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§88",
+  "folio": null,
+  "page": "pp. 62–63",
+  "locator": "Principio de la crónica, §88, pp. 62–63",
+  "title": "The marvels in the reeds",
+  "tags": [
+   "found",
+   "speech"
+  ],
+  "themes": [
+   "Founding of Tenochtitlan",
+   "The god speaks & commands"
+  ],
+  "episode": [
+   "Founding of Tenochtitlan"
+  ],
+  "text_nahuatl": "auh ino ipan quizato inoquittaque cenca miectlamantli in tlanahuizolli in oncanca in acaihtic caye ihca ipampa in nahuatil yuhquimilhui in Huitzillopochtli in teomamaque in itahuan in Quauhtlequetzqui anozo in Quauhcohuatl in Axollohua tlamacazqui ca quin nahuati ca yuhquimilhui in ixquich in oncan inonoc in tollihtic in acaihtic in oncan ihcaz, in oncan tlapiez in yehuatl in Huitzilopochtli ca itencopa quimilhui ca yuhquin nahuati in Mexica, auh niman oquittaque iztac in ahuehuetl, iztac in huexotl, in oncan ihcac, ihuan iztac in acatl, iztac in tolli, ihuan iztac in cueyatl iztac in michin, iztac in cohuatl, in oncan nemi atlan, auh niman oquittaque nepaniuhticac intexcalli in oztotl, inic ce in texcalli in ozotl tonatiuh iquizayan itztoc itoca tleatl, Atlatlayan. Auh inic ome in texcalli in oztotl mictlampa Ytztoc, inic nepaniuhtoc, itoca Matlallatl, ihuan itoca Toxpallatl.",
+  "text_spanish": "Cuando fueron a salir al interior del carrizal y vieron muchísimas maravillas, fué pues a causa del mandato de Huitzilopochtli a sus padres, a Cuauhtlequetzqui, o quizás Cuauhcoatl, y Axolohuâ, sacerdote, ya que él les dijo que sobre todo lo que había dentro del tular, dentro del carrizal, se erguiría y lo guardaría él, Huitzilopochtli; con su propia boca se lo dijo y ordenó Huitzilopochtli a los mexicanos. Inmediatamente vieron el ahuehuete, el sauce blanco que se alza allí, y la caña y el junco blancos, y la rana y el pez blancos, y la culebra blanca del agua, y luego vieron había en pie unidos un escondrijo, una cueva; el primer escondrijo, la primera cueva se ven por el oriente, llamados Tleatl (\"agua de fuego\"), Atlatlayan (\"lugar del agua abrasada\"), y el segundo escondrijo, la segunda cueva se ven por el norte, y están cruzados, llamados Matlalatl (\"agua azul oscuro\"), Tozpalatl (\"agua color de papagayo: agua amarilla\").",
+  "summary_en": "The Mexica find many marvels in the reed beds, as Huitzilopochtli had told Cuauhtlequetzqui (or Cuauhcoatl) and Axolohua.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 62–63, §88.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n90/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 62",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n90/mode/1up"
+   },
+   {
+    "label": "Page image, p. 63",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n91/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-089",
+   "MY-090",
+   "MY-091",
+   "MY-092"
+  ],
+  "page_fields": {
+   "n": 88,
+   "sec": 1,
+   "pr": "62–63",
+   "fp": "pp. 62–63",
+   "np": "pp. 62–63",
+   "src": [
+    [
+     "62",
+     90
+    ],
+    [
+     "63",
+     91
+    ]
+   ],
+   "edition_paragraph_number": 88
+  }
+ },
+ {
+  "id": "MY-089",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§89",
+  "folio": null,
+  "page": "pp. 63–65",
+  "locator": "Principio de la crónica, §89, pp. 63–65",
+  "title": "\"Here it will be\"",
+  "tags": [
+   "found"
+  ],
+  "themes": [
+   "Founding of Tenochtitlan"
+  ],
+  "episode": [
+   "Founding of Tenochtitlan"
+  ],
+  "text_nahuatl": "Auh inoquittaque niman yechoca in huehuetque quitohua anca yenican yez, caotiquittaque intechilhui inic technahuati in tlamacazqui in Huitzlipochtli inquihto inyuhqui anquittazque in Tollihtic in acaihtic miectlamantli in oncan ca auh in axcan coatiquittaque, otic mahuizoque, caye nelli caomochiuh caoneltic in tlatol inic technahuati, niman oquihtoque Mexicaye maoctihuian caotitlamahuizoque maoctic tlatolchiyecan in tlamacazqui yehuatl quimati quenin mochihuaz, niman ohuallaque motlallico in oncan Temazcaltitlan,",
+  "text_spanish": "En cuanto vieron esto lloraron al punto los ancianos, y dijeron: \"De manera que aquí es donde será, puesto que vimos lo que nos dijo y ordenó Huitzilopochtli, el sacerdote, al decir \"de este modo veréis dentro del tular, dentro del carrizal, puesto que hay muchas cosas\", y ahora lo hemos visto y nos hemos maravillado de ello, ya que en verdad acaeció y se realizó el relato que nos ordenó\"; e inmediatamente dijeron: \"¡Oh mexicanos! regresémonos ya que nos hemos maravillado, y esperemos el mandato del sacerdote, quien sabe lo que habrá de hacerse\"; e inmediatamente se vinieron a asentar allá en Temazcaltitlan.",
+  "summary_en": "The elders weep: what Huitzilopochtli told them they would see in the reeds has come true, and this is where the town will be.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 63–65, §89.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n91/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 63",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n91/mode/1up"
+   },
+   {
+    "label": "Page image, p. 64",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n92/mode/1up"
+   },
+   {
+    "label": "Page image, p. 65",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n93/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-088",
+   "MY-090",
+   "MY-091",
+   "MY-092"
+  ],
+  "page_fields": {
+   "n": 89,
+   "sec": 1,
+   "pr": "63–65",
+   "fp": "pp. 63–64",
+   "np": "pp. 63–65",
+   "src": [
+    [
+     "63",
+     91
+    ],
+    [
+     "64",
+     92
+    ],
+    [
+     "65",
+     93
+    ]
+   ],
+   "edition_paragraph_number": 89
+  }
+ },
+ {
+  "id": "MY-090",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§90",
+  "folio": null,
+  "page": "pp. 64–65",
+  "locator": "Principio de la crónica, §90, pp. 64–65",
+  "title": "The night command: seek the tenochtli and the eagle",
+  "tags": [
+   "found",
+   "speech",
+   "kin"
+  ],
+  "themes": [
+   "Founding of Tenochtitlan",
+   "The god speaks & commands",
+   "Malinalxoch & Copil"
+  ],
+  "episode": [
+   "Copil",
+   "Founding of Tenochtitlan"
+  ],
+  "text_nahuatl": "auh niman yohualtica in oquittac inoquimottiti in teomama initoca Quauhtlequetzqui anozo Quauhcohuatl in yehuatl in Huitzilopochtli, oquilhui Quauhcohuatle caohuanquittaque in ixquich in oncan onoc in acaihtic ohuan tlamahuizoque. Auh tlaxiccaquica occentlamantli in ayemo anquitta. Auh inin xihuian, xquittati in Tenochtli in oncan anquittazque ic pacca icpac, ihcac in yehuatl in quauhtli oncan tlaqua, oncan mototonia, auh ca ic pachihui in amoyollo, ca yehuatl iniyollo in Copil intiqualmayauh in oncan timoquetz tlalcocomocco. Auh niman oncan huetzico ino anquittaque texcaltempa, Oztotempa in Acatzallan in toltzallan, auh ca oncan ixhuac iniyollo in Copil, in axcan motocayotia Tenochtli, auh ca oncan intiezque in titlapiezque, in titechiezque intitenamiquizque in nepapantlaca telchiquiuh totzonteco tomiuh tochimal, inic tiquimittazque in ixquich intechyahuallotoc ixquich tiquinpehuazque tiquimacizque ic maniz in taltepeuh Mexico Tenochtitlan quauhtli ipipitzcayan inetomayan quauhtli itlacuayan, ihuan michin ipatlanian, ihuan cohuatl izomocayan in Mexico in Tenochtitlan, auh ca miectlamantli in mochihuaz, niman oquilhui in Quauhcohuatl, cayequalli tlamacazque otlacauhqui imoyollotzin maquicaquican imotahuan in huehuetque in ixquichtin, ic niman oquincentalli in Mexica in Quauhcohuatl oquincaquilti initlatol in Huitzilopochtli inoquicacque Mexica.",
+  "text_spanish": "Luego, cuando Huitzilopochtli vió y llamó a sí de noche al \"teomama\" llamado Cuauhtlequetzqui, o quizás Cuauhcoatl, le dijo: \"¡Oh Cuauhcoatl! habéis visto ya y os habéis maravillado con todo lo que hay allá dentro del carrizal. Oíd, empero, que hay algo más que no habéis visto todavía; idos incontinenti a ver el \"tenochtli\" en el que veréis se posa alegremente el águila, la cual come y se asolea allí; por lo cual os satisfaréis, ya que es el corazón de Copil que arrojaras cuando te pusiste en pie en Tlalcocomocco, y que luego fué a caer a donde visteis, al borde del escondrijo de la cueva, en Acatzallan, en Toltzallan y donde germinó el corazón de Copil, que ahora llamamos \"tenochtli\"; allí estaremos, dominaremos, esperaremos, nos encontraremos con las diversas gentes, pecho y cabeza nuestros; con nuestra flecha y escudo nos veremos con quienes nos rodean, a todos a los que conquistaremos, apresaremos; pues ahí estará nuestro poblado, Mexìco Tenochtitlan, el lugar en que grita el águila, se despliega y come, el lugar en que nada el pez, el lugar en el que es desgarrada la serpiente, México Tenochtitlan, y acaecerán muchas cosas\"; e inmediatamente dijo Cuauhcoatl: \"Está bien, ¡oh sacerdote! Ha otorgado tu corazón: óiganlo por tanto tus padres, y los ancianos todos\", y de inmediato reunió Cuauhcoatl a los mexicanos, y les notificó la plática de Huitzilopochtli, oyéndola ellos.",
+  "summary_en": "Huitzilopochtli calls Cuauhtlequetzqui (or Cuauhcoatl) at night and tells him to look for the tenochtli where the eagle stands, which grew from Copil's heart; there will be Tenochtitlan.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 64–65, §90.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n92/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 64",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n92/mode/1up"
+   },
+   {
+    "label": "Page image, p. 65",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n93/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-088",
+   "MY-089",
+   "MY-091",
+   "MY-092"
+  ],
+  "page_fields": {
+   "n": 90,
+   "sec": 1,
+   "pr": "64–65",
+   "fp": "pp. 64–65",
+   "np": "pp. 64–65",
+   "src": [
+    [
+     "64",
+     92
+    ],
+    [
+     "65",
+     93
+    ]
+   ],
+   "edition_paragraph_number": 90
+  }
+ },
+ {
+  "id": "MY-091",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§91",
+  "folio": null,
+  "page": "pp. 65–66",
+  "locator": "Principio de la crónica, §91, pp. 65–66",
+  "title": "The eagle on the nopal",
+  "tags": [
+   "found"
+  ],
+  "themes": [
+   "Founding of Tenochtitlan"
+  ],
+  "episode": [
+   "Founding of Tenochtitlan"
+  ],
+  "text_nahuatl": "Auh niman onoceppa yahque in Toltzallan in Acaltzallan, in Oztotempa, auh ino ipan quizato Acatitlan ihcac in Tenochtli, in oncan (Oztotempa inoquittaque icpacca icpac ihcac moquetzticae in Quauhtli in yehuatl in Tenochtli oncan tlaqua, oncan quiqua quitzotzopitzticac in quiqua, auh in yehuatl in quauhtli inoquimittac in Mexica cenca omopechtecac in quauhtli, zan huecapa in conittaque) Auh initapazol inipepech, zan moch yehuatl in ixquich inepapan tlazo ihuitl in ixquich in xiuhtotoihuitl, in tlauhquecholihuitl, in ixquich quetzalli, auh zan no oncan quittaque in oncan tetepeuhtoc inin tzonteco inepapan totome in tlazototome in tzonteco oncan zozoticate, ihuan cequitoto icxitl, cequi omitl,",
+  "text_spanish": "Volvieron inmediatamente a Toltzallan, a Acatzallan, a Oztotempan y llegaron a Acatitlan, donde se levanta el \"tenochtli\" (al borde de la cueva vieron cuando, erguida el águila sobre el nopal, come alegremente, desgarrando las cosas al comer, y así que el águila les vió agachó muy mucho la cabeza, aunque tan sólo de lejos la vieron ellos), y su nido o lecho, todo él de muy variadas plumas preciosas, de pluma de cotinga azul, de flamenco rojo, de \"quetzal\", y vieron asimismo esparcidas ahí las cabezas de muy variados pájaros, de las aves preciosas, que estaban ensartadas, así como algunas garras y huesos de pájaro.",
+  "summary_en": "The Mexica return to Toltzallan and Acatzallan and see the eagle standing on the nopal at the edge of the cave, eating; it bows its head to them.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 65–66, §91.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n93/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 65",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n93/mode/1up"
+   },
+   {
+    "label": "Page image, p. 66",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n94/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-089",
+   "MY-090",
+   "MY-092",
+   "MY-093"
+  ],
+  "page_fields": {
+   "n": 91,
+   "sec": 1,
+   "pr": "65–66",
+   "fp": "pp. 65–66",
+   "np": "pp. 65–66",
+   "src": [
+    [
+     "65",
+     93
+    ],
+    [
+     "66",
+     94
+    ]
+   ],
+   "edition_paragraph_number": 91
+  },
+  "why_included": "Not named in this paragraph; it records the fulfilment of the sign Huitzilopochtli announced in §90."
+ },
+ {
+  "id": "MY-092",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§92",
+  "folio": null,
+  "page": "p. 66",
+  "locator": "Principio de la crónica, §92, p. 66",
+  "title": "The \"Devil\" speaks: Tenochtitlan",
+  "tags": [
+   "found",
+   "speech",
+   "polem"
+  ],
+  "themes": [
+   "Founding of Tenochtitlan",
+   "The god speaks & commands",
+   "Christian polemic & “devil”"
+  ],
+  "episode": [
+   "Founding of Tenochtitlan"
+  ],
+  "text_nahuatl": "auh oncan quinnotz in Diablo quimilhui Mexicaye ye onca yecin, auh yece amoquitta in Mexica in aquinquinotza ic oncan tlatocayotique Tenochtitlan) auh niman ye ic choca in Mexica quitohua otocnopiltic, otomacehualtic caotic mahuizoque in taltepeuh yez, maoctihuian, maoctitocehuiti, niman ye ic huitze in oncan Temazcaltitlan inin ipan Ome Calli xihuitl, 1325 años.",
+  "text_spanish": "Hablóles allá el \"Diablo\" y les dijo: \"¡Oh mexicanos, allí estará\" (mas como no veían los mexicanos quién les llamara le denominaron Tenochtitlan); e inmediatamente lloraron por esto los mexicanos, y dijeron: \"¡merecimos, alcanzamos nuestro deseo!, puesto que hemos visto y nos hemos maravillado de donde estará nuestra población; vámonos y reposemos\"; de inmediato, y a causa de esto, vinieron a Temazcaltitlan en el año 2-casa, \"1325 años\".",
+  "summary_en": "\"The Devil\" calls to the Mexica that this will be the place; as they could not see who called, they named it Tenochtitlan.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 66, §92.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n94/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 66",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n94/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-090",
+   "MY-091",
+   "MY-093",
+   "MY-094"
+  ],
+  "page_fields": {
+   "n": 92,
+   "sec": 1,
+   "pr": "66",
+   "fp": "p. 66",
+   "np": "p. 66",
+   "src": [
+    [
+     "66",
+     94
+    ]
+   ],
+   "edition_paragraph_number": 92
+  },
+  "why_included": "Named only as \"the Devil\" (Nahuatl: Diablo); in context the voice of Huitzilopochtli, whose commands precede in §88–90."
+ },
+ {
+  "id": "MY-093",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§93",
+  "folio": null,
+  "page": "pp. 66–67",
+  "locator": "Principio de la crónica, §93, pp. 66–67",
+  "title": "A small earthen altar for the god",
+  "tags": [
+   "temple",
+   "found"
+  ],
+  "themes": [
+   "Temple, altar & cult",
+   "Founding of Tenochtitlan"
+  ],
+  "episode": [
+   "Founding of Tenochtitlan",
+   "First temple at the founding"
+  ],
+  "text_nahuatl": "Auh ca niman ye ic quimilhuia in yehuatl in Quauhtlequetzqui anozo Quauhcohuatl in Mexica quimilhui nopilhuane matitlachtequican ma achitzin tictlallican tlachcuitectzintli, ihuan totlalmomoz in oncan otiquittaco in quauhtli. Azoquen manian, oncan mocehuiquiuh in tlamacazqui in toteouh in Huitzilopochtli, niman oquittoque in Mexica, ca ye qualli maticchihuacan, niman oquitlallique in tlachcuitetelli, ihuan inin tlalmomoz in oncan Oztotempa in oncan ihcac in Tenochtli, auh ca ipampa cayuhquilhui, cayuhquinahuati in Huitilopochtli in yehuatl in Quauhtlequetzqui anozo Quauhcohuatl, ca inahuatil in quichihuazque in Mexica.",
+  "text_spanish": "Al punto les dijo Cuauhtlequetzqui, o quizás Cuauhcoatl, a los mexicanos: \"¡Oh hijos míos! \"cortemos\" el \"Tlachtli\", establezcamos modestamente el \"tlachcuitectli\" pequeño, así como nuestro \"tlalmomoztli\" allá donde viéramos al águila: quizá de vez en cuando descanse allá el sacerdote, nuestro dios Huitzilopochtli\"; e inmediatamente dijeron los mexicanos: \"Está bien; hagámoslo.\" Asentaron luego el \"tlachcuitetelli\" y su \"tlalmomoztli\" allá en Oztotempan donde se alza el \"tenochtli\", cumpliendo los mexicanos el mandato de Huitzilopochtli por habérselo éste ordenado y dicho así a Cuauhtlequetzqui o quizás a Cuauhcoatl.",
+  "summary_en": "Cuauhtlequetzqui (or Cuauhcoatl) tells the Mexica to set up a small altar of earth where they saw the eagle, so that Huitzilopochtli may rest there.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 66–67, §93.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n94/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 66",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n94/mode/1up"
+   },
+   {
+    "label": "Page image, p. 67",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n95/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-090",
+   "MY-091",
+   "MY-092",
+   "MY-094"
+  ],
+  "page_fields": {
+   "n": 93,
+   "sec": 1,
+   "pr": "66–67",
+   "fp": "pp. 66–67",
+   "np": "pp. 66–67",
+   "src": [
+    [
+     "66",
+     94
+    ],
+    [
+     "67",
+     95
+    ]
+   ],
+   "edition_paragraph_number": 93
+  }
+ },
+ {
+  "id": "MY-094",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "Principio de la crónica",
+  "book": null,
+  "chapter": "§94",
+  "folio": null,
+  "page": "pp. 67–68",
+  "locator": "Principio de la crónica, §94, pp. 67–68",
+  "title": "The poor first house of Huitzilopochtli",
+  "tags": [
+   "temple",
+   "found"
+  ],
+  "themes": [
+   "Temple, altar & cult",
+   "Founding of Tenochtitlan"
+  ],
+  "episode": [
+   "First temple at the founding"
+  ],
+  "text_nahuatl": "Auh ca cenca ic noyotica netoliniliztica in ye quichihua in yequitlallia inical in Huitzilopochtli, inic quiquetzque cazazanoctepiton itoca Ayauhcalli, campa nelquicuizque in tetl in quahuitl, auh canel tetlalpan in zate in motlallico in tollitic, in acaihtic, ca inin tlalpan in tepaneca, in Azcapotzalcatl, ihuan ca in tlalpan in Aculhuacatl, catequaxochco in cate, ihuan ca inquaxochco in Culhuaque, auh ca ipampa incencamotoliniaya.",
+  "text_spanish": "Así pues, paupérrima y miserabilísimamente hicieron la casa de Huitzilopochtli; cuando erigieron el llamado \"Oratorio\" era todavía pequeño, pues estando en tierra ajena, cuando se vinieran a establecer entre los \"tulares\" y los carrizales, ¿de dónde habían de tomar piedra o madera?, puesto que eran tierras de los tepanecà, del azcapotzalcà, así como del àculhuàcano, encontrándose en el lindero de los culhuâcanos, por todo lo cual sufrían muchísimo.",
+  "summary_en": "The Mexica build Huitzilopochtli's house very poorly; the first oratory is small, because they live on Tepanec land and have no stone or wood.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 67–68, §94.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n95/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 67",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n95/mode/1up"
+   },
+   {
+    "label": "Page image, p. 68",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n96/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-090",
+   "MY-091",
+   "MY-092",
+   "MY-093"
+  ],
+  "page_fields": {
+   "n": 94,
+   "sec": 1,
+   "pr": "67–68",
+   "fp": "pp. 67–68",
+   "np": "pp. 67–68",
+   "src": [
+    [
+     "67",
+     95
+    ],
+    [
+     "68",
+     96
+    ]
+   ],
+   "edition_paragraph_number": 94
+  }
+ },
+ {
+  "id": "MY-097",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "La fundación de México",
+  "book": null,
+  "chapter": "§97",
+  "folio": null,
+  "page": "pp. 70–71",
+  "locator": "La fundación de México, §97, pp. 70–71",
+  "title": "The elders who took possession of Tenochtitlan",
+  "tags": [
+   "bundle",
+   "rule",
+   "found"
+  ],
+  "themes": [
+   "Teomamas & the carried god",
+   "Rulers & lineage",
+   "Founding of Tenochtitlan"
+  ],
+  "episode": [
+   "Teomamaque, bundle and carried god",
+   "Founding of Tenochtitlan"
+  ],
+  "text_nahuatl": "Auh in yehuantin in Mexica huehuetque in nican inquitzitziquique in altepetl inic mitohua inic motenehua in Toltzallan in Acatzallan in Mexico in Tenochtitlan. Izca inin toca inic ce itoca Atltenoch inin yehuatl impan huallicatia quin hualyacantia in ixquich Mexica yeyuhnepa cempohuallon chicome xihuitl ompa quitlallique in Culhuacan in Mexica. Inic ome itoca Quauhtliyolqui; inic ey itoca Acacitli; inic nahui itoca Tenzacatetl; inic macuilli itoca Ahuexolotl; inic chiquacen itoca Ocelopan anozo xiuhcaque teomama; inic chicome itoca Quauhtlequetzqui, anozo Quauhcohuatl; inic chicuey, itoca Tzompantzin; inic chiuhnahui, itoca Izhuactlaxquitl; inic matlactli, itoca Ocomecatzin; inic matlactlonce, itoca Chicopachmani; inic matlactlomome, itoca Ahatzin; inic matlactlomey, itoca Copil inin teomama: in yehuantinin hualteyacanque in huehuetque,",
+  "text_spanish": "He aquí los nombres de los ancianos mexicanos que se posesionaran de la población desde que se llamara y nombrara Totzallan, Acatzallan, Mexico, Tenochtitlan: el 1º, llamado Atl-Tenoch, quien se encumbrara sobre los mexicanos y les acaudillaba a todos desde hacía veintisiete años, en que ellos le asentaran en Culhuacan; el 2º, llamado Cuauhtliyolqui, el 3º, llamado Acacitli, el 4º, llamado Tenzacatetl, el 5º, llamado Ahuexotl, el 6º, llamado Ocelopan, o tal vez Xiuhcaque, \"teomama\", el 7º llamado Cuauhtlequetzqui, o tal vez Cuauhcoatl, el 8º, llamado Tzompantzin, el 9º, llamado Izhuactlaxquitl el 10º, llamado Ocomecatzin, el 11º, llamado Chicopachmani, el 12º, llamado Ahatzin, el 13º, llamado Copil, \"teomama\" éste; son ellos quienes capitanearon a los mexicanos al venir acá.",
+  "summary_en": "List of the Mexica elders who took possession of the site, beginning with Tenoch, who had led them since Culhuacan; teomamas are among them.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 70–71, §97.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n98/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 70",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n98/mode/1up"
+   },
+   {
+    "label": "Page image, p. 71",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n99/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-098",
+   "MY-099",
+   "MY-105",
+   "MY-106"
+  ],
+  "page_fields": {
+   "n": 97,
+   "sec": 2,
+   "pr": "70–71",
+   "fp": "pp. 70–71",
+   "np": "pp. 70–71",
+   "src": [
+    [
+     "70",
+     98
+    ],
+    [
+     "71",
+     99
+    ]
+   ],
+   "edition_paragraph_number": 97
+  },
+  "why_included": "The god is not named; included because the list concerns those who carried him (the teomamas), continued in §98–99."
+ },
+ {
+  "id": "MY-098",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "La fundación de México",
+  "book": null,
+  "chapter": "§98",
+  "folio": null,
+  "page": "p. 71",
+  "locator": "La fundación de México, §98, p. 71",
+  "title": "The teomamas who \"pretended\" to call the god",
+  "tags": [
+   "bundle",
+   "polem"
+  ],
+  "themes": [
+   "Teomamas & the carried god",
+   "Christian polemic & “devil”"
+  ],
+  "episode": [
+   "Teomamaque, bundle and carried god"
+  ],
+  "text_nahuatl": "auh in teomamaque inquitlacaittaya iniuhqui inquitlacanotzaya in Huitzilopochtli, inic ce itoca Xomimitl inyuhqui Teopixque ipan mochihuaya. Auh in oc cetlacatl itoca Quauhtlequetzqui anozo Quauhcohuatl. Inic ome itoca Ococal, inic yei, itoca Chachallayotl inin Ohtlipan inhualteomamaque, auh in yehuatl; inic nahui initoca in tlamacazqui in Axollohua ca ompa mic ompa cacique in Colhuacan Tizaapan.",
+  "text_spanish": "Los \"teomamas\" que simulaban y fingían que llamaban a Huitzilopochtli y se hacían pasar como sacerdotes, eran: el 1º, llamado Xomimitl, y otra persona llamada Cuauhtlequetzqui o quizás Cuauhcoatl, el 2º, llamado Ococal, el 3º, llamado Chachalayotl: éstos son los que hicieron de \"teomamas\" en el camino; y el 4º, llamado Axolohuâ, el sacerdote, murió allá en Culhuàcan, Tizaapan, donde le apresaran.",
+  "summary_en": "The chronicler names the teomamas who pretended to call Huitzilopochtli and passed themselves off as priests: Xomimitl, Cuauhtlequetzqui or Cuauhcoatl, Ococal, Chachalayotl, Axolohua.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 71, §98.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n99/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 71",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n99/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-092",
+   "MY-097",
+   "MY-099",
+   "MY-105"
+  ],
+  "page_fields": {
+   "n": 98,
+   "sec": 2,
+   "pr": "71",
+   "fp": "p. 71",
+   "np": "p. 71",
+   "src": [
+    [
+     "71",
+     99
+    ]
+   ],
+   "edition_paragraph_number": 98
+  }
+ },
+ {
+  "id": "MY-099",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "La fundación de México",
+  "book": null,
+  "chapter": "§99",
+  "folio": null,
+  "page": "pp. 71–72",
+  "locator": "La fundación de México, §99, pp. 71–72",
+  "title": "Those who really carried him to Tenochtitlan",
+  "tags": [
+   "bundle",
+   "found"
+  ],
+  "themes": [
+   "Teomamas & the carried god",
+   "Founding of Tenochtitlan"
+  ],
+  "episode": [
+   "Teomamaque, bundle and carried god"
+  ],
+  "text_nahuatl": "Auh in huel nican Tenochtitlan in caxitico inquihualmamaque in Huitzilopochtli, inic ce yehuatl initoca Quauhtlequetzqui, anozo Quauhcohuatl, tlamacazqui Teomama: inic ome itoca Copil teomama: inic ey itoca Xiuhcaque teomama: inic nahui, itoca Cuitlachquauhtli teomama: inic macuilli itoca Poyahuitl teomama. Yehuantinin in hualteomamaque in nican acico.",
+  "text_spanish": "Quienes realmente trajeron, vinieron cargando a Huitzilopochtli hasta aquí, a Tenochtitlan, fueron: el 1º, el llamado Cuauhtlequetzqui, o quizás Cuauhcoatl, sacerdote, \"teomama\", el 2º llamado Copil. \"teomama\", el 3º llamado Xiuhcaque, \"teomama\", el 4º, llamado Cuitlachcuauhtli, \"teomama\", el 5º, llamado Poyahuitl, \"teomama\"; ellos fueron quienes cargaron al dios hasta venir a llegar aquí.",
+  "summary_en": "List of those who actually carried Huitzilopochtli to Tenochtitlan: Cuauhtlequetzqui or Cuauhcoatl, Copil, Xiuhcaque, Cuitlachcuauhtli, Poyahuitl and others, each called teomama.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 71–72, §99.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n99/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 71",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n99/mode/1up"
+   },
+   {
+    "label": "Page image, p. 72",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n100/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-097",
+   "MY-098",
+   "MY-105",
+   "MY-106"
+  ],
+  "page_fields": {
+   "n": 99,
+   "sec": 2,
+   "pr": "71–72",
+   "fp": "pp. 71–72",
+   "np": "pp. 71–72",
+   "src": [
+    [
+     "71",
+     99
+    ],
+    [
+     "72",
+     100
+    ]
+   ],
+   "edition_paragraph_number": 99
+  }
+ },
+ {
+  "id": "MY-102",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "La fundación de México",
+  "book": null,
+  "chapter": "§102",
+  "folio": null,
+  "page": "pp. 73–74",
+  "locator": "La fundación de México, §102, pp. 73–74",
+  "title": "The first stone and wood temple",
+  "tags": [
+   "temple",
+   "found"
+  ],
+  "themes": [
+   "Temple, altar & cult",
+   "Founding of Tenochtitlan"
+  ],
+  "episode": [
+   "First temple at the founding"
+  ],
+  "text_nahuatl": "Auh niman oyaque in tlanamacato, ihuan tlacohuato, niman ohualmocuepque ohuallaque oquicuito in tetl in quahuitl atlehuehuey, zan mochtepitoton, auh in quahuitl zan no yuhqui, atle tomahuac zan mochpitzaton in quahuitl, niman ye ic quauhtzotzona in Oztotempa, inic oncan quinelhuayotique in yehuatl altepetl. inical, initeocal in Huitzilopochtli, auh in yehuatlin cazan mochi tepitoton catca in ayauhcalli, auh in onez tetl, inonez inquahuitl, niman yequipehualtia in ayauhcalli oquique chillique.",
+  "text_spanish": "E inmediatamente fueron a vender y a comprar, regresaron luego y tomaron piedra y madera, aquélla pequeñita y ésta delgadita; y al punto cimentaron con ellas, al borde de la cueva; pusieron así la raíz del poblado aquél: la casa y templo de Huitzilopochtli; y el oratorio aquél era bien pequeñito; y cuando llegaron la piedra y la madera comenzaron inmediatamente el oratorio, y lo apuntalaron.",
+  "summary_en": "After trading for small stones and thin timber the Mexica lay the foundations at the edge of the cave: the house and temple of Huitzilopochtli, still very small.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 73–74, §102.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n101/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 73",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n101/mode/1up"
+   },
+   {
+    "label": "Page image, p. 74",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n102/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-093",
+   "MY-094",
+   "MY-103",
+   "MY-104"
+  ],
+  "page_fields": {
+   "n": 102,
+   "sec": 2,
+   "pr": "73–74",
+   "fp": "pp. 73–74",
+   "np": "p. 73",
+   "src": [
+    [
+     "73",
+     101
+    ],
+    [
+     "74",
+     102
+    ]
+   ],
+   "edition_paragraph_number": 102
+  }
+ },
+ {
+  "id": "MY-103",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "La fundación de México",
+  "book": null,
+  "chapter": "§103",
+  "folio": null,
+  "page": "pp. 73–75",
+  "locator": "La fundación de México, §103, pp. 73–75",
+  "title": "\"Settle the four quarters\"",
+  "tags": [
+   "speech",
+   "found"
+  ],
+  "themes": [
+   "The god speaks & commands",
+   "Founding of Tenochtitlan"
+  ],
+  "episode": [
+   "Founding of Tenochtitlan"
+  ],
+  "text_nahuatl": "Auh niman yenoceppa yohualtica in yequitohua, yenoceppa tenahuatia in yehuatl in Huitzilopochtli, niman quilhui in ye quitoa, tlaxiccaqui Quauhtlequetzquihe anozo Quauhcohuatle, nauhcampa, Ximotlallicâ, ximoxellocâ, Xitlatocayotican, auh niman oquitlacamatque, nauhcampa omotlallique in Mexica, auh inoyuh ye nauhcan omotlallique (oquilhui in Quauhcohuatl) ca omochiuh tlamacazque, inicotinechnahuati omoxelloque in motahuan, niman oquito inHuitzilopochtli ca ye qualli. Auh xiquin momamacacan in ixquichtin in tiquin hualhuicaque in amocalpol teohuan in tlacochcalca in cihuatecpan, in huitznahuac in Tlacatecpan, in Yopico, in Tezcacohuac, Tlamatzinco, in mollocoitlillan, in Chalmeca, in Tzomolco, in Cohuatlan in Chillico inizquitla, in milnahuac, in Cohuatlxoxouhca, ma ixnecican nauhcampa xiquinquixtican in Moyotlan, in axcan yemitoa S.ⁿ Juan, in Teopan in axcan yemitoa S.ⁿ Pablo; in Tzaqualco, in axcan yemitoa S.ⁿ Sebastian, ihuan Cuepopan, in axcan yemitoa S.ᵗᵃ Maria Redonda.",
+  "text_spanish": "Nuevamente, por la noche, ordenó Huitzilopochtli; habló y dijo: \"¡Oye, oh Cuautlequetzqui —quizá oh Cuauhcoatl—: Asentaos, repartíos, fundad señoríos por los cuatro ámbitos de la tierra\", y de inmediato le obedecieron los mexicanos y se establecieron en los cuatro ámbitos de la tierra. Y en cuanto se hubieron asentado en estos cuatro lados (dijo Cuauhcoatl): \"Hízose, ¡oh sacerdote!, según me lo ordenaras: se repartieron tus padres\"; y entonces Huitzilopochtli dijo: \"Está bien. Repartid vuestros dioses de los \"calpulli\" a todos y cada uno de quienes trajimos: a los \"Tlacochcalcâ\", los de \"Cihuatecpan\", los de \"Tlacâtecpan\", los de \"Yopico\", los de \"Tezcacoac\", los de \"Tlamatzinco\", los de \"Mollocoitlillan\", a los \"Chalmecâ\", \"Tzomolco\", \"Coatlan\", \"Chillico\", \"Izquitlâ\" los de \"Milnahuac\" y los de \"Coatl Xoxouhcan\"; es manifiesto que tan sólo por cuatro sitios les estableceréis: en \"Moyotlan\" —que ahora se llama San Juan—, en \"Teopan\" —que ahora se llama San Pablo—, en \"Tzacualco\" —que ahora se llama San Sebastián—, y en \"Cuepopan\" \" - que ahora se llama Santa María la Redonda.",
+  "summary_en": "At night Huitzilopochtli orders Cuauhtlequetzqui (or Cuauhcoatl) that the Mexica divide into the four quarters; the quarters (Moyotlan, Teopan, Atzacualco, Cuepopan) are named, with their later saints' names.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 73–75, §103.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n101/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 73",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n101/mode/1up"
+   },
+   {
+    "label": "Page image, p. 74",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n102/mode/1up"
+   },
+   {
+    "label": "Page image, p. 75",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n103/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-102",
+   "MY-104"
+  ],
+  "page_fields": {
+   "n": 103,
+   "sec": 2,
+   "pr": "73–75",
+   "fp": "pp. 74–75",
+   "np": "pp. 73–75",
+   "src": [
+    [
+     "73",
+     101
+    ],
+    [
+     "74",
+     102
+    ],
+    [
+     "75",
+     103
+    ]
+   ],
+   "edition_paragraph_number": 103
+  }
+ },
+ {
+  "id": "MY-104",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "La fundación de México",
+  "book": null,
+  "chapter": "§104",
+  "folio": null,
+  "page": "p. 75",
+  "locator": "La fundación de México, §104, p. 75",
+  "title": "Calpulli gods; the move to Tlatelolco",
+  "tags": [
+   "found",
+   "temple"
+  ],
+  "themes": [
+   "Founding of Tenochtitlan",
+   "Temple, altar & cult"
+  ],
+  "episode": [
+   "Founding of Tenochtitlan"
+  ],
+  "text_nahuatl": "Auh niman oquittoque in Mexica, ca ye qualli tlamacazque mayuh mochihua, niman oquin momamacaque inin capolteohuan in Mexica, auh iniquac in yehuecauh in yeyuh matlactlomey xihuitl in yecate in Tollihtic in Acaihtic in yehuantin in Mexica in huehuetque in oncan ihcac in Tenochtli, niman ye ic moxellohua in Mexica inoyuhquittato in Tollihtic, in Acaihtic in oncatca in tlatilli, itoca Xaltilloli, niman omoxelloque ipan Ce Calli xihuitl 1337 años, ipan in ompa (oyaque in Mexica huehuetque, auh in axcan tiquitohua tictocayotia Tlatillolco S.ⁿ Tiago.",
+  "text_spanish": "Inmediatamente dijeron los mexicanos: \"Está bien, ¡oh sacerdote! Así sea\"; y al punto dieron a los mexicanos sus dioses de los \"calpulli\". Y cuando ya tenían trece años de estar los mexicanos ancianos dentro del tular, del carrizal, de donde se yergue el \"tenochtli\", se dividieron los mexicanos en cuanto vieron un montículo que había dentro del tular y del carrizal, llamado \"xaltilolli\" (montículo arenoso) ; y luego, en el año 1-casa, en \"1337\", fué cuando fueron allá los ancianos mexicanos; y ahora lo denominamos Tlaltelolco Santiago.",
+  "summary_en": "The Mexica accept, \"oh priest\", and receive their calpulli gods; after thirteen years a group leaves for the sandy mound now called Tlatelolco Santiago (1-House, 1337).",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 75, §104.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n103/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 75",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n103/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-102",
+   "MY-103"
+  ],
+  "page_fields": {
+   "n": 104,
+   "sec": 2,
+   "pr": "75",
+   "fp": "p. 75",
+   "np": "p. 75",
+   "src": [
+    [
+     "75",
+     103
+    ]
+   ],
+   "edition_paragraph_number": 104
+  },
+  "why_included": "Not named in this paragraph; \"oh priest\" answers Huitzilopochtli's command in §103."
+ },
+ {
+  "id": "MY-105",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "La fundación de México",
+  "book": null,
+  "chapter": "§105",
+  "folio": null,
+  "page": "pp. 75–76",
+  "locator": "La fundación de México, §105, pp. 75–76",
+  "title": "Those who took the town into their hands",
+  "tags": [
+   "bundle",
+   "found",
+   "rule"
+  ],
+  "themes": [
+   "Teomamas & the carried god",
+   "Founding of Tenochtitlan",
+   "Rulers & lineage"
+  ],
+  "episode": [
+   "Teomamaque, bundle and carried god",
+   "Founding of Tenochtitlan"
+  ],
+  "text_nahuatl": "Auh in yehuantin in ompa quitzitzquito in altepetl, izca inintoca inic ce Atlan quauhuitl, inic ome itoca Huicton, inic ey itoca Opochtli, inic nahui itoca Atlahzol). Inic macuilli itoca Cuitlachquauhtli teomama, inic chicuacen itoca Xochilleletzin, inic chicome itoca Cemacachiquihuitl, inic chicuey itoca Xomimitl, inic chiuhcnahui itoca Callaomitl, inic matlactli itoca Ocellopane, inic matlactlonce itoca Iztacmichin, inic matlactlomome itoca Cocihuatli, inic matlactlomey itoca Poyahuitl teomama, inic matlactlon nahui itoca Xiuhcoyollatzin, inic caxtolli itoca Maltecatzin, in ompa yaque Xaltilolco, in ompa motlallito cenca tlahuelliloque catca, niman yuh motlallico in amotlacacate Tlatilolca cenca moxicohuani, in axcan caye yuhque inimixhuihuan inyuhqui amo tlacanemi inin omotocateneuhque huehuetque in ompa yaque Tlatilolco in mopohua ca zan matlactlomome in tlalmacehuato ic pehua yehuatl in Cuitlachquauhtli ic tlami itech yehuatl in maltecatzin.",
+  "text_spanish": "He aquí los nombres de aquellos que tomaron al poblado en sus manos: el 1º, Atlancuahuitl, el 2º, llamado Huicton, el 3º llamado Opochtli, el 4º llamado Atlazol, el 5º llamado Cuitlachcuauhtli, \"teomama\", el 6º llamado Xochileletzin, el 7º llamado Cemacachiquihuitl, el 8º llamado Xomimitl, el 9º llamado Callaomitl, el 10º llamado Ocelopane, el 11º Iztac Michin, el 12º llamado Cocihuatli, el 13º llamado Poyahuitl, \"teomama\", el 14º llamado Xiuhcoyollatzin y el 15º llamado Maltecatzin; ellos se fueron a establecer allá en Xaltiloco porque eran unos grandísimos bellacos, nada humanos, y envidiosísimos, y así son ahora sus nietos, quienes no viven correctamente. Cuando se cuenta a estos ancianos que fueran a Tlatelolco son tan sólo doce los que merecieron tierras, comenzando en Cuitlachcuauhtli y acabando en Maltecatzin.",
+  "summary_en": "List of the founders who took the town into their hands, among them the teomama Cuitlachcuauhtli.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 75–76, §105.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n103/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 75",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n103/mode/1up"
+   },
+   {
+    "label": "Page image, p. 76",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n104/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-097",
+   "MY-098",
+   "MY-099",
+   "MY-106"
+  ],
+  "page_fields": {
+   "n": 105,
+   "sec": 2,
+   "pr": "75–76",
+   "fp": "pp. 75–76",
+   "np": "pp. 75–76",
+   "src": [
+    [
+     "75",
+     103
+    ],
+    [
+     "76",
+     104
+    ]
+   ],
+   "edition_paragraph_number": 105
+  },
+  "why_included": "The god is not named; included because the list includes the teomamas (god-carriers)."
+ },
+ {
+  "id": "MY-106",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "La fundación de México",
+  "book": null,
+  "chapter": "§106",
+  "folio": null,
+  "page": "pp. 76–78",
+  "locator": "La fundación de México, §106, pp. 76–78",
+  "title": "The thirteen founders, again",
+  "tags": [
+   "bundle",
+   "found",
+   "rule"
+  ],
+  "themes": [
+   "Teomamas & the carried god",
+   "Founding of Tenochtitlan",
+   "Rulers & lineage"
+  ],
+  "episode": [
+   "Teomamaque, bundle and carried god",
+   "Founding of Tenochtitlan"
+  ],
+  "text_nahuatl": "Auh ye omitto tlacpac in yehuantin in Mexica huehuetque in nican in quitzitzquique in altepetl in Mexico in Tenochtitlan zan matlactlomey in tlatzonilpico; occeppa nican motocatenehua, inic ce itoca. Tenoch / Quauhtliyolqui / Tzompantzin / Quauhcohuatl teomama / Ahuexotl. / Izhuac tlazquitl / Ocomecatzin / Chicopachmani. / Ahatzin. / Tenzacatetl. / Acacihtli. / Copilteomama. / Xiuhcacque teomama.",
+  "text_spanish": "Ya se dijo arriba que los ancianos mexicanos que tomaron el poblado en sus manos, que realizaron la unión fueron solamente trece; de nuevo van aquí sus nombres: el 1º llamado Tenoch, el 2º Cuauhtliyolqui, el 3º Tzompatzin, el 4º Cuauhcoatl. \"teomama\", el 5º Ahuexotl, el 6º Izhuactlazquitl, el 7º Ocomecatzin, el 8º Chicopachmani, el 9º Ahatzin, el 10º Tenzacatetl, el 11º Acacitli, el 12º Copil. \"teomama\", y el 13º Xiuhcacque, \"teomama\".",
+  "summary_en": "The chronicler repeats the names of the thirteen elders who founded the town, among them Cuauhcoatl, called teomama.",
+  "named_or_inferred": "inferred",
+  "check_note": "The Nahuatl list is printed in two columns; \" / \" marks the line breaks. Check the page for the layout.",
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 76–78, §106.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n104/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 76",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n104/mode/1up"
+   },
+   {
+    "label": "Page image, p. 77",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n105/mode/1up"
+   },
+   {
+    "label": "Page image, p. 78",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n106/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-097",
+   "MY-098",
+   "MY-099",
+   "MY-105"
+  ],
+  "page_fields": {
+   "n": 106,
+   "sec": 2,
+   "pr": "76–78",
+   "fp": "pp. 76–78",
+   "np": "pp. 76–78",
+   "src": [
+    [
+     "76",
+     104
+    ],
+    [
+     "77",
+     105
+    ],
+    [
+     "78",
+     106
+    ]
+   ],
+   "edition_paragraph_number": 106
+  },
+  "why_included": "The god is not named; included because the list includes the teomamas (god-carriers)."
+ },
+ {
+  "id": "MY-114",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "La fundación de México",
+  "book": null,
+  "chapter": "§114",
+  "folio": null,
+  "page": "pp. 83–84",
+  "locator": "La fundación de México, §114, pp. 83–84",
+  "title": "Nauhyotl grants a ruler: \"guard the priest Huitzilopochtli\"",
+  "tags": [
+   "rule"
+  ],
+  "themes": [
+   "Rulers & lineage"
+  ],
+  "episode": [
+   "Rulers: election, coronation and the god"
+  ],
+  "text_nahuatl": "Auh niman quimilhui in yehuatl in tlatohuani in Teuhctlamacazqui Nauhyotl o quitto maihuica ye qualli, oc xicchiyecan Tenochcaye intlatolli, maoc titononotza can maoc nenonotzallo, auh in on mononotzqueque in Culhuaque, niman ye quitohua in Teuhctlamacazqui Nauhyotl, cayequalli Mexicaye tleniquilhuiz in nican in Culhuacan, auh canel amopiltzin amoxhuiuh macon yauh xichuicacan canel Oquichtli in tlacihuatl amo huel mochihuaz in anquihuicazque, auh inin maquipacho in Cuitlapilli in atlapalli, inimacehual intloque in Nahuaque, in yohualli in ehecatl, in aotzin, in Tezcatlipoca, auh macon tlapielli in tlamacazqui in Huitzilopochtli, auh cuix oc quihualmati in Ochpochtzin in Cihuapilli in Atotoztli in tlaoc ixpan acazo quicahualiz tlamatizquia, canel iconetzin, auh inin cuix nelloc quihualmati xicmohuiquillitihuian canel ichan,",
+  "text_spanish": "Inmediatamente les dijo el rey y supremo sacerdote Nauhyotl: \"Está bien; hágase así; esperad todavía, oh tenochcas, a que tenga lugar un parlamento\", y en cuanto hubieron celebrado parlamento los culhuacanos dijo luego Nauhyotl, el supremo sacerdote: \"Está bien, oh mexicanos; ¿a qué hablar todavía más del asunto aquí en Culhuacan?, siendo así que es en verdad hijo y nieto vuestro; lleváosle, que vaya allá, puesto que es varón, que de ser mujer no convendría que os la llevarais. Que gobierne además a los siervos y vasallos de los \"Tloque Nahuaque\", de Yaolli, Ehecatl. Yaotzin. Tezcatlipoca, y guarde al sacerdote, a Huitzilopochtli; mas como quizás todavía visita a mi doncellita, a la princesa Atotoztli, quién sabe si pueda ser que quiera ésta dejarle de su vista, ya que ciertamente es su hijo; id a llevárosle, que en verdad es Tenochtitlan su morada.",
+  "summary_en": "Nauhyotl of Culhuacan agrees to let the Mexica take a ruler to Tenochtitlan (Acamapichtli, named in §116): he is to govern the vassals of Tezcatlipoca and to guard the priest Huitzilopochtli.",
+  "named_or_inferred": "named",
+  "check_note": "No digital Nahuatl text covers this paragraph; the Nahuatl here was transcribed from the page image of León's edition. Check the page before quoting.",
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 83–84, §114.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n111/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 83",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n111/mode/1up"
+   },
+   {
+    "label": "Page image, p. 84",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n112/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-064",
+   "MY-118"
+  ],
+  "page_fields": {
+   "n": 114,
+   "sec": 2,
+   "pr": "83–84",
+   "fp": "pp. 83–84",
+   "np": "pp. 83–84",
+   "src": [
+    [
+     "83",
+     111
+    ],
+    [
+     "84",
+     112
+    ]
+   ],
+   "edition_paragraph_number": 114
+  }
+ },
+ {
+  "id": "MY-118",
+  "source": "mexicayotl",
+  "work": "Crónica mexicáyotl",
+  "part": "La fundación de México",
+  "book": null,
+  "chapter": "§118",
+  "folio": null,
+  "page": "pp. 85–86",
+  "locator": "La fundación de México, §118, pp. 85–86",
+  "title": "The new ruler is to guard Tetzahuitl Huitzilopochtli",
+  "tags": [
+   "rule"
+  ],
+  "themes": [
+   "Rulers & lineage"
+  ],
+  "episode": [
+   "Rulers: election, coronation and the god"
+  ],
+  "text_nahuatl": "auh in Mexica, niman yequitlatlauhtia in tlacatl quilhuia noxhuiuhtzine tlatohuanie, oticmihiyohuilti otic mociyahuilti otimaxitico in mochantzinco, in Toltzallan in Acatzallan, auh motollinia in mocolhuan, in motlahuan in Mexica in Chichimeca, auh catocontlapielliz in tlamacazqui in tetzahuitl in Huitzilopochtli, auh ihuan cayuhquimati in moyollotzin in tequaxochco in tepepanco in amototlalpan inticate, auh caticiauhuiz catiquihiyohuiz, catitequitiz, catitlacotiz, cayei in tlalhuacpan in Azcapotzalco",
+  "text_spanish": "Ruéganle inmediatamente los mexicanos al señor, diciéndole: \"¡Oh nieto mío, oh rey, has pasado penas y fatigas, has sido traído a tu casa, a Toltzallan, a Acatzallan; tus tíos y abuelos, los mexicanos chichimecas son muy pobres; guardarás al sacerdote, al Tetzahuitl Huitzilopochtli; y comprendes que nos hallamos en linderos y países ajenos, no en tierras nuestras; pasarás penas, trabajos y fatigas, y te esclavizarás, ya que nos hallamos en tres de las islas de Azcapotzalco.\"",
+  "summary_en": "The Mexica address their new lord on his arrival: he is to guard the priest Tetzahuitl Huitzilopochtli, while they live poor on foreign land, in the islands of Azcapotzalco.",
+  "named_or_inferred": "named",
+  "check_note": "No digital Nahuatl text covers this paragraph; the Nahuatl here was transcribed from the page image of León's edition. Check the page before quoting.",
+  "citation": "Fernando Alvarado Tezozómoc, Crónica mexicáyotl, trans. Adrián León, 3rd ed. (Mexico City: Universidad Nacional Autónoma de México, Instituto de Investigaciones Históricas, 1998), 85–86, §118.",
+  "source_link": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n113/mode/1up",
+  "source_links": [
+   {
+    "label": "Page image, p. 85",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n113/mode/1up"
+   },
+   {
+    "label": "Page image, p. 86",
+    "url": "https://archive.org/details/cronica-mexicayotl-alvarado-de-tezozomoc-fernando/page/n114/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "MY-064",
+   "MY-114"
+  ],
+  "page_fields": {
+   "n": 118,
+   "sec": 2,
+   "pr": "85–86",
+   "fp": "pp. 85–86",
+   "np": "pp. 85–86",
+   "src": [
+    [
+     "85",
+     113
+    ],
+    [
+     "86",
+     114
+    ]
+   ],
+   "edition_paragraph_number": 118
+  }
+ }
+]

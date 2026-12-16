@@ -1,0 +1,3280 @@
+[
+ {
+  "id": "HUI-001",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 1,
+  "chapter": null,
+  "folio": "fol. 13r",
+  "page": null,
+  "locator": "Book 1 (Gods), Med. Palat. 218, fol. 13r (Getty folios: fol. 1r)",
+  "title": "Book 1, ch. 1: the highest god",
+  "tags": [
+   "euhem",
+   "power"
+  ],
+  "themes": [
+   "Euhemerism & polemic",
+   "War, rulers & merchants"
+  ],
+  "episode": [
+   "Euhemerism and colonial polemic"
+  ],
+  "text_nahuatl": "… yn qujnmoteutiaia, yoan yn qujntlamanjliaia, yn ie vecauh. Vitzilubuchtli : çan maceoalli, çan tlacatl catca: naoalli, tetzaujtl, …",
+  "text_spanish": "… del principal dios que adoraban y a quien sacrificaban los mexicanos, llamado Huitzilopuchtli Este dios llamado Huiztilopuchtli fue otro Hércules, el cual fue robustísimo, de …",
+  "summary_en": "Opening of Book 1, ch. 1 on the highest god of the Mexica. The Nahuatl text presents Uitzilopochtli as a man turned god (a common man, sorcerer, omen of evil, maker of war) and describes his cult; ch. 2 on Paynal starts on the same folio.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 1, Med. Palat. 218, fol. 13r.",
+  "source_link": "https://florentinecodex.getty.edu/book/1/folio/1r",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/1/folio/1r"
+  ],
+  "images": [
+   "FC-b1_xivr_b598860e",
+   "FC-b1_xivr_cc63d87c"
+  ],
+  "related": [
+   "HUI-005",
+   "HUI-051",
+   "HUI-003"
+  ],
+  "page_fields": {
+   "he": "First Chapter, which telleth of the highest of the gods whom they worshipped and to whom they offered sacrifices in ancient times.",
+   "hs": "Capítulo I que habla del principal dios que adoraban y a quien sacrificaban los mexicanos, llamado Huitzilopuchtli",
+   "mss": "218",
+   "msf": "fol. 13r",
+   "gf": "fol. 1r",
+   "spf": "1r",
+   "naf": "1r",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-002",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 1,
+  "chapter": null,
+  "folio": "fols. 28v–30v",
+  "page": null,
+  "locator": "Book 1 (Gods), Med. Palat. 218, fols. 28v–30v (Getty folios: fols. 16v–18v)",
+  "title": "Merchants' slaves at Panquetzaliztli",
+  "tags": [
+   "fest",
+   "sacr",
+   "power"
+  ],
+  "themes": [
+   "Festivals & calendar",
+   "Sacrifice & offerings",
+   "War, rulers & merchants"
+  ],
+  "episode": [
+   "Panquetzaliztli",
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": "[qujn]mictizque, yn ipan panquetzaliztli: yn vncan ilhujqujxtililoia vitzilubuchtli : yquac qujnchichioaia, qujntlamamaca, intech qujtlalia yn juhquj …",
+  "text_spanish": null,
+  "summary_en": "In the chapter on the merchants' god Yiacatecutli, slaves bought by merchants are dressed as Yiacatecutli and slain on Panquetzaliztli, 'when the feast of Uitzilopochtli was celebrated'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 1, Med. Palat. 218, fols. 28v–30v.",
+  "source_link": "https://florentinecodex.getty.edu/book/1/folio/16v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/1/folio/16v",
+   "https://florentinecodex.getty.edu/book/1/folio/17r",
+   "https://florentinecodex.getty.edu/book/1/folio/18v"
+  ],
+  "images": [],
+  "related": [
+   "HUI-040",
+   "HUI-055",
+   "HUI-039",
+   "HUI-016"
+  ],
+  "page_fields": {
+   "he": "Nineteenth Chapter, which telleth of the god named Yiacatecutli (Lord of the Vanguard).",
+   "hs": "",
+   "mss": "218",
+   "msf": "fols. 28v–30v",
+   "gf": "fols. 16v–18v",
+   "spf": "",
+   "naf": "18v",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-003",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 1,
+  "chapter": null,
+  "folio": "fols. 42v–46v",
+  "page": null,
+  "locator": "Book 1 (Gods), Med. Palat. 218, fols. 42v–46v (Getty folios: fols. 30v–34v)",
+  "title": "Sahagún's refutation: \"no god\"",
+  "tags": [
+   "euhem"
+  ],
+  "themes": [
+   "Euhemerism & polemic"
+  ],
+  "episode": [
+   "Euhemerism and colonial polemic",
+   "Sahagún's refutation: 'no god'"
+  ],
+  "text_nahuatl": "… ca ic vel neztica, ca amo teutl, in vitzilubuchtli : amo teutl, in tezcatlipuca, amo teutl in …",
+  "text_spanish": "… tenéis cuidado de todas las cosas.\" [D] Síguese de aquí claramente que Huitzilopuchtli no es dios, ni tampoco Tláloc, ni tampoco Quetzalcóatl. Cihuacóatl no es …",
+  "summary_en": "Sahagún's refutation of the native gods (the Book 1 appendix / confutation). It declares that Huitzilopochtli is no god, alongside Tezcatlipoca, Tlaloc and others, and notes that his worship was found everywhere in the land of Mexico.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 1, Med. Palat. 218, fols. 42v–46v.",
+  "source_link": "https://florentinecodex.getty.edu/book/1/folio/30v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/1/folio/30v",
+   "https://florentinecodex.getty.edu/book/1/folio/34r",
+   "https://florentinecodex.getty.edu/book/1/folio/34v"
+  ],
+  "images": [],
+  "related": [
+   "HUI-005",
+   "HUI-001"
+  ],
+  "page_fields": {
+   "he": "Chapter Sixteen",
+   "hs": "Capítulo XV",
+   "mss": "218",
+   "msf": "fols. 42v–46v",
+   "gf": "fols. 30v–34v",
+   "spf": "30v",
+   "naf": "30v",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-004",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 1,
+  "chapter": null,
+  "folio": "fols. 5r–6v",
+  "page": null,
+  "locator": "Book 1 (Gods), Med. Palat. 218, fols. 5r–6v (Getty folios: fols. ixr–xv)",
+  "title": "Contents: his festivals and song",
+  "tags": [
+   "euhem"
+  ],
+  "themes": [
+   "Euhemerism & polemic"
+  ],
+  "episode": [
+   "Panquetzaliztli",
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "… deste segundo libro. Relación de los mexicanos cerca de las fiestas de Huitzilopuchtli . fol. 107 Relación de la fiesta que se hacía de ocho …",
+  "summary_en": "Front-matter table of contents for the Book 2 appendix. It lists the 'account given by the Mexicans regarding the festivals of Huitzilopochtli' (fol. 107) and the song sung at his festival (fol. 137).",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 1, Med. Palat. 218, fols. 5r–6v.",
+  "source_link": "https://florentinecodex.getty.edu/book/1/folio/ixr",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/1/folio/ixr",
+   "https://florentinecodex.getty.edu/book/1/folio/xv"
+  ],
+  "images": [],
+  "related": [
+   "HUI-005"
+  ],
+  "page_fields": {
+   "he": "",
+   "hs": "Sumario del apendiz, deste segundo libro.",
+   "mss": "218",
+   "msf": "fols. 5r–6v",
+   "gf": "fols. ixr–xv",
+   "spf": "ixr",
+   "naf": "",
+   "nat": "",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-005",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 1,
+  "chapter": null,
+  "folio": "fol. 3v",
+  "page": null,
+  "locator": "Book 1 (Gods), Med. Palat. 218, fol. 3v (Getty folios: fol. viiv)",
+  "title": "Contents of Book 1: chapter 1",
+  "tags": [
+   "euhem",
+   "painal"
+  ],
+  "themes": [
+   "Euhemerism & polemic",
+   "Painal"
+  ],
+  "episode": [
+   "Paynal",
+   "Euhemerism and colonial polemic"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "… del principal dios que adoraban y a quien sacrificaban los mexicanos, llamado Huitzilopuchtli . fol. 1 Capítulo segundo. Que trata del dios llamado Páinal, el …",
+  "summary_en": "Front-matter summary of the Book 1 chapters. Ch. 1 is on the main god of the Mexicans, Huitzilopochtli, and ch. 2 on Painal, 'worshiped as a god while being a man'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 1, Med. Palat. 218, fol. 3v.",
+  "source_link": "https://florentinecodex.getty.edu/book/1/folio/viiv",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/1/folio/viiv"
+  ],
+  "images": [
+   "FC-b1_xivr_b598860e"
+  ],
+  "related": [
+   "HUI-051",
+   "HUI-001",
+   "HUI-004",
+   "HUI-003"
+  ],
+  "page_fields": {
+   "he": "",
+   "hs": "Sumario de los capitulos, del primero libro.",
+   "mss": "218",
+   "msf": "fol. 3v",
+   "gf": "fol. viiv",
+   "spf": "viiv",
+   "naf": "",
+   "nat": "",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-006",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 2,
+  "chapter": null,
+  "folio": "fol. 61r",
+  "page": null,
+  "locator": "Book 2 (Calendar and festivals), Med. Palat. 218, fol. 61r (Getty folios: fol. 7r)",
+  "title": "Tlaxochimaco: the first flowers",
+  "tags": [
+   "fest",
+   "sacr"
+  ],
+  "themes": [
+   "Festivals & calendar",
+   "Sacrifice & offerings"
+  ],
+  "episode": [
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "… deste mes hacían fiesta a honra del dios de la guerra, llamado Huitzilopuchtli . Ofrecíanle en ella las primeras flores de aquel año. Capítulo IX …",
+  "summary_en": "Calendar summary (Spanish column) of the ninth month, Tlaxochimaco: a festival for the god of war Huitzilopochtli at which the year's first flowers were offered to him.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 2, Med. Palat. 218, fol. 61r.",
+  "source_link": "https://florentinecodex.getty.edu/book/2/folio/7r",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/2/folio/7r"
+  ],
+  "images": [],
+  "related": [
+   "HUI-012",
+   "HUI-008"
+  ],
+  "page_fields": {
+   "he": "",
+   "hs": "Capítulo IX",
+   "mss": "218",
+   "msf": "fol. 61r",
+   "gf": "fol. 7r",
+   "spf": "7r",
+   "naf": "",
+   "nat": "",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-007",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 2,
+  "chapter": null,
+  "folio": "fol. 62r",
+  "page": null,
+  "locator": "Book 2 (Calendar and festivals), Med. Palat. 218, fol. 62r (Getty folios: fol. 8r)",
+  "title": "Ochpaniztli: hearts before his temple",
+  "tags": [
+   "fest",
+   "temple",
+   "sacr"
+  ],
+  "themes": [
+   "Festivals & calendar",
+   "Temple & priests",
+   "Sacrifice & offerings"
+  ],
+  "episode": [
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "… luego con mucha solemnidad, y acompañándole de muchos cativos al cu de Huitzilopuchtli . Allí, este mesmo, delante de Huitzilopuchtli, sacaba el corazón a cuatro …",
+  "summary_en": "Calendar summary of the eleventh month (Ochpaniztli): the man wearing the skin of the sacrificed woman is led to Huitzilopochtli's temple and tears out the hearts of four captives before him.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 2, Med. Palat. 218, fol. 62r.",
+  "source_link": "https://florentinecodex.getty.edu/book/2/folio/8r",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/2/folio/8r"
+  ],
+  "images": [],
+  "related": [
+   "HUI-017",
+   "HUI-014",
+   "HUI-010",
+   "HUI-052"
+  ],
+  "page_fields": {
+   "he": "",
+   "hs": "Capítulo XI",
+   "mss": "218",
+   "msf": "fol. 62r",
+   "gf": "fol. 8r",
+   "spf": "8r",
+   "naf": "",
+   "nat": "",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-008",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 2,
+  "chapter": null,
+  "folio": "fol. 64r",
+  "page": null,
+  "locator": "Book 2 (Calendar and festivals), Med. Palat. 218, fol. 64r (Getty folios: fol. 10r)",
+  "title": "Panquetzaliztli: the forty-day fast",
+  "tags": [
+   "fest",
+   "temple",
+   "sacr"
+  ],
+  "themes": [
+   "Festivals & calendar",
+   "Temple & priests",
+   "Sacrifice & offerings"
+  ],
+  "episode": [
+   "Panquetzaliztli",
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "… llamaban panquetzaliztli. En este mes hacían fiesta al dios de la guerra, Huitzilopuchtli . Antes desta fiesta los sátrapas de los ídolos ayunaban cuarenta días …",
+  "summary_en": "Calendar summary of the fifteenth month, Panquetzaliztli: a festival to the god of war Huitzilopochtli, preceded by forty days of fasting and penance by the priests.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 2, Med. Palat. 218, fol. 64r.",
+  "source_link": "https://florentinecodex.getty.edu/book/2/folio/10r",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/2/folio/10r"
+  ],
+  "images": [],
+  "related": [
+   "HUI-054",
+   "HUI-053",
+   "HUI-018",
+   "HUI-016"
+  ],
+  "page_fields": {
+   "he": "",
+   "hs": "Capítulo XV",
+   "mss": "218",
+   "msf": "fol. 64r",
+   "gf": "fol. 10r",
+   "spf": "10r",
+   "naf": "",
+   "nat": "",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-009",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 2,
+  "chapter": null,
+  "folio": "fols. 66v–68r",
+  "page": null,
+  "locator": "Book 2 (Calendar and festivals), Med. Palat. 218, fols. 66v–68r (Getty folios: fols. 12v–14r)",
+  "title": "Ce Tecpatl: sunning his adornments",
+  "tags": [
+   "fest",
+   "image"
+  ],
+  "themes": [
+   "Festivals & calendar",
+   "Images & sacred objects"
+  ],
+  "episode": [
+   "Statue, images and attire",
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "… llamado ce técpatl, en la primera casa, sacaban todos los ornamentos de Huitzilopuchtli , los limpiaban y sacudían y ponían al Sol. Decían que éste …",
+  "summary_en": "Movable feasts: under the sign Ce Tecpatl (One Flint), Huitzilopochtli's adornments were brought out, cleaned and set in the sun. It was said to be his sign and Camaxtle's.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 2, Med. Palat. 218, fols. 66v–68r.",
+  "source_link": "https://florentinecodex.getty.edu/book/2/folio/12v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/2/folio/12v",
+   "https://florentinecodex.getty.edu/book/2/folio/13v",
+   "https://florentinecodex.getty.edu/book/2/folio/14r"
+  ],
+  "images": [],
+  "related": [
+   "HUI-027",
+   "HUI-041"
+  ],
+  "page_fields": {
+   "he": "",
+   "hs": "Capítulo XIX de las fiestas movibles",
+   "mss": "218",
+   "msf": "fols. 66v–68r",
+   "gf": "fols. 12v–14r",
+   "spf": "13v",
+   "naf": "",
+   "nat": "",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-010",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 2,
+  "chapter": null,
+  "folio": "fols. 72r–76r",
+  "page": null,
+  "locator": "Book 2 (Calendar and festivals), Med. Palat. 218, fols. 72r–76r (Getty folios: fols. 18r–22r)",
+  "title": "Tlacaxipehualiztli: captives at his sanctuary",
+  "tags": [
+   "fest",
+   "temple",
+   "sacr"
+  ],
+  "themes": [
+   "Festivals & calendar",
+   "Temple & priests",
+   "Sacrifice & offerings"
+  ],
+  "episode": [
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": "… yn ie iuhquj yn oaxitiloque tlacpac, ixpan in vitzilobuchtli : njman ie ic ceceniaca qujmonteca in techcac, …",
+  "text_spanish": "… a honra del dios llamado Xipe Tótec, y también a honra de Huitzilopuchtli . En esta fiesta mataban todos los captivos, hombres y mujeres y …",
+  "summary_en": "Tlacaxipehualiztli, the feast of Xipe Totec 'and also of Huitzilopochtli': captives are brought up the pyramid before the sanctuary of Uitzilopochtli and sacrificed.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 2, Med. Palat. 218, fols. 72r–76r.",
+  "source_link": "https://florentinecodex.getty.edu/book/2/folio/18r",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/2/folio/18r",
+   "https://florentinecodex.getty.edu/book/2/folio/18v",
+   "https://florentinecodex.getty.edu/book/2/folio/21r",
+   "https://florentinecodex.getty.edu/book/2/folio/22r"
+  ],
+  "images": [
+   "FC-b2_20v_99c14b44",
+   "FC-b2_20v_7f436ae2",
+   "FC-b2_20r_1a76852b",
+   "FC-b2_20r_886a0c69",
+   "FC-b2_20r_ee026904",
+   "FC-b2_19v_41002311",
+   "FC-b2_19v_ab55def7"
+  ],
+  "related": [
+   "HUI-017",
+   "HUI-007",
+   "HUI-052",
+   "HUI-020"
+  ],
+  "page_fields": {
+   "he": "Twenty-first Chapter, which telleth of the honors and the debt-payment which they used to render at the time of the entire second month, which was called Tlacaxipeualiztli.",
+   "hs": "Capítulo XXI de las cerimonias y sacrificios que se hacían en el segundo mes, que se llamaba Tlacaxipehualiztli",
+   "mss": "218",
+   "msf": "fols. 72r–76r",
+   "gf": "fols. 18r–22r",
+   "spf": "18r",
+   "naf": "18v",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-011",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 2,
+  "chapter": null,
+  "folio": "fols. 84r–91v",
+  "page": null,
+  "locator": "Book 2 (Calendar and festivals), Med. Palat. 218, fols. 84r–91v (Getty folios: fols. 30r–37v)",
+  "title": "Toxcatl: his figure at Uitznauac",
+  "tags": [
+   "fest",
+   "temple",
+   "image"
+  ],
+  "themes": [
+   "Festivals & calendar",
+   "Temple & priests",
+   "Images & sacred objects"
+  ],
+  "episode": [
+   "Statue, images and attire",
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": "… nican mexico, yn iquac Toxcatl: motlalia motlacatlalia, in Vitzilopuchtli : vncan in vitznaoac, teucalco, ycalpulco: coatlapechco contlalia: …",
+  "text_spanish": "… mesma fiesta hacían de masa que se llama tzoalli la imagen de Huitzilopuchtli , tan alta como un hombre hasta la cinta. En el cu …",
+  "summary_en": "Toxcatl: besides Tezcatlipoca's impersonator, a human-shaped figure of Uitzilopochtli is made at the temple of Uitznauac (in its calpulco), set on a carved serpent bench and adorned, and carried in procession with dances and offerings.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 2, Med. Palat. 218, fols. 84r–91v.",
+  "source_link": "https://florentinecodex.getty.edu/book/2/folio/30r",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/2/folio/30r",
+   "https://florentinecodex.getty.edu/book/2/folio/31v",
+   "https://florentinecodex.getty.edu/book/2/folio/32v",
+   "https://florentinecodex.getty.edu/book/2/folio/33r",
+   "https://florentinecodex.getty.edu/book/2/folio/34r",
+   "https://florentinecodex.getty.edu/book/2/folio/34v",
+   "https://florentinecodex.getty.edu/book/2/folio/35r",
+   "https://florentinecodex.getty.edu/book/2/folio/35v",
+   "https://florentinecodex.getty.edu/book/2/folio/36r",
+   "https://florentinecodex.getty.edu/book/2/folio/36v",
+   "https://florentinecodex.getty.edu/book/2/folio/37r",
+   "https://florentinecodex.getty.edu/book/2/folio/37v"
+  ],
+  "images": [
+   "FC-b2_30v_fc5b650d",
+   "FC-b2_30v_dbfd2faa",
+   "FC-b2_30v_6eba72aa",
+   "FC-b2_31r_502d8664",
+   "FC-b2_31r_767ae1d7",
+   "FC-b2_31r_c6456f4f",
+   "FC-b2_32r_6cd499ff"
+  ],
+  "related": [
+   "HUI-044",
+   "HUI-014"
+  ],
+  "page_fields": {
+   "he": "Sixth [Twenty-fourth] Chapter, which relateth the feast and the debt-paying which was celebrated during all the days of the fifth month, which was called Toxcatl.",
+   "hs": "Capítulo XXIV de la fiesta [y sacrificio] que se hacían en las calendas del quinto mes, que se llamaba tóxcatl",
+   "mss": "218",
+   "msf": "fols. 84r–91v",
+   "gf": "fols. 30r–37v",
+   "spf": "34r",
+   "naf": "34r",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-012",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 2,
+  "chapter": null,
+  "folio": "fols. 112v–114r",
+  "page": null,
+  "locator": "Book 2 (Calendar and festivals), Med. Palat. 218, fols. 112v–114r (Getty folios: fols. 58v–60r)",
+  "title": "Tlaxochimaco: the flower feast",
+  "tags": [
+   "fest",
+   "sacr"
+  ],
+  "themes": [
+   "Festivals & calendar",
+   "Sacrifice & offerings"
+  ],
+  "episode": [
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": "… in iehoantin teupixque, njman ie ic qujtlamamaca in Vitzilopuchtli , qujsuchicuzcatia, conicpasuchitia: yoan ixpan qujtetequjlia, qujtetecpanjlia, qujujujpana, …",
+  "text_spanish": "… estas cosas. Otro día muy de mañana, que era la fiesta de Huitzilopuchtli , los sátrapas ofrecían a este mismo ídolo flores, encieso y comida, …",
+  "summary_en": "Tlaxochimaco, the ninth month: flowers are gathered and offered, and the Nahuatl text names Uitzilopochtli in the feast on ff.59v–60r.",
+  "named_or_inferred": "named",
+  "check_note": "The summary is drawn from the context around the name. Read the full folios before citing.",
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 2, Med. Palat. 218, fols. 112v–114r.",
+  "source_link": "https://florentinecodex.getty.edu/book/2/folio/58v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/2/folio/58v",
+   "https://florentinecodex.getty.edu/book/2/folio/59v",
+   "https://florentinecodex.getty.edu/book/2/folio/60r"
+  ],
+  "images": [
+   "FC-b2_60v_06a7621b"
+  ],
+  "related": [
+   "HUI-006",
+   "HUI-008"
+  ],
+  "page_fields": {
+   "he": "Twenty-eighth Chapter, which telleth of the feast and of the offerings which they made during all the days of the ninth month, which was named Tlaxochimaco.",
+   "hs": "Capítulo XXVIII de la fiesta y sacrificios que se hacían en las calendas del nono mes, que se llamaba tlaxuchimaco",
+   "mss": "218",
+   "msf": "fols. 112v–114r",
+   "gf": "fols. 58v–60r",
+   "spf": "59v",
+   "naf": "59v",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-013",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 2,
+  "chapter": null,
+  "folio": "fols. 115r–119r",
+  "page": null,
+  "locator": "Book 2 (Calendar and festivals), Med. Palat. 218, fols. 115r–119r (Getty folios: fols. 61r–65r)",
+  "title": "Xocotl huetzi: Paynal, his envoy",
+  "tags": [
+   "fest",
+   "sacr",
+   "painal"
+  ],
+  "themes": [
+   "Festivals & calendar",
+   "Sacrifice & offerings",
+   "Painal"
+  ],
+  "episode": [
+   "Festivals and calendar",
+   "Paynal"
+  ],
+  "text_nahuatl": "… otlaimmãtic: auh vncã qujchixtimanj in Painal, in jxiptla vitzilobuchtli . Auh in jquac oacico Painal: njman ie …",
+  "text_spanish": null,
+  "summary_en": "Xocotl huetzi, the tenth month: the captives await Paynal, 'the envoy of Uitzilopochtli', who arrives and climbs to the place of sacrifice.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 2, Med. Palat. 218, fols. 115r–119r.",
+  "source_link": "https://florentinecodex.getty.edu/book/2/folio/61r",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/2/folio/61r",
+   "https://florentinecodex.getty.edu/book/2/folio/64r",
+   "https://florentinecodex.getty.edu/book/2/folio/64v",
+   "https://florentinecodex.getty.edu/book/2/folio/65r"
+  ],
+  "images": [],
+  "related": [
+   "HUI-052",
+   "HUI-016",
+   "HUI-040",
+   "HUI-018"
+  ],
+  "page_fields": {
+   "he": "Twenty-ninth Chapter, in which are named the feast and the debt-paying which they celebrated during all the days of the tenth month, which was called Xocotl uetzi.",
+   "hs": "",
+   "mss": "218",
+   "msf": "fols. 115r–119r",
+   "gf": "fols. 61r–65r",
+   "spf": "",
+   "naf": "64r",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-014",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 2,
+  "chapter": null,
+  "folio": "fols. 122v–126v",
+  "page": null,
+  "locator": "Book 2 (Calendar and festivals), Med. Palat. 218, fols. 122v–126v (Getty folios: fols. 68v–72v)",
+  "title": "Ochpaniztli: at the foot of his temple",
+  "tags": [
+   "fest",
+   "temple",
+   "image"
+  ],
+  "themes": [
+   "Festivals & calendar",
+   "Temple & priests",
+   "Images & sacred objects"
+  ],
+  "episode": [
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": "… cenca momauhtia. Auh in oacito tlacxitlan, in jicxitlan vitzilobuchtli : njmã ic maana, moteteoana, mamaçoa in jicxitlã …",
+  "text_spanish": "… perseguían, porque los temían mucho. Y llegando al pie del cu de Huitzilopuchtli , aquel que llevaba al pellejo vestido, alzaba los brazos y poníase …",
+  "summary_en": "Ochpaniztli: the impersonator wearing the skin runs to the foot of Uitzilopochtli's temple and raises her arms before his image.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 2, Med. Palat. 218, fols. 122v–126v.",
+  "source_link": "https://florentinecodex.getty.edu/book/2/folio/68v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/2/folio/68v",
+   "https://florentinecodex.getty.edu/book/2/folio/69r",
+   "https://florentinecodex.getty.edu/book/2/folio/71v",
+   "https://florentinecodex.getty.edu/book/2/folio/72r",
+   "https://florentinecodex.getty.edu/book/2/folio/72v"
+  ],
+  "images": [
+   "FC-b2_73r_99a6e14d"
+  ],
+  "related": [
+   "HUI-007",
+   "HUI-020",
+   "HUI-019",
+   "HUI-018"
+  ],
+  "page_fields": {
+   "he": "Thirtieth Chapter: here are related the feasts and the honors observed during all the days of the eleventh month, which was called, which was known as Ochpaniztli.",
+   "hs": "Capítulo XXX de la fiesta y cerimonias que se hacían en las calendas del onceno mes, que se llamaba ochpaniztli",
+   "mss": "218",
+   "msf": "fols. 122v–126v",
+   "gf": "fols. 68v–72v",
+   "spf": "68v",
+   "naf": "69r",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-015",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 2,
+  "chapter": null,
+  "folio": "fols. 132r–134v",
+  "page": null,
+  "locator": "Book 2 (Calendar and festivals), Med. Palat. 218, fols. 132r–134v (Getty folios: fols. 78r–80v)",
+  "title": "Quecholli: reeds and darts",
+  "tags": [
+   "fest",
+   "sacr",
+   "conq"
+  ],
+  "themes": [
+   "Festivals & calendar",
+   "Sacrifice & offerings",
+   "Conquest & omens"
+  ],
+  "episode": [
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": "… Tenuchtitlan, in Tlatilulco: in neacamacoia vncã in icxitlan Vitzilobuchtli : auh in õnemacoc, njmã ic qujitqujtze qujquequechpanoa. …",
+  "text_spanish": "… todos juntos, del Tlatelulco y de México, ofrecían todas aquellas cañas a Huitzilopuchtli , poniéndolas en el patio, delante del cu deste dios. Luego allí …",
+  "summary_en": "Quecholli, the fourteenth month: reeds (dart shafts) are offered at the foot of Uitzilopochtli's temple in Tenochtitlan and Tlatelolco, and bundles of darts are presented before Huitzilopochtli.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 2, Med. Palat. 218, fols. 132r–134v.",
+  "source_link": "https://florentinecodex.getty.edu/book/2/folio/78r",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/2/folio/78r",
+   "https://florentinecodex.getty.edu/book/2/folio/78v",
+   "https://florentinecodex.getty.edu/book/2/folio/79r",
+   "https://florentinecodex.getty.edu/book/2/folio/80v"
+  ],
+  "images": [],
+  "related": [],
+  "page_fields": {
+   "he": "Thirty-third Chapter, in which are related the feast day and the debt-paying with which they gave service, which they observed during all the days of the fourteenth month, which was called Quecholli.",
+   "hs": "Capítulo XXXIII de la fiesta y sacrificios que se hacían en las calendas del catorceno mes, que se llamaba quecholli",
+   "mss": "218",
+   "msf": "fols. 132r–134v",
+   "gf": "fols. 78r–80v",
+   "spf": "78r",
+   "naf": "78r",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-016",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 2,
+  "chapter": null,
+  "folio": "fols. 136v–144r",
+  "page": null,
+  "locator": "Book 2 (Calendar and festivals), Med. Palat. 218, fols. 136v–144r (Getty folios: fols. 82v–90r)",
+  "title": "Panquetzaliztli: his principal feast",
+  "tags": [
+   "fest",
+   "sacr",
+   "painal"
+  ],
+  "themes": [
+   "Festivals & calendar",
+   "Sacrifice & offerings",
+   "Painal"
+  ],
+  "episode": [
+   "Panquetzaliztli",
+   "Festivals and calendar",
+   "Paynal"
+  ],
+  "text_nahuatl": "… in cujcatl in eoa itoca tlaxotecaiotl, icujc in Vitzilobuchtli : im peoaloia, iquac in tlatlapoiaoa: auh in …",
+  "text_spanish": "… un cantar que se llama tlaxotecáyotl, que es cantar a loor de Huitzilopuchtli . Comenzaban este cantar al principio de la noche, y acababan a …",
+  "summary_en": "Panquetzaliztli, the fifteenth month and Uitzilopochtli's principal feast: the Tlaxotecayotl song of Uitzilopochtli, the procession of Paynal (f.86v), and the sacrifice of captives and bathed slaves. The account ends on f.90r.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 2, Med. Palat. 218, fols. 136v–144r.",
+  "source_link": "https://florentinecodex.getty.edu/book/2/folio/82v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/2/folio/82v",
+   "https://florentinecodex.getty.edu/book/2/folio/83r",
+   "https://florentinecodex.getty.edu/book/2/folio/83v",
+   "https://florentinecodex.getty.edu/book/2/folio/86r",
+   "https://florentinecodex.getty.edu/book/2/folio/86v",
+   "https://florentinecodex.getty.edu/book/2/folio/87r",
+   "https://florentinecodex.getty.edu/book/2/folio/87v",
+   "https://florentinecodex.getty.edu/book/2/folio/88r",
+   "https://florentinecodex.getty.edu/book/2/folio/90r"
+  ],
+  "images": [
+   "FC-b2_89v_d838d998",
+   "FC-b2_89v_0fc88984"
+  ],
+  "related": [
+   "HUI-040",
+   "HUI-002",
+   "HUI-052",
+   "HUI-018"
+  ],
+  "page_fields": {
+   "he": "Thirty-fourth Chapter, which telleth of the feasts and the debt-paying which were observed during all the days of the fifteenth month, which was called Panquetzaliztli.",
+   "hs": "Capítulo XXXIV de la fiesta y sacrificios que se hacían en las calendas del quinceno mes, que se decía panquetzaliztli",
+   "mss": "218",
+   "msf": "fols. 136v–144r",
+   "gf": "fols. 82v–90r",
+   "spf": "83r",
+   "naf": "83r",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-017",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 2,
+  "chapter": null,
+  "folio": "fol. 147v",
+  "page": null,
+  "locator": "Book 2 (Calendar and festivals), Med. Palat. 218, fol. 147v (Getty folios: fol. 93v)",
+  "title": "Tititl: the climb up his temple",
+  "tags": [
+   "fest",
+   "temple",
+   "sacr"
+  ],
+  "themes": [
+   "Festivals & calendar",
+   "Temple & priests",
+   "Sacrifice & offerings"
+  ],
+  "episode": [
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "… Ya que el Sol declinaba hacia la tarde, subíanla aquel cu de Huitzilopuchtli , y íbanlas siguiendo todos los sátrapas, vestidos de los ornamentos de …",
+  "summary_en": "Tititl, the seventeenth month: in the evening the impersonator (of Ilamatecuhtli) is made to climb Huitzilopochtli's temple, followed by priests in the gods' array, and is sacrificed.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 2, Med. Palat. 218, fol. 147v.",
+  "source_link": "https://florentinecodex.getty.edu/book/2/folio/93v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/2/folio/93v"
+  ],
+  "images": [],
+  "related": [
+   "HUI-010",
+   "HUI-007",
+   "HUI-052",
+   "HUI-020"
+  ],
+  "page_fields": {
+   "he": "",
+   "hs": "Capítulo XXXVI de la fiesta y sacrificios que se hacían en las calendas del décimo séptimo mes, que se llamaba títitl",
+   "mss": "218",
+   "msf": "fol. 147v",
+   "gf": "fol. 93v",
+   "spf": "93v",
+   "naf": "",
+   "nat": "",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-018",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 2,
+  "chapter": null,
+  "folio": "fols. 161r–161v",
+  "page": null,
+  "locator": "Book 2 (Calendar and festivals), Med. Palat. 218, fols. 161r–161v (Getty folios: fols. 107r–107v)",
+  "title": "Coatepetl and his three feasts",
+  "tags": [
+   "birth",
+   "fest",
+   "temple",
+   "painal"
+  ],
+  "themes": [
+   "Coatepec & birth myth",
+   "Festivals & calendar",
+   "Temple & priests",
+   "Painal"
+  ],
+  "episode": [
+   "Temple precinct (Coatepetl) and temple servants",
+   "Panquetzaliztli",
+   "Festivals and calendar",
+   "Paynal"
+  ],
+  "text_nahuatl": "Vitzilobuchtli iteucal Coatepetl. 1. In vitzilobuchtli, expa in qujçaia …",
+  "text_spanish": "… del Segundo libro Relación de los mexicanos cerca de las fiestas de Huitzilopuchtli Tres fiestas se hacían cada año a Huitzilopuchtli entre los mexicanos. La …",
+  "summary_en": "Appendix account of the Temple of Uitzilopochtli, Coatepetl. His feast came three times a year, first in Panquetzaliztli. At dawn Paynaltzin, 'the representative of Uitzilopochtli', a wooden image, was carried out in a priest's arms.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 2, Med. Palat. 218, fols. 161r–161v.",
+  "source_link": "https://florentinecodex.getty.edu/book/2/folio/107r",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/2/folio/107r",
+   "https://florentinecodex.getty.edu/book/2/folio/107v"
+  ],
+  "images": [],
+  "related": [
+   "HUI-019",
+   "HUI-054",
+   "HUI-053",
+   "HUI-020"
+  ],
+  "page_fields": {
+   "he": "",
+   "hs": "Relación de los mexicanos cerca de las fiestas de Huitzilopuchtli",
+   "mss": "218",
+   "msf": "fols. 161r–161v",
+   "gf": "fols. 107r–107v",
+   "spf": "107r",
+   "naf": "107r",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-019",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 2,
+  "chapter": null,
+  "folio": "fol. 162r",
+  "page": null,
+  "locator": "Book 2 (Calendar and festivals), Med. Palat. 218, fol. 162r (Getty folios: fol. 108r)",
+  "title": "The blood banner on Coatepetl",
+  "tags": [
+   "birth",
+   "temple"
+  ],
+  "themes": [
+   "Coatepec & birth myth",
+   "Temple & priests"
+  ],
+  "episode": [
+   "Temple precinct (Coatepetl) and temple servants"
+  ],
+  "text_nahuatl": "… ic tleco, yn jcpac coatepetl: in vmpa ca vitzilobuchtli : auh yn otlecoc, njmã ie ic conteca, …",
+  "text_spanish": "… que va la cruz delante. De allí venían derechos al cu de Huitzilopuchtli , y con el pendón hacían una cerimonia como está arriba dicho …",
+  "summary_en": "Continuation of the appendix: the insignia and blood banner are carried up Coatepetl, where Uitzilopochtli's image stood, before the account of the eight-yearly feast begins.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 2, Med. Palat. 218, fol. 162r.",
+  "source_link": "https://florentinecodex.getty.edu/book/2/folio/108r",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/2/folio/108r"
+  ],
+  "images": [],
+  "related": [
+   "HUI-018",
+   "HUI-020",
+   "HUI-026",
+   "HUI-054"
+  ],
+  "page_fields": {
+   "he": "",
+   "hs": "Relación de los mexicanos cerca de las fiestas de Huitzilopuchtli",
+   "mss": "218",
+   "msf": "fol. 162r",
+   "gf": "fol. 108r",
+   "spf": "108r",
+   "naf": "108r",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-020",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 2,
+  "chapter": null,
+  "folio": "fols. 163v–172v",
+  "page": null,
+  "locator": "Book 2 (Calendar and festivals), Med. Palat. 218, fols. 163v–172v (Getty folios: fols. 109v–118v)",
+  "title": "The Great Temple precinct",
+  "tags": [
+   "temple"
+  ],
+  "themes": [
+   "Temple & priests"
+  ],
+  "episode": [
+   "Temple precinct (Coatepetl) and temple servants"
+  ],
+  "text_nahuatl": "… in ixqujch catch inteucal mexica. In jtoal catca vitzilopuchtli , in jxqujch ic catca: in juh motta, …",
+  "text_spanish": "… el medio y era más alta que todas; era dedicada al dios Huitzilopuchtli o Tlacahuepan Cuexcotzin. Esta torre estaba dividida en lo alto, de manera …",
+  "summary_en": "Appendix account of the buildings of the Great Temple: the courtyard of the temple of Uitzilopochtli, about 200 fathoms across, with the great temples of Uitzilopochtli and Tlaloc at the centre, then the enumeration of the other buildings.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 2, Med. Palat. 218, fols. 163v–172v.",
+  "source_link": "https://florentinecodex.getty.edu/book/2/folio/109v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/2/folio/109v",
+   "https://florentinecodex.getty.edu/book/2/folio/110r",
+   "https://florentinecodex.getty.edu/book/2/folio/112v",
+   "https://florentinecodex.getty.edu/book/2/folio/114r",
+   "https://florentinecodex.getty.edu/book/2/folio/114v",
+   "https://florentinecodex.getty.edu/book/2/folio/118r",
+   "https://florentinecodex.getty.edu/book/2/folio/118v"
+  ],
+  "images": [
+   "FC-b2_110v_4a028a13"
+  ],
+  "related": [
+   "HUI-026",
+   "HUI-019",
+   "HUI-018",
+   "HUI-054"
+  ],
+  "page_fields": {
+   "he": "Behold here a true [relation] of all the [buildings] which were the Mexicans&#8217; Temples",
+   "hs": "Relación de los edificios del Gran Templo de México",
+   "mss": "218",
+   "msf": "fols. 163v–172v",
+   "gf": "fols. 109v–118v",
+   "spf": "109v",
+   "naf": "109v",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-021",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 2,
+  "chapter": null,
+  "folio": "fol. 176v",
+  "page": null,
+  "locator": "Book 2 (Calendar and festivals), Med. Palat. 218, fol. 176v (Getty folios: fol. 122v)",
+  "title": "Blood and quail offerings",
+  "tags": [
+   "temple",
+   "sacr"
+  ],
+  "themes": [
+   "Temple & priests",
+   "Sacrifice & offerings"
+  ],
+  "episode": [
+   "Temple precinct (Coatepetl) and temple servants"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "… de aves delante de los demonios por su devoción, especialmente delante de Huitzilopuchtli , y en sus fiestas compraban codornices vivas y arrancaban las cabezas …",
+  "summary_en": "Appendix on blood offerings: birds' blood was offered especially before Huitzilopochtli, and at his feasts live quail were bought and beheaded before him.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 2, Med. Palat. 218, fol. 176v.",
+  "source_link": "https://florentinecodex.getty.edu/book/2/folio/122v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/2/folio/122v"
+  ],
+  "images": [],
+  "related": [
+   "HUI-054",
+   "HUI-053",
+   "HUI-022",
+   "HUI-020"
+  ],
+  "page_fields": {
+   "he": "",
+   "hs": "Relación de la sangre que se derramaba a honra del demonio en el templo y fuera",
+   "mss": "218",
+   "msf": "fol. 176v",
+   "gf": "fol. 122v",
+   "spf": "122v",
+   "naf": "",
+   "nat": "",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-022",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 2,
+  "chapter": null,
+  "folio": "fols. 191r–197r",
+  "page": null,
+  "locator": "Book 2 (Calendar and festivals), Med. Palat. 218, fols. 191r–197r (Getty folios: fols. 137r–143r)",
+  "title": "The Song of Uitzilopochtli",
+  "tags": [
+   "temple",
+   "power"
+  ],
+  "themes": [
+   "Temple & priests",
+   "War, rulers & merchants"
+  ],
+  "episode": [
+   "Hymn of Huitzilopochtli"
+  ],
+  "text_nahuatl": "… injc qujnmavistiliaia in jnteupã. Yoan in çan qujiaoac. Vitzilobuchtli icujc Vitzilobuch iaquetl aia, yiaco n ai, in …",
+  "text_spanish": null,
+  "summary_en": "Appendix of the gods' songs, which opens with the Song of Uitzilopochtli ('Uitzilopochtli, leader in war…').",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 2, Med. Palat. 218, fols. 191r–197r.",
+  "source_link": "https://florentinecodex.getty.edu/book/2/folio/137r",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/2/folio/137r",
+   "https://florentinecodex.getty.edu/book/2/folio/137v",
+   "https://florentinecodex.getty.edu/book/2/folio/139r",
+   "https://florentinecodex.getty.edu/book/2/folio/141r",
+   "https://florentinecodex.getty.edu/book/2/folio/143r"
+  ],
+  "images": [],
+  "related": [
+   "HUI-054",
+   "HUI-053",
+   "HUI-021",
+   "HUI-020"
+  ],
+  "page_fields": {
+   "he": "Here is told what the songs of the devils were, with which they paid honor to them within their temples and indeed without",
+   "hs": "",
+   "mss": "218",
+   "msf": "fols. 191r–197r",
+   "gf": "fols. 137r–143r",
+   "spf": "",
+   "naf": "137r",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-023",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 3,
+  "chapter": null,
+  "folio": "fols. 202r–207v",
+  "page": null,
+  "locator": "Book 3 (Origin of the gods), Med. Palat. 218, fols. 202r–207v (Getty folios: fols. 1r–6v)",
+  "title": "Birth at Coatepec; the dough body",
+  "tags": [
+   "birth",
+   "image"
+  ],
+  "themes": [
+   "Coatepec & birth myth",
+   "Images & sacred objects"
+  ],
+  "episode": [
+   "Birth at Coatepec (Coatepec myth)"
+  ],
+  "text_nahuatl": "… oiuh mjto). auh in juh qujmatia vevetque. Jn vitzilopuchtli , in cenca qujmaviztiliaia in Mexica. Yvin in …",
+  "text_spanish": "… el Libro Séptimo, en el capítulo segundo. Párrafo primero, del nacimiento de Huitzilopuchtli Según lo que dixeron y supieron los naturales viejos del nacimiento y …",
+  "summary_en": "Book 3, ch. 1: the birth myth. At Coatepec near Tula, Coatlicue conceives through a ball of feathers; Coyolxauhqui and the Centzonuitznaua plan to kill her; Quauitl icac informs Uitzilopochtli, who is born armed and destroys them. Then the cult: the amaranth-dough body is 'killed' by the Quetzalcoatl priest and eaten, and the obligations of devotion follow.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 3, Med. Palat. 218, fols. 202r–207v.",
+  "source_link": "https://florentinecodex.getty.edu/book/3/folio/1r",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/3/folio/1r",
+   "https://florentinecodex.getty.edu/book/3/folio/1v",
+   "https://florentinecodex.getty.edu/book/3/folio/2r",
+   "https://florentinecodex.getty.edu/book/3/folio/2v",
+   "https://florentinecodex.getty.edu/book/3/folio/3r",
+   "https://florentinecodex.getty.edu/book/3/folio/3v",
+   "https://florentinecodex.getty.edu/book/3/folio/4r",
+   "https://florentinecodex.getty.edu/book/3/folio/4v",
+   "https://florentinecodex.getty.edu/book/3/folio/5r",
+   "https://florentinecodex.getty.edu/book/3/folio/5v",
+   "https://florentinecodex.getty.edu/book/3/folio/6r",
+   "https://florentinecodex.getty.edu/book/3/folio/6v"
+  ],
+  "images": [
+   "FC-b3_6r_72d14b7b",
+   "FC-b3_4r_9cc44454"
+  ],
+  "related": [],
+  "page_fields": {
+   "he": "First Chapter, in which it is told how the gods had their beginning.",
+   "hs": "Capítulo I del principio que tuvieron los dioses",
+   "mss": "218",
+   "msf": "fols. 202r–207v",
+   "gf": "fols. 1r–6v",
+   "spf": "1r",
+   "naf": "1r",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-024",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 3,
+  "chapter": null,
+  "folio": "fol. 211v",
+  "page": null,
+  "locator": "Book 3 (Origin of the gods), Med. Palat. 218, fol. 211v (Getty folios: fol. 10v)",
+  "title": "Three demons at Tula",
+  "tags": [
+   "conq",
+   "migr"
+  ],
+  "themes": [
+   "Conquest & omens",
+   "Migration, Tula & Mexitin"
+  ],
+  "episode": [
+   "Migration",
+   "Tula"
+  ],
+  "text_nahuatl": "… njmã ic oallaque in tlatetzavico. Eȳtin, in tlatlacateculo, Vitzilobuchtli , Titlacaoan, Tlacavepã, i eixtin tlatetzãvique injc tlalpoliviz …",
+  "text_spanish": "… de Quetzalcóatl y de los tultecas. Vinieron contra ellos tres nigrománticos llamados Huitzilopuchtli y Titlacahuan y Tlacahuepan, los cuales hicieron muchos embustes en Tulla. Y …",
+  "summary_en": "Book 3, ch. 4: as Tula's glory fades, three demons arrive as evil omens, Uitzilopochtli, Titlacauan and Tlacauepan, foretelling Tula's destruction.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 3, Med. Palat. 218, fol. 211v.",
+  "source_link": "https://florentinecodex.getty.edu/book/3/folio/10v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/3/folio/10v"
+  ],
+  "images": [
+   "FC-b3_10v_c4b71930"
+  ],
+  "related": [
+   "HUI-025"
+  ],
+  "page_fields": {
+   "he": "Fourth Chapter, which telleth how the glory of Quetzalcoatl came to an end and how three sorcerers came to him and what they did.",
+   "hs": "Capítulo IV de cómo se acabó la fortuna de Quetzalcóatl y vinieron contra él tres nigrománticos, y de las cosas que hicieron",
+   "mss": "218",
+   "msf": "fol. 211v",
+   "gf": "fol. 10v",
+   "spf": "10v",
+   "naf": "10v",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-025",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 3,
+  "chapter": null,
+  "folio": "fols. 218r–219r",
+  "page": null,
+  "locator": "Book 3 (Origin of the gods), Med. Palat. 218, fols. 218r–219r (Getty folios: fols. 17r–18r)",
+  "title": "Tlacauepan's dancing figure",
+  "tags": [
+   "conq",
+   "migr"
+  ],
+  "themes": [
+   "Conquest & omens",
+   "Migration, Tula & Mexitin"
+  ],
+  "episode": [
+   "Migration",
+   "Tula"
+  ],
+  "text_nahuatl": "… cuexcoch, vncã qujtotiaia iuhqujn piltontli (quilmach iehoatl in Vitzilobuchtli ) imac quiquetzaia in quitotiaia, auh in oquittaque …",
+  "text_spanish": "… bailar a un muchachuelo en la palma de sus manos. Dizque era Huitzilopuchtli . Y le ponía danzando en sus manos al dicho muchachuelo. Y …",
+  "summary_en": "Book 3, ch. 9: in Tula's market a sorcerer calling himself Tlacauepan or Cuexcoch makes a child-like figure dance in his hand, 'they say it was Uitzilopochtli'. The Tolteca crowd in and many die.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 3, Med. Palat. 218, fols. 218r–219r.",
+  "source_link": "https://florentinecodex.getty.edu/book/3/folio/17r",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/3/folio/17r",
+   "https://florentinecodex.getty.edu/book/3/folio/17v",
+   "https://florentinecodex.getty.edu/book/3/folio/18r"
+  ],
+  "images": [
+   "FC-b3_18r_d61a697a"
+  ],
+  "related": [
+   "HUI-024"
+  ],
+  "page_fields": {
+   "he": "Ninth Chapter, which telleth of still another portent which this same sorcerer brought about, by which very many more Tolteca perished.",
+   "hs": "Capítulo IX de otro embuste que hizo el mismo nigromántico, con que mató muchos más de los tultecas",
+   "mss": "218",
+   "msf": "fols. 218r–219r",
+   "gf": "fols. 17r–18r",
+   "spf": "17r",
+   "naf": "17r",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-026",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 3,
+  "chapter": null,
+  "folio": "fol. 240v",
+  "page": null,
+  "locator": "Book 3 (Origin of the gods), Med. Palat. 218, fol. 240v (Getty folios: fol. 39v)",
+  "title": "The high priest Totec Tlamacazqui",
+  "tags": [
+   "temple"
+  ],
+  "themes": [
+   "Temple & priests"
+  ],
+  "episode": [],
+  "text_nahuatl": "… tlaloc, in quetzalcoatl totec tlamacazqui itech povia in Vitzilobuchtli , in tlaloc itech povia in tlalocan tecutli, …",
+  "text_spanish": "… tlamacazqui. Y el que se llamaba Quetzalcóatl Tótec tlamacazqui servía al dios Huitzilopuchtli . Y el otro que se llamaba Tláloc tlamacazqui servía al dios …",
+  "summary_en": "Book 3 appendix, ch. 9 (election of the high priests): of the two Quetzalcoatl priests, Totec Tlamacazqui was dedicated to Uitzilopochtli and Tlaloc Tlamacazqui to Tlaloc, equal in rank.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 3, Med. Palat. 218, fol. 240v.",
+  "source_link": "https://florentinecodex.getty.edu/book/3/folio/39v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/3/folio/39v"
+  ],
+  "images": [],
+  "related": [
+   "HUI-020",
+   "HUI-054",
+   "HUI-047",
+   "HUI-019"
+  ],
+  "page_fields": {
+   "he": "Ninth Chapter, in which it is told how the high",
+   "hs": "Capítulo IX. De la elección de los sumos sacerdotes, que siempre eran dos,",
+   "mss": "218",
+   "msf": "fol. 240v",
+   "gf": "fol. 39v",
+   "spf": "39v",
+   "naf": "39v",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-027",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 4,
+  "chapter": null,
+  "folio": "fols. 289r–290r",
+  "page": null,
+  "locator": "Book 4 (Divinatory arts), Med. Palat. 218, fols. 289r–290r (Getty folios: fols. 46r–47r)",
+  "title": "The day sign Ce Tecpatl",
+  "tags": [
+   "fest",
+   "image"
+  ],
+  "themes": [
+   "Festivals & calendar",
+   "Images & sacred objects"
+  ],
+  "episode": [
+   "Statue, images and attire",
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": "… qujnextiaia in jntlatquj: auh qujl itonal catca in Vitzilopuchtli , in jtech pouhquj catca, in jtequjuh catca …",
+  "text_spanish": "… muy dichosas en adquirir riquezas. Decían que éste era el signo de Huitzilopuchtli , dios de la guerra, y de Camaxtle. En el día que …",
+  "summary_en": "Book 4, ch. 21: the day sign Ce Tecpatl is dedicated to Uitzilopochtli, whose domain is war (and also to Camaxtli). His capes and adornments are spread out and 'sunned' for him, with offerings.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 4, Med. Palat. 218, fols. 289r–290r.",
+  "source_link": "https://florentinecodex.getty.edu/book/4/folio/46r",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/4/folio/46r",
+   "https://florentinecodex.getty.edu/book/4/folio/46v",
+   "https://florentinecodex.getty.edu/book/4/folio/47r"
+  ],
+  "images": [
+   "FC-b4_45v_b8bf9a78",
+   "FC-b4_45v_bf471bf1"
+  ],
+  "related": [
+   "HUI-009",
+   "HUI-041"
+  ],
+  "page_fields": {
+   "he": "Twenty-first Chapter, which telleth of the tenth sign, called One Flint Knife. And it was said that it was of good fortune, and claimed that those then born were brave and became seasoned warriors. And it was said that the women then born were forceful; they were able in all things and made their goods very well. And it was said to be the day sign of Uitzilopochtli, to whom it was dedicated. His domain was war. It was said also to be the day sign of Camaxtli. And when this sign began, they observed the feast [of Uitzilopochtli]. And it was said that all the day signs were good—[all] thirteen.",
+   "hs": "Capítulo XXI del décimo signo, llamado ce técpatl, y de su felicidad. Decían que los hombres que nacían en este signo eran valientes, esforzados para la guerra y venturosos, y las mujeres que en él nacían eran varoniles, hábiles para todo y muy dichosas en adquirir riquezas. Decían que éste era el signo de Huitzilopuchtli, dios de la guerra, y de Camaxtle. En el día que comenzaba este signo hacían gran fiesta a Huitzilopuchtli, y por todos los trece días a los cuales decían todos ser prósperos",
+   "mss": "218",
+   "msf": "fols. 289r–290r",
+   "gf": "fols. 46r–47r",
+   "spf": "46r",
+   "naf": "46r",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-028",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 6,
+  "chapter": null,
+  "folio": "fol. 214v",
+  "page": null,
+  "locator": "Book 6 (Rhetoric and moral philosophy), Med. Palat. 219, fol. 214v (Getty folios: fol. 210v)",
+  "title": "Metaphor: \"the night, the wind\"",
+  "tags": [
+   "euhem"
+  ],
+  "themes": [
+   "Euhemerism & polemic"
+  ],
+  "episode": [],
+  "text_nahuatl": "… Cujx vel amechnotzaz in tlacatl in Tezcatlipuca, in Vitzilopuchtli : ca çan juhquj in ehecatl, auh in …",
+  "text_spanish": "… o por mejor decir Diablo, ¿por ventura hablaros ha como persona? Y Huitzilopuchtli , ¿hablaros ha como persona? No es posible, sino como aire, y …",
+  "summary_en": "Book 6, ch. 43, metaphors: the saying 'the night, the wind' about the gods. Can Tezcatlipoca or Uitzilopochtli speak to you as persons? They take a form only like wind and night.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 6, Med. Palat. 219, fol. 214v.",
+  "source_link": "https://florentinecodex.getty.edu/book/6/folio/210v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/6/folio/210v"
+  ],
+  "images": [],
+  "related": [],
+  "page_fields": {
+   "he": "Forty-third Chapter. Here are told some of the figures of speech called metaphors, which are subtle expressions; and their interpretations, their explanations.",
+   "hs": "Capítulo XLIII de algunas metáforas delicadas con sus declarationes",
+   "mss": "219",
+   "msf": "fol. 214v",
+   "gf": "fol. 210v",
+   "spf": "210v",
+   "naf": "210v",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-029",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 7,
+  "chapter": null,
+  "folio": "fol. 245v",
+  "page": null,
+  "locator": "Book 7 (Astrology and natural philosophy), Med. Palat. 219, fol. 245v (Getty folios: fol. 19v)",
+  "title": "The New Fire carried to his temple",
+  "tags": [
+   "temple"
+  ],
+  "themes": [
+   "Temple & priests"
+  ],
+  "episode": [],
+  "text_nahuatl": "… quitlamelaoaltiaia in iicpac teucalli: in vmpa mopieia ixiptla vitzilobuchtli , tlequazco contlaliaia: nimã ic contepeoa, contoxaoa in …",
+  "text_spanish": "de pino, luego la llevabanla [sic] al templo del ídolo de Huitzilopuchtli y poníanla en un candelero hecho de cal y canto, puesto delante …",
+  "summary_en": "Book 7, ch. 11, New Fire: the new fire is carried first to the top of the temple where Uitzilopochtli's image was kept and placed in the fire holder.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 7, Med. Palat. 219, fol. 245v.",
+  "source_link": "https://florentinecodex.getty.edu/book/7/folio/19v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/7/folio/19v"
+  ],
+  "images": [
+   "FC-b7_20r_f0c08869",
+   "FC-b7_19v_fe636279"
+  ],
+  "related": [],
+  "page_fields": {
+   "he": "Eleventh Chapter, in which is told what they did when it was seen and was evident that the new fire burst out.",
+   "hs": "Capítulo XI de lo que se hacía después de haber sacado el fuego nuevo",
+   "mss": "219",
+   "msf": "fol. 245v",
+   "gf": "fol. 19v",
+   "spf": "19v",
+   "naf": "19v",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-030",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 8,
+  "chapter": null,
+  "folio": "fol. 262r",
+  "page": null,
+  "locator": "Book 8 (Kings and lords), Med. Palat. 219, fol. 262r (Getty folios: fol. 11v)",
+  "title": "Omen: his house burns (Book 8)",
+  "tags": [
+   "temple",
+   "conq"
+  ],
+  "themes": [
+   "Temple & priests",
+   "Conquest & omens"
+  ],
+  "episode": [
+   "Conquest of 1519–1521",
+   "Omens before the conquest"
+  ],
+  "text_nahuatl": "… ma qujtlecauj çan monoma tlecauj, in jcal diablo vitzilobuchtli mjtoaia itocaiocan tlacatecca in nez ie tlatla in …",
+  "text_spanish": "… venir. Otro mal agüero aconteció aquí en México: que el cu de Huitzilopuchtli se encendió sin haber razón ninguna humana para ello. Parece que milagrosamente …",
+  "summary_en": "Book 8, ch. 6, omens before the Spaniards: the second omen, when fire broke out on its own in the house of Uitzilopochtli, at the place called Tlacateccan.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 8, Med. Palat. 219, fol. 262r.",
+  "source_link": "https://florentinecodex.getty.edu/book/8/folio/11v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/8/folio/11v"
+  ],
+  "images": [
+   "FC-b8_11v_f3df227d"
+  ],
+  "related": [
+   "HUI-043",
+   "HUI-048",
+   "HUI-047",
+   "HUI-046"
+  ],
+  "page_fields": {
+   "he": "Sixth Chapter, in which it is told how signs and omens appeared and were seen, when the Spaniards had not yet come to this land, and when they were yet unknown to the dwellers here.",
+   "hs": "Capítulo VI. De las señales y pronósticos que aparecieron antes que los españoles viniesen a esta tierra, ni viniese noticia dellos",
+   "mss": "219",
+   "msf": "fol. 262r",
+   "gf": "fol. 11v",
+   "spf": "11v",
+   "naf": "11v",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-031",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 8,
+  "chapter": null,
+  "folio": "fol. 265r",
+  "page": null,
+  "locator": "Book 8 (Kings and lords), Med. Palat. 219, fol. 265r (Getty folios: fol. 14v)",
+  "title": "Annals: the massacre at his feast",
+  "tags": [
+   "conq"
+  ],
+  "themes": [
+   "Conquest & omens"
+  ],
+  "episode": [
+   "Conquest of 1519–1521",
+   "Toxcatl massacre (1520)"
+  ],
+  "text_nahuatl": "… tecpan tlapiaia. Auh in jquac in oqujz ilhujuh vitzilobuchtli , in iehoatl don pº aluarado, ioan in …",
+  "text_spanish": "… ciudad de México con parte de los españoles, vino la fiesta de Huitzilopuchtli , y haciendo esta fiesta los indios con gran solemnidad, como siempre …",
+  "summary_en": "Book 8, ch. 7 (annals): while Cortés was away, Pedro de Alvarado and the Spaniards killed many Mexica as they celebrated the feast of Uitzilopochtli, and war began.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 8, Med. Palat. 219, fol. 265r.",
+  "source_link": "https://florentinecodex.getty.edu/book/8/folio/14v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/8/folio/14v"
+  ],
+  "images": [],
+  "related": [
+   "HUI-060",
+   "HUI-050",
+   "HUI-045",
+   "HUI-030"
+  ],
+  "page_fields": {
+   "he": "Seventh Chapter, in which are told many things which came to pass when the Spaniards had not yet come to this land, until the year &#8216;50.",
+   "hs": "Capítulo VII de las cosas notables que acontecieron después que los españoles vinieron a esta tierra, hasta el año de treinta[^]",
+   "mss": "219",
+   "msf": "fol. 265r",
+   "gf": "fol. 14v",
+   "spf": "14v",
+   "naf": "14v",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-032",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 8,
+  "chapter": null,
+  "folio": "fols. 285r–285v",
+  "page": null,
+  "locator": "Book 8 (Kings and lords), Med. Palat. 219, fols. 285r–285v (Getty folios: fols. 34v–35r)",
+  "title": "Orphaned \"for his sake\"",
+  "tags": [
+   "power"
+  ],
+  "themes": [
+   "War, rulers & merchants"
+  ],
+  "episode": [
+   "War, conquest and empire"
+  ],
+  "text_nahuatl": "injc tepal oicnopiltic vitzilobuchtli injc otlamaloc, ioan omjcoac: auh in tlatoanj njman …",
+  "text_spanish": null,
+  "summary_en": "Book 8, ch. 17, rulers' duties in war: the families of the war dead are told that they have been orphaned 'for the sake of Uitzilopochtli'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 8, Med. Palat. 219, fols. 285r–285v.",
+  "source_link": "https://florentinecodex.getty.edu/book/8/folio/34v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/8/folio/34v",
+   "https://florentinecodex.getty.edu/book/8/folio/35r"
+  ],
+  "images": [],
+  "related": [
+   "HUI-034",
+   "HUI-033"
+  ],
+  "page_fields": {
+   "he": "Seventeenth Chapter, in which are told the exercises of the rulers and how they might perform well their office and their government.",
+   "hs": "",
+   "mss": "219",
+   "msf": "fols. 285r–285v",
+   "gf": "fols. 34v–35r",
+   "spf": "",
+   "naf": "35r",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-033",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 8,
+  "chapter": null,
+  "folio": "fols. 294v–298v",
+  "page": null,
+  "locator": "Book 8 (Kings and lords), Med. Palat. 219, fols. 294v–298v (Getty folios: fols. 44r–48r)",
+  "title": "Rulers elected at his temple",
+  "tags": [
+   "temple",
+   "power"
+  ],
+  "themes": [
+   "Temple & priests",
+   "War, rulers & merchants"
+  ],
+  "episode": [
+   "Rulers: election, coronation and the god"
+  ],
+  "text_nahuatl": "… naoatilo in jxqujchtin pipilti, injc cenqujçaqujuj in jitoalco vitzilopuchtli : auh in cequjntin in pipilti in qujmacaçi …",
+  "text_spanish": "… y llegando aquel día sacábanlos a público; llevábanlos a la casa de Huitzilopuchtli . Párrafo primero. De cómo componían a los electos de ornamentos penitenciales …",
+  "summary_en": "Book 8, ch. 18, election of rulers: the nobles assemble in the courtyard of the temple of Uitzilopochtli, and the priests lead the new ruler up before his image for the investiture rites.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 8, Med. Palat. 219, fols. 294v–298v.",
+  "source_link": "https://florentinecodex.getty.edu/book/8/folio/44r",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/8/folio/44r",
+   "https://florentinecodex.getty.edu/book/8/folio/44v",
+   "https://florentinecodex.getty.edu/book/8/folio/45r",
+   "https://florentinecodex.getty.edu/book/8/folio/45v",
+   "https://florentinecodex.getty.edu/book/8/folio/46r",
+   "https://florentinecodex.getty.edu/book/8/folio/46v",
+   "https://florentinecodex.getty.edu/book/8/folio/48r"
+  ],
+  "images": [
+   "FC-b8_46v_bd1c6078",
+   "FC-b8_46r_d0be113c"
+  ],
+  "related": [
+   "HUI-034",
+   "HUI-032",
+   "HUI-030"
+  ],
+  "page_fields": {
+   "he": "Eighteenth Chapter, in which it is told how they chose those who would govern.",
+   "hs": "Capítulo XVIII de la manera que tenían en elegir los señores",
+   "mss": "219",
+   "msf": "fols. 294v–298v",
+   "gf": "fols. 44r–48r",
+   "spf": "44r",
+   "naf": "44r",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-034",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 8,
+  "chapter": null,
+  "folio": "fol. 303r",
+  "page": null,
+  "locator": "Book 8 (Kings and lords), Med. Palat. 219, fol. 303r (Getty folios: fol. 52v)",
+  "title": "A victory reported to Moctezuma",
+  "tags": [
+   "power"
+  ],
+  "themes": [
+   "War, rulers & merchants"
+  ],
+  "episode": [
+   "War, conquest and empire"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "… \"Señor nuestro, vive muchos años. Sabe que el dios de la guerra, Huitzilopuchtli , nos ha favorecido, y que con su ayuda vuestro exército ha …",
+  "summary_en": "Book 8, ch. 20: Moctezuma receives the report of a victory, 'the omen of evil, Uitzilopochtli, hath shown favor', and is urged to pay his debt to the god.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 8, Med. Palat. 219, fol. 303r.",
+  "source_link": "https://florentinecodex.getty.edu/book/8/folio/52v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/8/folio/52v"
+  ],
+  "images": [],
+  "related": [
+   "HUI-032",
+   "HUI-033"
+  ],
+  "page_fields": {
+   "he": "Twentieth Chapter, in which is told how they reared the sons of lords and noblemen.",
+   "hs": "Capítulo XX se trata de la manera que tenían los señores y gentes noble en criar los hijos",
+   "mss": "219",
+   "msf": "fol. 303r",
+   "gf": "fol. 52v",
+   "spf": "52v",
+   "naf": "",
+   "nat": "",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-035",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 9,
+  "chapter": null,
+  "folio": "fols. 311r–314r",
+  "page": null,
+  "locator": "Book 9 (Merchants), Med. Palat. 219, fols. 311r–314r (Getty folios: fols. 3r–6r)",
+  "title": "Merchants at war: \"the portent\"",
+  "tags": [
+   "power"
+  ],
+  "themes": [
+   "War, rulers & merchants"
+  ],
+  "episode": [
+   "War, conquest and empire"
+  ],
+  "text_nahuatl": "… oconchiuh in itequiuh, in tlacatl, in tetzauitl, in uitzilobuchtli : itloc uel itech tacizque, in tauh, in …",
+  "text_spanish": "… el más principal dellos, y dixo: \"¡Oh, mercaderes mexicanos! Ya nuestro señor Huitzilopuchtli , dios de la guerra, ha hecho su oficio en favorecernos, en …",
+  "summary_en": "Book 9, ch. 2, origins of the merchants: in speeches around the merchants' war campaigns (Ayotlan), Uitzilopochtli, 'the master, the portent', is credited with the outcome, and the ruler honours the merchants.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 9, Med. Palat. 219, fols. 311r–314r.",
+  "source_link": "https://florentinecodex.getty.edu/book/9/folio/3r",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/9/folio/3r",
+   "https://florentinecodex.getty.edu/book/9/folio/4v",
+   "https://florentinecodex.getty.edu/book/9/folio/5r",
+   "https://florentinecodex.getty.edu/book/9/folio/5v",
+   "https://florentinecodex.getty.edu/book/9/folio/6r"
+  ],
+  "images": [
+   "FC-b9_5v_2d046244",
+   "FC-b9_6r_7aa54007",
+   "FC-b9_5r_c8ef8f06"
+  ],
+  "related": [
+   "HUI-055",
+   "HUI-040",
+   "HUI-039",
+   "HUI-038"
+  ],
+  "page_fields": {
+   "he": "Second Chapter. Here is told how the merchants began their office, in which they were considered [and] honored as principal [merchants].",
+   "hs": "Capítulo II de cómo los mercaderes comenzaron a ser tenidos por señores y honrados como tales",
+   "mss": "219",
+   "msf": "fols. 311r–314r",
+   "gf": "fols. 3r–6r",
+   "spf": "3r",
+   "naf": "3r",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-036",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 9,
+  "chapter": null,
+  "folio": "fol. 327v",
+  "page": null,
+  "locator": "Book 9 (Merchants), Med. Palat. 219, fol. 327v (Getty folios: fol. 19v)",
+  "title": "Disguised merchants seek land for him",
+  "tags": [
+   "power"
+  ],
+  "themes": [
+   "War, rulers & merchants"
+  ],
+  "episode": [
+   "War, conquest and empire"
+  ],
+  "text_nahuatl": "… O ca iui in: inic oquitlaltemolique in tetzauitl vitzilobuchtli achtopa iehoanti quittaia, quimauiçoaia, in isquich anaoacatlalli: in …",
+  "text_spanish": "… que habemos dicho han buscado vuestros siervos tierra para nuestro señor dios Huitzilopuchtli . Primera descubrieron la provincia de Anáhuac, y la pasearon, que estaba …",
+  "summary_en": "Book 9, ch. 5: the disguised merchants (naualoztomeca) 'sought land for the portent Uitzilopochtli', scouting the land of Anauac.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 9, Med. Palat. 219, fol. 327v.",
+  "source_link": "https://florentinecodex.getty.edu/book/9/folio/19v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/9/folio/19v"
+  ],
+  "images": [
+   "FC-b9_20r_6a775d8b"
+  ],
+  "related": [
+   "HUI-055",
+   "HUI-040",
+   "HUI-039",
+   "HUI-038"
+  ],
+  "page_fields": {
+   "he": "Fifth Chapter, which telleth how the merchants were given the name of disguised merchants.",
+   "hs": "Capítulo V de dónde nació que los mercaderes se llamaron nahualoztomécah",
+   "mss": "219",
+   "msf": "fol. 327v",
+   "gf": "fol. 19v",
+   "spf": "19v",
+   "naf": "19v",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-037",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 9,
+  "chapter": null,
+  "folio": "fols. 337v–338r",
+  "page": null,
+  "locator": "Book 9 (Merchants), Med. Palat. 219, fols. 337v–338r (Getty folios: fols. 29v–30r)",
+  "title": "Flowers and tobacco before him",
+  "tags": [
+   "sacr",
+   "power"
+  ],
+  "themes": [
+   "Sacrifice & offerings",
+   "War, rulers & merchants"
+  ],
+  "episode": [],
+  "text_nahuatl": "… ie peoazque mitotizque cuicanime: achtopa ontlamanaia in ispan, Vitzilobuchtli conmana in inuen, in suchitl, in ietl, vncan …",
+  "text_spanish": "… el areito, ante todas cosas ofrecían flores y otras cosas al dios Huitzilopuchtli en su oratorio, en un plato grande de madero pintado, y después …",
+  "summary_en": "Book 9, ch. 8: before the banquet dances, the host first lays offerings of flowers and tobacco before Uitzilopochtli.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 9, Med. Palat. 219, fols. 337v–338r.",
+  "source_link": "https://florentinecodex.getty.edu/book/9/folio/29v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/9/folio/29v",
+   "https://florentinecodex.getty.edu/book/9/folio/30r"
+  ],
+  "images": [
+   "FC-b9_29v_114194d0",
+   "FC-b9_30v_8d77b86e"
+  ],
+  "related": [
+   "HUI-038",
+   "HUI-055",
+   "HUI-040",
+   "HUI-039"
+  ],
+  "page_fields": {
+   "he": "Eighth Chapter, which telleth how he who held the banquet performed the act of offering, to pay the debt [to the gods], when the singers were about to begin to dance; and what they did during the night.",
+   "hs": "Capítulo VIII de las cerimonias que hacía el que hacía el banquete cuando comenzaban los cantores el areito, y lo que hacían por toda la noche",
+   "mss": "219",
+   "msf": "fols. 337v–338r",
+   "gf": "fols. 29v–30r",
+   "spf": "29v",
+   "naf": "29v",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-038",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 9,
+  "chapter": null,
+  "folio": "fol. 348r",
+  "page": null,
+  "locator": "Book 9 (Merchants), Med. Palat. 219, fol. 348r (Getty folios: fol. 40r)",
+  "title": "A banquet invitation speech",
+  "tags": [
+   "euhem",
+   "sacr",
+   "power"
+  ],
+  "themes": [
+   "Euhemerism & polemic",
+   "Sacrifice & offerings",
+   "War, rulers & merchants"
+  ],
+  "episode": [],
+  "text_nahuatl": "… isco icpac ontlachieznequi in tlacatl in tetzauitl, in Vitzilobuchtli . Cetzin",
+  "text_spanish": null,
+  "summary_en": "Book 9, ch. 11: in the invitation speech, the feast-giver wishes 'to behold the presence of the master, the portent, Uitzilopochtli'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 9, Med. Palat. 219, fol. 348r.",
+  "source_link": "https://florentinecodex.getty.edu/book/9/folio/40r",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/9/folio/40r"
+  ],
+  "images": [],
+  "related": [
+   "HUI-037",
+   "HUI-055",
+   "HUI-040",
+   "HUI-039"
+  ],
+  "page_fields": {
+   "he": "Eleventh Chapter. Here is told what was done when the holding of a feast was determined: he went to invite the other merchants to banquet there at Tochtepec.",
+   "hs": "",
+   "mss": "219",
+   "msf": "fol. 348r",
+   "gf": "fol. 40r",
+   "spf": "",
+   "naf": "40r",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-039",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 9,
+  "chapter": null,
+  "folio": "fols. 348v–349v",
+  "page": null,
+  "locator": "Book 9 (Merchants), Med. Palat. 219, fols. 348v–349v (Getty folios: fols. 40v–41v)",
+  "title": "Slaves to die in his presence",
+  "tags": [
+   "sacr",
+   "power"
+  ],
+  "themes": [
+   "Sacrifice & offerings",
+   "War, rulers & merchants"
+  ],
+  "episode": [],
+  "text_nahuatl": "… anquimocuilia, ca isco, icpac, nontlachieznequi, in tetzauitl, in Vitzilobuchtli : anca cana cetzin, omonexiti, in icococauh, in …",
+  "text_spanish": "… aquí veis quiere hacer algún servicio y mostrar agradecimiento al señor dios Huitzilopuchtli , matando algunos esclavos en su presencia, por lo cual ha venido …",
+  "summary_en": "Book 9, ch. 12: the host invites others, saying he wishes to serve Huitzilopochtli by killing slaves in his presence, followed by more invitation speeches.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 9, Med. Palat. 219, fols. 348v–349v.",
+  "source_link": "https://florentinecodex.getty.edu/book/9/folio/40v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/9/folio/40v",
+   "https://florentinecodex.getty.edu/book/9/folio/41r",
+   "https://florentinecodex.getty.edu/book/9/folio/41v"
+  ],
+  "images": [],
+  "related": [
+   "HUI-040",
+   "HUI-002",
+   "HUI-055",
+   "HUI-016"
+  ],
+  "page_fields": {
+   "he": "Twelfth Chapter. Here is told what the one who determined the holding of the feast prepared in his city",
+   "hs": "Capítulo XI de lo que pasaba cuando el que hacía el banquete iba convidar a los otros mercaderes a Tochtépec",
+   "mss": "219",
+   "msf": "fols. 348v–349v",
+   "gf": "fols. 40v–41v",
+   "spf": "40v",
+   "naf": "41r",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-040",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 9,
+  "chapter": null,
+  "folio": "fols. 352v–356r",
+  "page": null,
+  "locator": "Book 9 (Merchants), Med. Palat. 219, fols. 352v–356r (Getty folios: fols. 44v–48r)",
+  "title": "Bathed slaves at his temple",
+  "tags": [
+   "fest",
+   "sacr",
+   "power",
+   "painal"
+  ],
+  "themes": [
+   "Festivals & calendar",
+   "Sacrifice & offerings",
+   "War, rulers & merchants",
+   "Painal"
+  ],
+  "episode": [
+   "Panquetzaliztli",
+   "Festivals and calendar",
+   "Paynal"
+  ],
+  "text_nahuatl": "… oc achi uei in tonatiuh, in quinhuica ispan Vitzilobuchtli , in ompa quimoxalaquiaia, ompa quioalitia in itzpatlac[tli:] …",
+  "text_spanish": "Sol los llevaban al templo de Huitzilopuchtli , adonde los daban a beber un bebraje que se llamaba teuuctli. …",
+  "summary_en": "Book 9, ch. 14: the bathed slaves are taken before Uitzilopochtli's temple for the xalaquia rite and given teooctli to drink. Their sacrifice at the feast, with Painal's procession (f.45v), ends with the circling of his image (f.48r).",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 9, Med. Palat. 219, fols. 352v–356r.",
+  "source_link": "https://florentinecodex.getty.edu/book/9/folio/44v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/9/folio/44v",
+   "https://florentinecodex.getty.edu/book/9/folio/45r",
+   "https://florentinecodex.getty.edu/book/9/folio/45v",
+   "https://florentinecodex.getty.edu/book/9/folio/46r",
+   "https://florentinecodex.getty.edu/book/9/folio/46v",
+   "https://florentinecodex.getty.edu/book/9/folio/47r",
+   "https://florentinecodex.getty.edu/book/9/folio/47v",
+   "https://florentinecodex.getty.edu/book/9/folio/48r"
+  ],
+  "images": [
+   "FC-b9_48r_9289036a"
+  ],
+  "related": [
+   "HUI-016",
+   "HUI-002",
+   "HUI-055",
+   "HUI-039"
+  ],
+  "page_fields": {
+   "he": "Fourteenth Chapter. Here is told how they slew the slaves at the time that they observed the feast day.",
+   "hs": "Capítulo XIV de cómo mataban los esclavos del banquete",
+   "mss": "219",
+   "msf": "fols. 352v–356r",
+   "gf": "fols. 44v–48r",
+   "spf": "45r",
+   "naf": "44v",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-041",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 9,
+  "chapter": null,
+  "folio": "fol. 370r",
+  "page": null,
+  "locator": "Book 9 (Merchants), Med. Palat. 219, fol. 370r (Getty folios: fol. 62r)",
+  "title": "Feather workers make his cape",
+  "tags": [
+   "image"
+  ],
+  "themes": [
+   "Images & sacred objects"
+  ],
+  "episode": [
+   "Statue, images and attire"
+  ],
+  "text_nahuatl": "… in iehoantin, y, çan quiscahuiaia in quichioaia itlatqui vitzilobuchtli in quitocaiotiaia teuquemitl, quetzalquemitl uitzitzilquemitl, xiuhtotoquemitl, ic tlatlacuilolli, …",
+  "text_spanish": null,
+  "summary_en": "Book 9, ch. 20: the feather artisans of Amantlan specialised in making Uitzilopochtli's array, the 'divine cape' of quetzal, hummingbird and cotinga feathers.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 9, Med. Palat. 219, fol. 370r.",
+  "source_link": "https://florentinecodex.getty.edu/book/9/folio/62r",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/9/folio/62r"
+  ],
+  "images": [
+   "FC-b9_62r_454375ae",
+   "FC-b9_62r_156d189f",
+   "FC-b9_62r_aca508c3"
+  ],
+  "related": [
+   "HUI-027",
+   "HUI-009",
+   "HUI-057",
+   "HUI-056"
+  ],
+  "page_fields": {
+   "he": "Twentieth Chapter, which telleth the manner in which these inhabitants of Amantlan, the ornamenters, worked feathers for adornment.",
+   "hs": "",
+   "mss": "219",
+   "msf": "fol. 370r",
+   "gf": "fol. 62r",
+   "spf": "",
+   "naf": "62r",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-042",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 11,
+  "chapter": null,
+  "folio": "fol. 199v",
+  "page": null,
+  "locator": "Book 11 (Earthly things), Med. Palat. 220, fol. 199v (Getty folios: fol. 47v)",
+  "title": "The falcon \"gives life\" to him",
+  "tags": [
+   "sacr"
+  ],
+  "themes": [
+   "Sacrifice & offerings"
+  ],
+  "episode": [],
+  "text_nahuatl": "… in ipilhoan. Yoan in iehoatl tlootli: qujiollotiaia in vitzilobuchtli . Ipãa ca qujtoaia: in iehoantin tlotlhotin, injc …",
+  "text_spanish": null,
+  "summary_en": "Book 11 (birds of prey): the falcon is said to 'give life to Uitzilopochtli', since falcons, eating three times a day, drink blood.",
+  "named_or_inferred": "named",
+  "check_note": "The summary is drawn from the context around the name, and no chapter heading could be read. Check the folio before citing.",
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 11, Med. Palat. 220, fol. 199v.",
+  "source_link": "https://florentinecodex.getty.edu/book/11/folio/47v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/11/folio/47v"
+  ],
+  "images": [
+   "FC-b11_47v_02888a08",
+   "FC-b11_47v_6c730684",
+   "FC-b11_47v_5218403f"
+  ],
+  "related": [],
+  "page_fields": {
+   "he": "",
+   "hs": "",
+   "mss": "220",
+   "msf": "fol. 199v",
+   "gf": "fol. 47v",
+   "spf": "",
+   "naf": "47v",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-043",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 12,
+  "chapter": null,
+  "folio": "fols. 408r–410r",
+  "page": null,
+  "locator": "Book 12 (The conquest), Med. Palat. 220, fols. 408r–410r (Getty folios: fols. 1r–3r)",
+  "title": "Omen: his house burns (Book 12)",
+  "tags": [
+   "temple",
+   "conq"
+  ],
+  "themes": [
+   "Temple & priests",
+   "Conquest & omens"
+  ],
+  "episode": [
+   "Conquest of 1519–1521",
+   "Omens before the conquest"
+  ],
+  "text_nahuatl": "… ma qujtlecavi, çan monoma tlecavi in jcal diablo vitzilobuchtli : mjtoaia, iteioc itocaiocan Tlacateccan: in nez ie …",
+  "text_spanish": "… segunda senal que aconteció fue que el chapitel de un cu de Huitzilopuchtli , que se llamaba Tlacatecca, se encendió milagrosamente y se quemó. Parecía …",
+  "summary_en": "Book 12, ch. 1, omens: the second omen, when Uitzilopochtli's house (Itepeyoc, at Tlacateccan) burst into flames on its own.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 12, Med. Palat. 220, fols. 408r–410r.",
+  "source_link": "https://florentinecodex.getty.edu/book/12/folio/1r",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/12/folio/1r",
+   "https://florentinecodex.getty.edu/book/12/folio/1v",
+   "https://florentinecodex.getty.edu/book/12/folio/3r"
+  ],
+  "images": [
+   "FC-b12_2r_4a03f951"
+  ],
+  "related": [
+   "HUI-030",
+   "HUI-048",
+   "HUI-047",
+   "HUI-046"
+  ],
+  "page_fields": {
+   "he": "First chapter, where it is said that before the Spaniards came here to this land, and before the people who live here were known, there appeared and were seen signs and omens.",
+   "hs": "Capítulo I. De las señales y pronósticos que aparecieron antes que los españoles veniesen a esta tierra ni hubiese noticia dellos",
+   "mss": "220",
+   "msf": "fols. 408r–410r",
+   "gf": "fols. 1r–3r",
+   "spf": "1v",
+   "naf": "1v",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-044",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 12,
+  "chapter": null,
+  "folio": "fols. 436v–439r",
+  "page": null,
+  "locator": "Book 12 (The conquest), Med. Palat. 220, fols. 436v–439r (Getty folios: fols. 29v–32r)",
+  "title": "Toxcatl 1520: the amaranth figure",
+  "tags": [
+   "fest",
+   "image",
+   "conq"
+  ],
+  "themes": [
+   "Festivals & calendar",
+   "Images & sacred objects",
+   "Conquest & omens"
+  ],
+  "episode": [
+   "Statue, images and attire",
+   "Dough image of the god",
+   "Conquest of 1519–1521",
+   "Toxcatl massacre (1520)"
+  ],
+  "text_nahuatl": "… in quenjn Españoles, qujnnaoatique Mexica: injc qujchioazque injlhujuh vitzilobuchtli : auh inin amo ixpan muchiuh in Capitan: …",
+  "text_spanish": "… De cómo los españoles mandaron a los indios hacer la fiesta de Huitzilopuchtli . Esto fue en absencia del capitán, cuando fue al puerto por …",
+  "summary_en": "Book 12, ch. 19: the Spaniards order the feast of Uitzilopochtli held in Cortés's absence. At Toxcatl the women grind amaranth seed and give it human form as Uitzilopochtli, adorning the figure with his attributes.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 12, Med. Palat. 220, fols. 436v–439r.",
+  "source_link": "https://florentinecodex.getty.edu/book/12/folio/29v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/12/folio/29v",
+   "https://florentinecodex.getty.edu/book/12/folio/30r",
+   "https://florentinecodex.getty.edu/book/12/folio/32r"
+  ],
+  "images": [
+   "FC-b12_31r_ff76dc09",
+   "FC-b12_31r_7806a5fb",
+   "FC-b12_29v_9e3fbddc",
+   "FC-b12_31v_a4937a00",
+   "FC-b12_31v_2e419f31",
+   "FC-b12_30r_04ecd9e8",
+   "FC-b12_30r_bed1d043",
+   "FC-b12_30v_715da64d",
+   "FC-b12_30v_f9999767",
+   "FC-b12_32r_d614165d",
+   "FC-b12_32r_e0465854"
+  ],
+  "related": [
+   "HUI-011",
+   "HUI-060",
+   "HUI-050",
+   "HUI-049"
+  ],
+  "page_fields": {
+   "he": "Nineteenth chapter, where it is said how the Spaniards ordered the Mexica to hold the festivity of Huitzilopochtli. But when this happened the Captain was not present, for at that time he went to the coast because of the arrival of Pánfilo de Narváez.",
+   "hs": "Capítulo XIX",
+   "mss": "220",
+   "msf": "fols. 436v–439r",
+   "gf": "fols. 29v–32r",
+   "spf": "29v",
+   "naf": "29v",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-045",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 12,
+  "chapter": null,
+  "folio": "fol. 439v",
+  "page": null,
+  "locator": "Book 12 (The conquest), Med. Palat. 220, fol. 439v (Getty folios: fol. 32v)",
+  "title": "The Toxcatl massacre",
+  "tags": [
+   "conq"
+  ],
+  "themes": [
+   "Conquest & omens"
+  ],
+  "episode": [
+   "Conquest of 1519–1521",
+   "Toxcatl massacre (1520)"
+  ],
+  "text_nahuatl": "… quenjn Espanoles qujnmjctique, qujmjxtlatique in Mexica, in qujlhujqujxtiliaia Vitzilobuchtli in vncā mjtoaia Teuitoalco. Auh in ie iuhquj, …",
+  "text_spanish": "… españoles hicieron gran matanza en los indios estando haciendo la fiesta de Huitzilopuchtli en el patio del mismo Huitzilopuchtli Los españoles, al tiempo que les …",
+  "summary_en": "Book 12, ch. 20: the Spaniards kill the Mexica during the feast of Uitzilopochtli in the temple courtyard (Teoitualco) while the dancing is under way.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 12, Med. Palat. 220, fol. 439v.",
+  "source_link": "https://florentinecodex.getty.edu/book/12/folio/32v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/12/folio/32v"
+  ],
+  "images": [
+   "FC-b12_32v_7676b854",
+   "FC-b12_33r_5e65a501",
+   "FC-b12_33r_8e4368b8"
+  ],
+  "related": [
+   "HUI-060",
+   "HUI-050",
+   "HUI-031",
+   "HUI-049"
+  ],
+  "page_fields": {
+   "he": "Twentieth chapter, where it is said how the Spaniards killed and annihilated the Mexica who were celebrating the feast of Huitzilopochtli at what they call the Teoithualco [Divine Courtyard, Courtyard of the Gods, temple courtyard].",
+   "hs": "Capítulo XX. De cómo los españoles hicieron gran matanza en los indios estando haciendo la fiesta de Huitzilopuchtli en el patio del mismo Huitzilopuchtli",
+   "mss": "220",
+   "msf": "fol. 439v",
+   "gf": "fol. 32v",
+   "spf": "32v",
+   "naf": "32v",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-046",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 12,
+  "chapter": null,
+  "folio": "fol. 448v",
+  "page": null,
+  "locator": "Book 12 (The conquest), Med. Palat. 220, fol. 448v (Getty folios: fol. 41v)",
+  "title": "Night flight: alarm from his temple",
+  "tags": [
+   "temple",
+   "conq"
+  ],
+  "themes": [
+   "Temple & priests",
+   "Conquest & omens"
+  ],
+  "episode": [
+   "Conquest of 1519–1521"
+  ],
+  "text_nahuatl": "… amoiaovan: njmā no ce tlacatl tzatzic in jcpac vitzilobuchtli vel tepan motecac in jtzatziliz, ixqujch tlacatl qujcac: …",
+  "text_spanish": "… uno de los que velaban comenzó a dar voces desdel cu de Huitzilopuchtli , en manera que todos le oyeron. Dixo: \"¡Ah, valientes hombres! Ya …",
+  "summary_en": "Book 12, ch. 24, the flight by night: a woman raises the alarm, and a man on top of the temple of Uitzilopochtli shouts to the warriors that the enemy is leaving.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 12, Med. Palat. 220, fol. 448v.",
+  "source_link": "https://florentinecodex.getty.edu/book/12/folio/41v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/12/folio/41v"
+  ],
+  "images": [
+   "FC-b12_42v_334ba6a2"
+  ],
+  "related": [
+   "HUI-048",
+   "HUI-047",
+   "HUI-043",
+   "HUI-030"
+  ],
+  "page_fields": {
+   "he": "Twenty-fourth chapter, where it is said how the Spaniards and Tlaxcalans came out and fled from Mexico by night.",
+   "hs": "Capítulo XXIV. De cómo los españoles y tlaxcaltecas salieron huyendo de México, de noche",
+   "mss": "220",
+   "msf": "fol. 448v",
+   "gf": "fol. 41v",
+   "spf": "41v",
+   "naf": "41v",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-047",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 12,
+  "chapter": null,
+  "folio": "fols. 463v–465r",
+  "page": null,
+  "locator": "Book 12 (The conquest), Med. Palat. 220, fols. 463v–465r (Getty folios: fols. 56v–58r)",
+  "title": "Drums atop his temple",
+  "tags": [
+   "temple",
+   "conq"
+  ],
+  "themes": [
+   "Temple & priests",
+   "Conquest & omens"
+  ],
+  "episode": [
+   "Conquest of 1519–1521"
+  ],
+  "text_nahuatl": "… qujvallecavia in tlequjqujztli contecaco temalacatitlan: auh in jcpac vitzilobuchtli , oc nē tlapiaia, qujvitequja in teponaztli, iuhqujn …",
+  "text_spanish": "… y todos huyeron. Llevaron el tiro más adelante, hacia el patio de Huitzilopuchtli , donde estaba una grande piedra redonda como muela de molino. Y …",
+  "summary_en": "Book 12, ch. 31: as the Spaniards push in with the brigantines, they set a gun on the gladiatorial stone. Priests beat drums at the summit of Uitzilopochtli's temple, and two Spaniards climb up and strike them.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 12, Med. Palat. 220, fols. 463v–465r.",
+  "source_link": "https://florentinecodex.getty.edu/book/12/folio/56v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/12/folio/56v",
+   "https://florentinecodex.getty.edu/book/12/folio/57v",
+   "https://florentinecodex.getty.edu/book/12/folio/58r"
+  ],
+  "images": [
+   "FC-b12_58r_0cd772ab",
+   "FC-b12_58r_e7c29524",
+   "FC-b12_58r_3d1f3238"
+  ],
+  "related": [
+   "HUI-048",
+   "HUI-046",
+   "HUI-043",
+   "HUI-030"
+  ],
+  "page_fields": {
+   "he": "Thirty-first chapter, where it is said how the Spaniards came with the brigantines, pursuing those who were in boats. When they were done contending with them, they drew close and reached all the houses.",
+   "hs": "Capítulo XXXI. De cómo los de los bergantines, habiendo oxeado las canoas que los salieron por la laguna, llegaron a tierra junto a las casas",
+   "mss": "220",
+   "msf": "fols. 463v–465r",
+   "gf": "fols. 56v–58r",
+   "spf": "57v",
+   "naf": "58r",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-048",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 12,
+  "chapter": null,
+  "folio": "fols. 475r–476r",
+  "page": null,
+  "locator": "Book 12 (The conquest), Med. Palat. 220, fols. 475r–476r (Getty folios: fols. 68r–69r)",
+  "title": "Tlatelolco: the temple burned",
+  "tags": [
+   "temple",
+   "conq"
+  ],
+  "themes": [
+   "Temple & priests",
+   "Conquest & omens"
+  ],
+  "episode": [
+   "Conquest of 1519–1521"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "… Y el mesmo día pusie­ron hoego al cu mayor, que era de Huitzilopuchtli , y todos se quemó",
+  "summary_en": "Book 12, ch. 36: the Spaniards enter the Tlatelolco market. The Spanish column (as quoted in Anderson and Dibble's note) reports that the same day they set fire to the main temple, 'de Vitzilobuchtli'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 12, Med. Palat. 220, fols. 475r–476r.",
+  "source_link": "https://florentinecodex.getty.edu/book/12/folio/68r",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/12/folio/68r",
+   "https://florentinecodex.getty.edu/book/12/folio/68v",
+   "https://florentinecodex.getty.edu/book/12/folio/69r"
+  ],
+  "images": [
+   "FC-b12_68v_56e03092",
+   "FC-b12_69v_14c2c166"
+  ],
+  "related": [
+   "HUI-047",
+   "HUI-046",
+   "HUI-043",
+   "HUI-030"
+  ],
+  "page_fields": {
+   "he": "",
+   "hs": "Capítulo XXXVI. De la primera vez que los españoles entraron en el tiánquez del Tlatilulco",
+   "mss": "220",
+   "msf": "fols. 475r–476r",
+   "gf": "fols. 68r–69r",
+   "spf": "68r",
+   "naf": "",
+   "nat": "",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-049",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 12,
+  "chapter": null,
+  "folio": "fol. 485r",
+  "page": null,
+  "locator": "Book 12 (The conquest), Med. Palat. 220, fol. 485r (Getty folios: fol. 78r)",
+  "title": "The fire serpent, his weapon",
+  "tags": [
+   "birth",
+   "image",
+   "conq"
+  ],
+  "themes": [
+   "Coatepec & birth myth",
+   "Images & sacred objects",
+   "Conquest & omens"
+  ],
+  "episode": [],
+  "text_nahuatl": "… ommanca mexicaiutl: in mjtoa in vncan inavatil in vitzilobuchtli in tepā qujtlaça ca çan iee in xiuhcoatl, …",
+  "text_spanish": "… \"¡Oh, mexicanos! ¡Oh, tlatilulcanos! El fundamento y fortaleza de los me­xicanos en Huitzilopuchtli es ésta, el cual arrojaba sobre los enemigos su saeta que se …",
+  "summary_en": "Book 12, ch. 38: the Tlatelolcan warrior is given the fire serpent, the fire drill, described as 'the natural condition of Uitzilopochtli', the weapon he hurled at enemies.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 12, Med. Palat. 220, fol. 485r.",
+  "source_link": "https://florentinecodex.getty.edu/book/12/folio/78r",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/12/folio/78r"
+  ],
+  "images": [],
+  "related": [
+   "HUI-060",
+   "HUI-050",
+   "HUI-048",
+   "HUI-047"
+  ],
+  "page_fields": {
+   "he": "Thirty-eighth chapter, where it is said how the Spaniards installed a catapult with which they were going to kill the Tlatelolca by stealth.",
+   "hs": "Capítulo XXXVIII. Del trabuco que hicieron los españoles para conquistar a los del Tlatilulco",
+   "mss": "220",
+   "msf": "fol. 485r",
+   "gf": "fol. 78r",
+   "spf": "78r",
+   "naf": "78r",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-050",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 12,
+  "chapter": null,
+  "folio": "fol. 407r",
+  "page": null,
+  "locator": "Book 12 (The conquest), Med. Palat. 220, fol. 407r (Getty folios: fol. iir)",
+  "title": "Book 12 contents: his feast",
+  "tags": [
+   "euhem",
+   "conq"
+  ],
+  "themes": [
+   "Euhemerism & polemic",
+   "Conquest & omens"
+  ],
+  "episode": [
+   "Conquest of 1519–1521"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "… de cómo los españoles mandaron a los indios hacer la fiesta de Huitzilopuchtli . Esto fue en absencia del capitán, cuando fue al puerto por …",
+  "summary_en": "Sahagún's Book 12 'Al lector' and table of contents. The entry for ch. 19 reads 'de cómo los españoles mandaron a los indios hacer la fiesta de Huitzilopuchtli' in Cortés's absence.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 12, Med. Palat. 220, fol. 407r.",
+  "source_link": "https://florentinecodex.getty.edu/book/12/folio/iir",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/12/folio/iir"
+  ],
+  "images": [],
+  "related": [
+   "HUI-060",
+   "HUI-045",
+   "HUI-031",
+   "HUI-049"
+  ],
+  "page_fields": {
+   "he": "",
+   "hs": "Al lector.",
+   "mss": "220",
+   "msf": "fol. 407r",
+   "gf": "fol. iir",
+   "spf": "iir",
+   "naf": "",
+   "nat": "",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-051",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 1,
+  "chapter": null,
+  "folio": "fol. 13v",
+  "page": null,
+  "locator": "Book 1 (Gods), Med. Palat. 218, fol. 13v (Getty folios: fol. 1v)",
+  "title": "Paynal, his deputy (Book 1, ch. 2)",
+  "tags": [
+   "euhem",
+   "painal"
+  ],
+  "themes": [
+   "Euhemerism & polemic",
+   "Painal"
+  ],
+  "episode": [
+   "Paynal"
+  ],
+  "text_nahuatl": "[vitzilubuch]tli, yn iquac tlaiaoaloaia, motocaiotia paynal : ipampa ca cenca, qujtototzaia, qujmotlalochtiaia. Auh in …",
+  "text_spanish": null,
+  "summary_en": "Book 1, ch. 2 (cont.), Paynal: when there was a procession he was named Paynal ('he who is hastened') because he was made to hurry, and people followed him.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 1, Med. Palat. 218, fol. 13v.",
+  "source_link": "https://florentinecodex.getty.edu/book/1/folio/1v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/1/folio/1v"
+  ],
+  "images": [
+   "FC-b1_xivr_cc63d87c"
+  ],
+  "related": [
+   "HUI-005",
+   "HUI-001"
+  ],
+  "page_fields": {
+   "he": "Second Chapter, which telleth of the god named Paynal (He who Hasteneth), whom they worshipped and to whom they offered sacrifices in ancient times.",
+   "hs": "",
+   "mss": "218",
+   "msf": "fol. 13v",
+   "gf": "fol. 1v",
+   "spf": "",
+   "naf": "1v",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-052",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 2,
+  "chapter": null,
+  "folio": "fol. 154r",
+  "page": null,
+  "locator": "Book 2 (Calendar and festivals), Med. Palat. 218, fol. 154r (Getty folios: fol. 100r)",
+  "title": "Paynal leads the captives",
+  "tags": [
+   "sacr",
+   "painal"
+  ],
+  "themes": [
+   "Sacrifice & offerings",
+   "Painal"
+  ],
+  "episode": [
+   "Paynal"
+  ],
+  "text_nahuatl": "… ie ommotzcaloa tonatiuh; njmã ie ic oaltemo in Paynal , qujnoaliacana, iacattivi in mamalti, in impepechoan muchioa: …",
+  "text_spanish": null,
+  "summary_en": "Book 2, ch. 37: in the afternoon the impersonator arrayed as Paynal comes down and leads the captives.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 2, Med. Palat. 218, fol. 154r.",
+  "source_link": "https://florentinecodex.getty.edu/book/2/folio/100r",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/2/folio/100r"
+  ],
+  "images": [],
+  "related": [
+   "HUI-016",
+   "HUI-013",
+   "HUI-040",
+   "HUI-018"
+  ],
+  "page_fields": {
+   "he": "Thirty-seventh Chapter, which telleth of the feasts and the honors performed during all the days of the eighteenth month, which was called, which was known as Izcalli.",
+   "hs": "",
+   "mss": "218",
+   "msf": "fol. 154r",
+   "gf": "fol. 100r",
+   "spf": "",
+   "naf": "100r",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-053",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 2,
+  "chapter": null,
+  "folio": "fol. 178r",
+  "page": null,
+  "locator": "Book 2 (Calendar and festivals), Med. Palat. 218, fol. 178r (Getty folios: fol. 124r)",
+  "title": "The seven-day fast of Panquetzaliztli",
+  "tags": [
+   "fest",
+   "temple",
+   "sacr"
+  ],
+  "themes": [
+   "Festivals & calendar",
+   "Temple & priests",
+   "Sacrifice & offerings"
+  ],
+  "episode": [
+   "Panquetzaliztli",
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": "… mamoviaia, aiac motemaia, anoiac cioacochia: çanyio yquac in panquetzaliztli , tlacatlaqualoia chicomilhujtl. Nican mitoa, in vel nelli …",
+  "text_spanish": null,
+  "summary_en": "Book 2 appendix on penances: there was no general fasting, except for seven days at the feast of Panquetzaliztli.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 2, Med. Palat. 218, fol. 178r.",
+  "source_link": "https://florentinecodex.getty.edu/book/2/folio/124r",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/2/folio/124r"
+  ],
+  "images": [],
+  "related": [
+   "HUI-054",
+   "HUI-018",
+   "HUI-008",
+   "HUI-022"
+  ],
+  "page_fields": {
+   "he": "Here are Told the Various Modes in Which Blood Was Shed [and] Offered",
+   "hs": "",
+   "mss": "218",
+   "msf": "fol. 178r",
+   "gf": "fol. 124r",
+   "spf": "",
+   "naf": "124r",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-054",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 2,
+  "chapter": null,
+  "folio": "fols. 184v–185r",
+  "page": null,
+  "locator": "Book 2 (Calendar and festivals), Med. Palat. 218, fols. 184v–185r (Getty folios: fols. 130v–131r)",
+  "title": "Priestly offices at Panquetzaliztli",
+  "tags": [
+   "fest",
+   "temple"
+  ],
+  "themes": [
+   "Festivals & calendar",
+   "Temple & priests"
+  ],
+  "episode": [
+   "Panquetzaliztli"
+  ],
+  "text_nahuatl": "… in jtech monequja quatlapãquj in iquac mjquja ipan panquetzaliztli .",
+  "text_spanish": "… llamaba macuiluctli o teuuctli, lo cual se gastaba en la fiesta de panquetzaliztli . Este Umetochtli Nappatecuhtli tenía cargo de aprestar lo necesario para la …",
+  "summary_en": "Book 2 appendix on the priestly offices: duties tied to the feast of Panquetzaliztli, such as the impersonator's array and the fivefold pulque.",
+  "named_or_inferred": "inferred",
+  "check_note": "Low confidence: linked only through the feast of Panquetzaliztli.",
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 2, Med. Palat. 218, fols. 184v–185r.",
+  "source_link": "https://florentinecodex.getty.edu/book/2/folio/130v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/2/folio/130v",
+   "https://florentinecodex.getty.edu/book/2/folio/131r"
+  ],
+  "images": [],
+  "related": [
+   "HUI-053",
+   "HUI-018",
+   "HUI-008",
+   "HUI-026"
+  ],
+  "page_fields": {
+   "he": "Here are Told, in Very Truth, the Offerings Which They Made, with Which They Paid Honor to the Devil",
+   "hs": "Relación de las diferencias de ministros que servían a los dioses",
+   "mss": "218",
+   "msf": "fols. 184v–185r",
+   "gf": "fols. 130v–131r",
+   "spf": "131r",
+   "naf": "130v",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-055",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 9,
+  "chapter": null,
+  "folio": "fol. 342v",
+  "page": null,
+  "locator": "Book 9 (Merchants), Med. Palat. 219, fol. 342v (Getty folios: fol. 34v)",
+  "title": "Merchants bathe slaves",
+  "tags": [
+   "fest",
+   "sacr",
+   "power"
+  ],
+  "themes": [
+   "Festivals & calendar",
+   "Sacrifice & offerings",
+   "War, rulers & merchants"
+  ],
+  "episode": [
+   "Panquetzaliztli"
+  ],
+  "text_nahuatl": "… tlatlacoti. Jn iquac tealtiaia in puchteca: pan in panquetzaliztli : auh in caltiaia, iehoatl in tlaltilli, in …",
+  "text_spanish": "… a comer carne humana. Esto hacían en la fiesta que se llama panquetzaliztli . Para esta fiesta compraban esclavos, que se llamaban tlaaltiltin, que quiere …",
+  "summary_en": "Book 9, ch. 10: the merchants ceremonially bathed and slew slaves in the month of Panquetzaliztli, buying them at the Azcapotzalco market.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 9, Med. Palat. 219, fol. 342v.",
+  "source_link": "https://florentinecodex.getty.edu/book/9/folio/34v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/9/folio/34v"
+  ],
+  "images": [
+   "FC-b9_34v_257df7ed"
+  ],
+  "related": [
+   "HUI-040",
+   "HUI-002",
+   "HUI-039",
+   "HUI-016"
+  ],
+  "page_fields": {
+   "he": "Tenth Chapter. Here is told of still another feast celebration (which was called &#8220;the bathing&#8221;). It was especially the merchants who performed it. And when this took place, they observed a feast day; they slew slaves.",
+   "hs": "Capítulo X de otra manera de banquete que hacían los mercaderes, más costoso, en el cual mataban esclavos",
+   "mss": "219",
+   "msf": "fol. 342v",
+   "gf": "fol. 34v",
+   "spf": "34v",
+   "naf": "34v",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-056",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 9,
+  "chapter": null,
+  "folio": "fols. 364v–365r",
+  "page": null,
+  "locator": "Book 9 (Merchants), Med. Palat. 219, fols. 364v–365r (Getty folios: fols. 56v–57r)",
+  "title": "Mexitin: ancestors of the feather workers",
+  "tags": [
+   "image",
+   "migr"
+  ],
+  "themes": [
+   "Images & sacred objects",
+   "Migration, Tula & Mexitin"
+  ],
+  "episode": [],
+  "text_nahuatl": "oallaque in econi in tlacapixoani mexiti , in icoac omotecaque inic onoque, in omotlapiuique …",
+  "text_spanish": "[tlacapixo]ani mexiti , que quiere decir \"los que primero publaron que se llamaron mexiti\", …",
+  "summary_en": "Book 9, ch. 18: the Amantlan feather workers brought their god (Coyotl inaual) with them from their homeland, and their ancestors were called Mexitin, 'whence the name Mexico'.",
+  "named_or_inferred": "inferred",
+  "check_note": "Low confidence: this passage concerns Coyotl inaual, the feather workers' god, not Huitzilopochtli. It is included only as a mention of the Mexitin.",
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 9, Med. Palat. 219, fols. 364v–365r.",
+  "source_link": "https://florentinecodex.getty.edu/book/9/folio/56v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/9/folio/56v",
+   "https://florentinecodex.getty.edu/book/9/folio/57r"
+  ],
+  "images": [
+   "FC-b9_56v_69b5f1a2"
+  ],
+  "related": [
+   "HUI-058",
+   "HUI-057",
+   "HUI-041"
+  ],
+  "page_fields": {
+   "he": "",
+   "hs": "Capítulo XVIII de los oficiales que labran pluma, que hacían plumajes y otras cosas de pluma",
+   "mss": "219",
+   "msf": "fols. 364v–365r",
+   "gf": "fols. 56v–57r",
+   "spf": "57r",
+   "naf": "57r",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-057",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 9,
+  "chapter": null,
+  "folio": "fol. 367r",
+  "page": null,
+  "locator": "Book 9 (Merchants), Med. Palat. 219, fol. 367r (Getty folios: fol. 59r)",
+  "title": "The feather workers' feast",
+  "tags": [
+   "fest",
+   "image"
+  ],
+  "themes": [
+   "Festivals & calendar",
+   "Images & sacred objects"
+  ],
+  "episode": [
+   "Panquetzaliztli",
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": "… inic quimilhuiquistiliaia: oppa in quinmauiztiliaia: icoac in motenehoa panquetzaliztli : inic oppa icoac in mitoa tlasuchimaco, cihoa …",
+  "text_spanish": "… dos veces cada año: una vez en el mes que se llama panquetzaliztli , y otra vez en el mes que se llama tlaxuchimaco. En …",
+  "summary_en": "Book 9, ch. 19: the feather workers honoured their gods twice a year, in Panquetzaliztli and in Tlaxochimaco.",
+  "named_or_inferred": "inferred",
+  "check_note": "Low confidence: Panquetzaliztli and Tlaxochimaco occur here only as dates.",
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 9, Med. Palat. 219, fol. 367r.",
+  "source_link": "https://florentinecodex.getty.edu/book/9/folio/59r",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/9/folio/59r"
+  ],
+  "images": [],
+  "related": [
+   "HUI-056",
+   "HUI-055",
+   "HUI-041",
+   "HUI-040"
+  ],
+  "page_fields": {
+   "he": "Nineteenth Chapter. Here is told how",
+   "hs": "Capítulo XIX de la fiesta que los ofi[ciales]",
+   "mss": "219",
+   "msf": "fol. 367r",
+   "gf": "fol. 59r",
+   "spf": "59r",
+   "naf": "59r",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-058",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 10,
+  "chapter": null,
+  "folio": "fol. 141v",
+  "page": null,
+  "locator": "Book 10 (The people), Med. Palat. 220, fol. 141v (Getty folios: fol. 139v)",
+  "title": "The name Mexica / Mexiti",
+  "tags": [
+   "migr"
+  ],
+  "themes": [
+   "Migration, Tula & Mexitin"
+  ],
+  "episode": [
+   "The god's name and the name Mexica"
+  ],
+  "text_nahuatl": "… qujcemjttaia, qujnamjcticatca: in mexico tlatoanj catca. Mexica, anoço mexiti . In ça çe mjtoa mexicatl: in mjecqujn …",
+  "text_spanish": null,
+  "summary_en": "Book 10, ch. 29: on the name Mexica / Mexiti and its etymology (from Mecitli).",
+  "named_or_inferred": "inferred",
+  "check_note": "Low confidence: Huitzilopochtli is not named. Included for the Mexica/Mexiti etymology.",
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 10, Med. Palat. 220, fol. 141v.",
+  "source_link": "https://florentinecodex.getty.edu/book/10/folio/139v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/10/folio/139v"
+  ],
+  "images": [],
+  "related": [
+   "HUI-056",
+   "HUI-059"
+  ],
+  "page_fields": {
+   "he": "",
+   "hs": "",
+   "mss": "220",
+   "msf": "fol. 141v",
+   "gf": "fol. 139v",
+   "spf": "",
+   "naf": "139v",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-059",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 10,
+  "chapter": null,
+  "folio": "fols. 147v–148r",
+  "page": null,
+  "locator": "Book 10 (The people), Med. Palat. 220, fols. 147v–148r (Getty folios: fols. 145v–146r)",
+  "title": "Migration: the Otomí stay at Coatepec",
+  "tags": [
+   "birth",
+   "migr"
+  ],
+  "themes": [
+   "Coatepec & birth myth",
+   "Migration, Tula & Mexitin"
+  ],
+  "episode": [
+   "Coatepec as a migration station"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "Book 10, ch. 29, migration narrative: each group was guided by its own god, and the Otomí leader left the others at Coatepec.",
+  "named_or_inferred": "inferred",
+  "check_note": "Low confidence: Huitzilopochtli is not named. Included as a migration and Coatepec mention.",
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 10, Med. Palat. 220, fols. 147v–148r.",
+  "source_link": "https://florentinecodex.getty.edu/book/10/folio/145v",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/10/folio/145v",
+   "https://florentinecodex.getty.edu/book/10/folio/146r"
+  ],
+  "images": [],
+  "related": [
+   "HUI-058"
+  ],
+  "page_fields": {
+   "he": "",
+   "hs": "",
+   "mss": "220",
+   "msf": "fols. 147v–148r",
+   "gf": "fols. 145v–146r",
+   "spf": "",
+   "naf": "",
+   "nat": "",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ },
+ {
+  "id": "HUI-060",
+  "source": "florentine",
+  "work": "Historia general de las cosas de Nueva España (Florentine Codex)",
+  "part": null,
+  "book": 12,
+  "chapter": null,
+  "folio": "fols. 458r–459v",
+  "page": null,
+  "locator": "Book 12 (The conquest), Med. Palat. 220, fols. 458r–459v (Getty folios: fols. 51r–52v)",
+  "title": "A back-reference: died \"in Toxcatl\"",
+  "tags": [
+   "fest",
+   "conq"
+  ],
+  "themes": [
+   "Festivals & calendar",
+   "Conquest & omens"
+  ],
+  "episode": [
+   "Conquest of 1519–1521",
+   "Toxcatl massacre (1520)"
+  ],
+  "text_nahuatl": "… njman qujvaltoqujlia vei toçoztli, no cempoalli: njman qujvaltoqujlia Toxcatl no cempoalilhujtl: ie vncan ixpoliuhque Tiacaoan in xaxamacaque, …",
+  "text_spanish": null,
+  "summary_en": "Book 12, chs. 27–28, a calendrical count looking back: the brave warriors 'perished … in Toxcatl' in the temple courtyard, a reference to the massacre at his feast.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Sahagún, Historia general de las cosas de Nueva España (Florentine Codex), bk. 12, Med. Palat. 220, fols. 458r–459v.",
+  "source_link": "https://florentinecodex.getty.edu/book/12/folio/51r",
+  "source_links": [
+   "https://florentinecodex.getty.edu/book/12/folio/51r",
+   "https://florentinecodex.getty.edu/book/12/folio/52v"
+  ],
+  "images": [],
+  "related": [
+   "HUI-050",
+   "HUI-045",
+   "HUI-031",
+   "HUI-049"
+  ],
+  "page_fields": {
+   "he": "Twenty-seventh chapter, where it is said how the Mexica caught up to the Spaniards when they were following after them.",
+   "hs": "",
+   "mss": "220",
+   "msf": "fols. 458r–459v",
+   "gf": "fols. 51r–52v",
+   "spf": "",
+   "naf": "51r",
+   "nat": "ad",
+   "nahuatl_transcription": "Transcr. Anderson & Dibble 1950–82",
+   "spanish_edition": "Ed. López Austin & García Quintana 2000"
+  }
+ }
+]

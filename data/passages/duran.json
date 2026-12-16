@@ -1,0 +1,4452 @@
+[
+ {
+  "id": "D01",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. II",
+  "folio": null,
+  "page": "vol. 1, pp. 16–17",
+  "locator": "Historia, cap. II; ed. Ramírez, vol. 1, pp. 16–17",
+  "title": "Migration: the god carried in a reed ark",
+  "tags": [
+   "migr",
+   "image"
+  ],
+  "themes": [
+   "Migration",
+   "Statue, images & impersonators"
+  ],
+  "episode": [
+   "Aztlan and the departure",
+   "Migration",
+   "Teomamaque, bundle and carried god",
+   "Statue, images and attire"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "Traían un ídolo que llamaban Huitzilopochtli; el qual traían cuatro ayos que le servian, y á quien él decia muy en secreto todos los sucesos de su itinerario y camino, avisándoles de todo lo que les auia de suceder, y era tanta la reverencia y temor que á este ídolo tenian, que otro ninguno quellos no le osaba tocar, ni llegar, el qual venia metido en una arca de juncos, que hasta el dia de hoy no hay quien sepa ni aya visto de estos naturales la forma de este ídolo: á éste hacian estos sacerdotes adorar por Dios, predicándoles la ley que auian de seguir y cumplir, las cerimonias y ritos con que auian de ofrecer sus ofrendas; …",
+  "summary_en": "The migrants carry an idol called Huitzilopochtli in a reed ark, served by four ayos to whom it tells in secret everything that will happen on the way. No one else may touch it, and its form has never been seen; the priests make the people worship it as god and teach its law and rites.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. II, pp. 16–17.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n35",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 16",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n35"
+   }
+  ],
+  "images": [
+   "DUR-p499"
+  ],
+  "related": [
+   "D10",
+   "D50",
+   "D02"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. II",
+   "short": "Hist. cap. II",
+   "pg": "16–17"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "16–17",
+    "heading": null,
+    "text": "Traían un ídolo que llamaban Huitzilopochtli; el qual traían cuatro ayos que le servian, y á quien él decia muy en secreto todos los sucesos de su itinerario y camino, avisándoles de todo lo que les auia de suceder, y era tanta la reverencia y temor que á este ídolo tenian, que otro ninguno quellos no le osaba tocar, ni llegar, el qual venia metido en una arca de juncos, que hasta el dia de hoy no hay quien sepa ni aya visto de estos naturales la forma de este ídolo: á éste hacian estos sacerdotes adorar por Dios, predicándoles la ley que auian de seguir y cumplir, las cerimonias y ritos con que auian de ofrecer sus ofrendas; …"
+   }
+  ]
+ },
+ {
+  "id": "D02",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. III",
+  "folio": null,
+  "page": "vol. 1, p. 21",
+  "locator": "Historia, cap. III; ed. Ramírez, vol. 1, p. 21",
+  "title": "Pátzcuaro: the god divides the migrants",
+  "tags": [
+   "migr"
+  ],
+  "themes": [
+   "Migration"
+  ],
+  "episode": [
+   "Migration"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "… que si no era aquel el lugar que les tenia prometido y auian de fuerça pasar adelante, que al menos tuviese por bien de que aquella provincia quedase poblada: el dios Vitzilopochtli respondió á sus sacerdotes, en sueños, quel era contento de hacer lo que le rogaban, y que el modo seria que todos los que entrasen en una laguna grande que en aquel lugar ay á se lavar, como ellos lo tienen de uso y costumbre, así hombres como mugeres, …",
+  "summary_en": "The priests ask the god to let part of the people settle the province even if it is not the promised place. He answers them in a dream that he agrees and explains how part of the people will be left behind.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. III, p. 21.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n40",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 21",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n40"
+   }
+  ],
+  "images": [
+   "DUR-p501"
+  ],
+  "related": [
+   "D01",
+   "D03",
+   "D05"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. III",
+   "short": "Hist. cap. III",
+   "pg": "21"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "21",
+    "heading": null,
+    "text": "… que si no era aquel el lugar que les tenia prometido y auian de fuerça pasar adelante, que al menos tuviese por bien de que aquella provincia quedase poblada: el dios Vitzilopochtli respondió á sus sacerdotes, en sueños, quel era contento de hacer lo que le rogaban, y que el modo seria que todos los que entrasen en una laguna grande que en aquel lugar ay á se lavar, como ellos lo tienen de uso y costumbre, así hombres como mugeres, …"
+   }
+  ]
+ },
+ {
+  "id": "D03",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. III",
+  "folio": null,
+  "page": "vol. 1, p. 22",
+  "locator": "Historia, cap. III; ed. Ramírez, vol. 1, p. 22",
+  "title": "Malinalxoch, the god's sister, is abandoned",
+  "tags": [
+   "migr",
+   "euhem"
+  ],
+  "themes": [
+   "Migration",
+   "The god as a man; polemic"
+  ],
+  "episode": [
+   "Migration",
+   "Malinalxoch"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "El dios de los mexicanos tenia una hermana, la qual se llamaba Malinalxochitl y venia en esta congregacion: era muy hermosa y de gentil disposicion, y de tanta habilidad y saber, que vino á dar en mágica y hechicera, de tan malas mañas, que para despues ser adorada por diosa, hacia mucho daño en la congregacion, haciéndose temer; y habiéndola sufrido por respeto de ser hermana de su dios Vitzilopochtli, determinaron de pedille les dijese el modo que auia de tener para librarse, el qual mandó al sacerdote en sueños, como solia, que la dejasen en el lugar que les señalaria, …",
+  "summary_en": "The god's sister Malinalxochitl, a beautiful woman turned sorceress, harms the group so that she will later be worshipped. Out of respect for her as his sister they ask him what to do, and he orders in a dream that she be abandoned.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. III, p. 22.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n41",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 22",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n41"
+   }
+  ],
+  "images": [
+   "DUR-p501"
+  ],
+  "related": [
+   "D05",
+   "D60",
+   "D02"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. III",
+   "short": "Hist. cap. III",
+   "pg": "22"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "22",
+    "heading": null,
+    "text": "El dios de los mexicanos tenia una hermana, la qual se llamaba Malinalxochitl y venia en esta congregacion: era muy hermosa y de gentil disposicion, y de tanta habilidad y saber, que vino á dar en mágica y hechicera, de tan malas mañas, que para despues ser adorada por diosa, hacia mucho daño en la congregacion, haciéndose temer; y habiéndola sufrido por respeto de ser hermana de su dios Vitzilopochtli, determinaron de pedille les dijese el modo que auia de tener para librarse, el qual mandó al sacerdote en sueños, como solia, que la dejasen en el lugar que les señalaria, …"
+   }
+  ]
+ },
+ {
+  "id": "D04",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. III",
+  "folio": null,
+  "page": "vol. 1, pp. 25, 25, 25–26",
+  "locator": "Historia, cap. III; ed. Ramírez, vol. 1, pp. 25, 25, 25–26",
+  "title": "Coatepec: Coyolxauh's revolt and the first heart sacrifice",
+  "tags": [
+   "coat",
+   "sacr"
+  ],
+  "themes": [
+   "Coatepec",
+   "Sacrifice & offerings"
+  ],
+  "episode": [
+   "Coatepec: Coyolxauh and the Centzonhuitznahua killed"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "At Coatepec a faction led by Coyolxauh wants to stay and tells the god that this is his dwelling. The angry god rejects any limit to his plans; Coyolxauh and the others are found with their chests opened and hearts removed. Durán traces to this the belief that Huitzilopochtli ate only hearts and the origin of heart sacrifice.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. III, pp. 25, 25, 25–26.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n44",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 25",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n44"
+   }
+  ],
+  "images": [
+   "DUR-p501"
+  ],
+  "related": [
+   "D26",
+   "D69",
+   "D06"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. III",
+   "short": "Hist. cap. III",
+   "pg": "25, 25, 25–26"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "25",
+    "heading": null,
+    "text": "… muchos de la compañía (cuyo caudillo de aquella murmuracion y concierto era Vitznahua, una señora que llamaban Coyolxauh) no querian pasar adelante, sino que enamorados de aquel sitio decian—“aquí es tu morada Vitzilopochtli; á este lugar eres enviado, aquí te conviene ensalçar tu nombre en este cerro Coatepec, tes concedido goçar del oro y de la plata y de todos los demas metales, de las piedras preciosas y de las plumas de diversos colores ricas y resplandecientes, …"
+   },
+   {
+    "page": "25",
+    "heading": null,
+    "text": "… Airado el dios Vitzilopochtli respondió á los sacerdotes y dijo:—“¿quién son estos que así quieren traspasar mis determinaciones y poner objecion y término á ellas? ¿son ellos por ventura mas que yo? …"
+   },
+   {
+    "page": "25–26",
+    "heading": null,
+    "text": "… juntamente á la señora que dijimos se llamaua Coyolxauh, y á todos abiertos por los pechos y sacados solamente los coraçones, de donde se levantó aquella maldita opinion y seta de que Vitzilopochtli no comia sino coraçones, y de donde se tomó principio de sacrifiar hombres y abrillos por los pechos y sacalles los coraçones y ofrecérselos al demonio y á su dios Vitzilopochtli."
+   }
+  ]
+ },
+ {
+  "id": "D05",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. IV",
+  "folio": null,
+  "page": "vol. 1, pp. 29, 29, 30",
+  "locator": "Historia, cap. IV; ed. Ramírez, vol. 1, pp. 29, 29, 30",
+  "title": "Chapultepec: Copil and the war of the Chalca",
+  "tags": [
+   "migr",
+   "war"
+  ],
+  "themes": [
+   "Migration",
+   "War"
+  ],
+  "episode": [
+   "Migration",
+   "Copil",
+   "Chapultepec"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "Malinalxochitl's son Copil is raised to avenge his mother's abandonment by the god, his uncle, who warns the Mexica through the priests. At Chapultepec the text names 'Vitzilopochtli' as lord and king of the Mexica who faces the Chalca; the editor's footnote suggests reading Huitzilihuitl.",
+  "named_or_inferred": "named",
+  "check_note": "The printed text has 'Vitzilopochtli que entonces era el Señor y Rey de los Mexicanos' (p. 30). The editor's footnote reads: 'Parece que debe decir Huitzilihuitl, á quien habian elegido gefe.' Compare p. 39, where the slain leader is named Vitziliuitl.",
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. IV, pp. 29, 29, 30.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n48",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 29",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n48"
+   },
+   {
+    "label": "Internet Archive, vol. 1, p. 30",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n49"
+   }
+  ],
+  "images": [
+   "DUR-p501"
+  ],
+  "related": [
+   "D03",
+   "D08",
+   "D06"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. IV",
+   "short": "Hist. cap. IV",
+   "pg": "29, 29, 30"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "29",
+    "heading": null,
+    "text": "… la qual vino á parir un hijo, y enseñándole aquellas malas mañas y hechicerías, despues que tuvo edad contóle el agravio que su hermano Vitzilopochtli le auia hecho en dejalla y segregalla de su compañía."
+   },
+   {
+    "page": "29",
+    "heading": null,
+    "text": "… para desde allí aguardar el fin y la pérdida de los Mexicanos, prometiéndose el señorío de toda la tierra en saliendo con lo que pretendia; pero salióle muy al rebes, porque el dios Vitzilopochtli, su tio, sabiendo su maldad, dió aviso á toda la congregacion de los Mexicanos por sus sacerdotes, …"
+   },
+   {
+    "page": "30",
+    "heading": null,
+    "text": "… los del cerro los empeçaron á combatir por todas partes, deseando meter á cuchillo á todos, con mugeres y niños, pero Vitzilopochtli que entonces era el Señor y Rey de los Mexicanos, esforçándolos con la mejor manera que pudo, hiço rostro á los Chalcas, los quales traian por caudillo á un señor y cabeça, llamado Cacamatecuhtli, …"
+   }
+  ]
+ },
+ {
+  "id": "D06",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. IV",
+  "folio": null,
+  "page": "vol. 1, pp. 33, 34",
+  "locator": "Historia, cap. IV; ed. Ramírez, vol. 1, pp. 33, 34",
+  "title": "Culhuacan: the bride demanded and sacrificed",
+  "tags": [
+   "migr",
+   "sacr"
+  ],
+  "themes": [
+   "Migration",
+   "Sacrifice & offerings"
+  ],
+  "episode": [
+   "Migration",
+   "Culhuacan: the princess demanded and flayed"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "The god, 'enemy of peace and friend of strife', asks for a woman to be called the woman of discord and his grandmother or mother. He orders the Culhuacan princess sacrificed and flayed, a youth dressed in her skin, and her father Achitometl invited to worship her as a goddess.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. IV, pp. 33, 34.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n52",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 33",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n52"
+   },
+   {
+    "label": "Internet Archive, vol. 1, p. 34",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n53"
+   }
+  ],
+  "images": [
+   "DUR-p501"
+  ],
+  "related": [
+   "D71",
+   "D07",
+   "D05"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. IV",
+   "short": "Hist. cap. IV",
+   "pg": "33, 34"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "33",
+    "heading": null,
+    "text": "Vitzilopochtli, dios de los mexicanos, enemigo de tanta quietud y paz y amigo de desasociego y contienda, viendo el poco provecho que de la paz se le seguia, dijo á sus viejos y ayos: “Necesidad tenemos de buscar una muger, la qual se ha de llamar la muger de la discordia, y esa ha de llamarse mi aguela ó madre, en el lugar donde emos de ir á morar. …"
+   },
+   {
+    "page": "34",
+    "heading": null,
+    "text": "… y para que lo que yo tengo determinado se cumpla, matá esa moça y sacrifícamela á mi nombre, á la qual desde oy la tomo por mi madre; despues de muerta desollallaeis toda, y el cuero vestídselo á uno de los principales mancebos, y encima vestirse ha los demas vestidos mugeriles de la moça, y convidareis al rey Achitometl que venga á adorar á la diosa, su hija, y á ofrecelle sacrificio.”"
+   }
+  ]
+ },
+ {
+  "id": "D07",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. IV",
+  "folio": null,
+  "page": "vol. 1, pp. 37, 37–38",
+  "locator": "Historia, cap. IV; ed. Ramírez, vol. 1, pp. 37, 37–38",
+  "title": "Signs at the site of Tenochtitlan",
+  "tags": [
+   "migr",
+   "found"
+  ],
+  "themes": [
+   "Migration",
+   "Founding of Tenochtitlan"
+  ],
+  "episode": [
+   "Migration",
+   "Founding of Tenochtitlan"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "The wonders at the spring had been foretold by the ayos and priests at the god's command. That night the god appears in a dream to his ayo Cuauhtloquetzqui and promises more.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. IV, pp. 37, 37–38.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n56",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 37",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n56"
+   }
+  ],
+  "images": [
+   "DUR-p501"
+  ],
+  "related": [
+   "D06",
+   "D08",
+   "D05"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. IV",
+   "short": "Hist. cap. IV",
+   "pg": "37, 37–38"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "37",
+    "heading": null,
+    "text": "… allaron un ojo de agua hermosísimo, en la qual fuente vieron cosas maravillosas y de gran admiracion; lo cual los ayos y sacerdotes lo auian antes pronosticado al pueblo por mandado de Vitzilopochtli, su dios."
+   },
+   {
+    "page": "37–38",
+    "heading": null,
+    "text": "Luego aquella noche siguiente apareció Vitzilopochtli en sueños á uno de sus ayos, que se decia Cuauhtloquetzqui, y dixole: “ya estareis satisfechos como yo no os e dicho cosa que no aya salido verdadera: ya aueis visto y conocido las cosas que os prometí veriades en este lugar, á donde yo os e traido; pues esperá, que aun mas os falta por ver. …"
+   }
+  ]
+ },
+ {
+  "id": "D08",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. V",
+  "folio": null,
+  "page": "vol. 1, pp. 39, 40",
+  "locator": "Historia, cap. V; ed. Ramírez, vol. 1, pp. 39, 40",
+  "title": "The founding vision of the eagle on the cactus",
+  "tags": [
+   "found"
+  ],
+  "themes": [
+   "Founding of Tenochtitlan"
+  ],
+  "episode": [
+   "Copil",
+   "Founding of Tenochtitlan"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "Cuauhtloquetzqui tells the people that the god appeared to him and recalls Copil and the war at Chapultepec. When the eagle on the cactus is found, thanks are given 'to the Lord of creation and to our god Vitzilopochtli'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. V, pp. 39, 40.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n58",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 39",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n58"
+   },
+   {
+    "label": "Internet Archive, vol. 1, p. 40",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n59"
+   }
+  ],
+  "images": [
+   "DUR-f14v",
+   "DUR-p503"
+  ],
+  "related": [
+   "D07",
+   "D05"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. V",
+   "short": "Hist. cap. V",
+   "pg": "39, 40"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "39",
+    "heading": null,
+    "text": "Aueis de saber, hijos mios, questa noche me apareció nuestro dios Vitzilopochtli y me dixo que ya os acordareis cómo llegados que fuimos al cerro de Chapultepec, estando allí su sobrino Copil, auia inventado hacernos guerra y cómo por su mandado y persuacion las naciones nos cercaron y mataron á nuestro capitan y caudillo y á nuestro señor y rey Vitziliuitl, echándonos de aquel lugar, …"
+   },
+   {
+    "page": "40",
+    "heading": null,
+    "text": "… ya emos visto lo que deseábamos, ya emos alcançado lo que buscábamos y emos allado nuestra ciudad y asiento: sean dadas gracias al Señor de lo criado y á nuestro dios Vitzilopochtli."
+   }
+  ]
+ },
+ {
+  "id": "D09",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. V",
+  "folio": null,
+  "page": "vol. 1, pp. 45, 46",
+  "locator": "Historia, cap. V; ed. Ramírez, vol. 1, pp. 45, 46",
+  "title": "Acamapichtli: the king in the god's place",
+  "tags": [
+   "rulers"
+  ],
+  "themes": [
+   "Rulers & the god"
+  ],
+  "episode": [
+   "Rulers: election, coronation and the god"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "Acamapichtli is given to the Mexica to stand 'in place of Vitzilopochtli' and to govern; they then address him as the likeness of their god.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. V, pp. 45, 46.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n64",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 45",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n64"
+   },
+   {
+    "label": "Internet Archive, vol. 1, p. 46",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n65"
+   }
+  ],
+  "images": [
+   "DUR-p503"
+  ],
+  "related": [
+   "D10",
+   "D11",
+   "D12"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. V",
+   "short": "Hist. cap. V",
+   "pg": "45, 46"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "45",
+    "heading": null,
+    "text": "… ¿de qué me sirue aquí mi nieto? Tomaldo y llevadlo mucho mucho de nora buena y sirua á vuestro dios y esté en lugar de Vitzilopochtli, y rija y gobierne las criaturas de aquel por quien vivimos; señor de la noche y del dia y del viento, y sea señor del agua y de la tierra de la nacion mexicana; …"
+   },
+   {
+    "page": "46",
+    "heading": null,
+    "text": "… mirá, señor, que venis á ser amparo, sombra y abrigo desta nacion mexicana, y á tener el mando y jurisdicion y á ser semejança de nuestro dios Vitzilopochtli, y bien sabeis que no estamos en nuestra tierra, sino en tierra agena, …"
+   }
+  ]
+ },
+ {
+  "id": "D10",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. VI",
+  "folio": null,
+  "page": "vol. 1, pp. 47, 51–52",
+  "locator": "Historia, cap. VI; ed. Ramírez, vol. 1, pp. 47, 51–52",
+  "title": "The four ayos who saw and heard the god",
+  "tags": [
+   "rulers",
+   "priests"
+  ],
+  "themes": [
+   "Rulers & the god",
+   "Ayos, priests & temple servants"
+  ],
+  "episode": [
+   "Teomamaque, bundle and carried god",
+   "Rulers: election, coronation and the god"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "The four ayos of the god, who saw him visibly and spoke with him, are named: Cuauhtloquetzqui, Ococal, Chachalaitl and Axoloua. Later the god speaks at night to Ococaltzin and tells him the king should do what he is ordered and leave the matter to the god.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. VI, pp. 47, 51–52.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n66",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 47",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n66"
+   },
+   {
+    "label": "Internet Archive, vol. 1, p. 51",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n70"
+   }
+  ],
+  "images": [
+   "DUR-p503"
+  ],
+  "related": [
+   "D01",
+   "D07",
+   "D09"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. VI",
+   "short": "Hist. cap. VI",
+   "pg": "47, 51–52"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "47",
+    "heading": null,
+    "text": "… personas señaladas de mucha autoridad y respeto, los nombres de los quales eran: Acaçitli, Tenoch, Meçi, Ahuexotl, Oçelopan, Teçacatetl, con los quatro ayos de Vitzilopochtli, los quales le vian visiblemente y le hablaban, que se llamauan Cuauhtloquetzqui, el segundo Ococal, el tercero Chachalaitl y el cuarto Axoloua, los quales eran como ayos, padres, amparo y reparo de aquella gente."
+   },
+   {
+    "page": "51–52",
+    "heading": null,
+    "text": "Aquella noche habló el dios Vitzilopochtli á su ayo Ococaltzin y díxole: “Padre mio: no tengais temor ni os espanten amenaças: dile á mi hijo el rey que yo sé lo que conviene: que lo dexe á mi cargo; que yo sé lo que se a de hacer; que haga lo que le mandan, que todas esas cosas son para en pago de su sangre y vidas, …"
+   }
+  ]
+ },
+ {
+  "id": "D11",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. VII",
+  "folio": null,
+  "page": "vol. 1, pp. 55, 55",
+  "locator": "Historia, cap. VII; ed. Ramírez, vol. 1, pp. 55, 55",
+  "title": "Huitzilihuitl anointed with the god's unguent",
+  "tags": [
+   "rulers",
+   "image"
+  ],
+  "themes": [
+   "Rulers & the god",
+   "Statue, images & impersonators"
+  ],
+  "episode": [
+   "Statue, images and attire",
+   "Rulers: election, coronation and the god"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "The people acclaim Huitzilihuitl as 'likeness of our god Vitzilopochtli'. At his installation he is anointed all over with the unguent used for the god's statue.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. VII, pp. 55, 55.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n74",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 55",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n74"
+   }
+  ],
+  "images": [
+   "DUR-p505"
+  ],
+  "related": [
+   "D10",
+   "D12",
+   "D09"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. VII",
+   "short": "Hist. cap. VII",
+   "pg": "55, 55"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "55",
+    "heading": null,
+    "text": "Oido por el pueblo, respondieron todos á una, chicos y grandes, hombres y mugeres, viejos y moços, que confirmauan la ellecion y que fuese muy en nora buena, y empeçaron con gran mormollo y ruido á decir viva el Rey Vitziliuitl, semejança de nuestro dios Vitzilopochtli, con el qual está nuestro corazon contento: sean dadas muchas gracias al Señor de lo criado, de la noche y del dia, del ayre y del agua."
+   },
+   {
+    "page": "55",
+    "heading": null,
+    "text": "… le tomaron en medio y le lleuaron al lugar Real, donde le sentaron y le pusieron la media mitra en la caueça y le untaron con el betun que ungian la estatua de su ídolo Vitzilopochtli, todo el cuerpo, y poniéndole sus mantas Reales, el uno de ellos le hiço esta plática: …"
+   }
+  ]
+ },
+ {
+  "id": "D12",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. VIII",
+  "folio": null,
+  "page": "vol. 1, p. 67",
+  "locator": "Historia, cap. VIII; ed. Ramírez, vol. 1, p. 67",
+  "title": "Itzcoatl's election: chosen by the god",
+  "tags": [
+   "rulers"
+  ],
+  "themes": [
+   "Rulers & the god"
+  ],
+  "episode": [
+   "Rulers: election, coronation and the god"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "… si se escureció México con la muerte de vuestro rey salga luego el sol: elexí otro rey: mirá á quién echais los ojos y de quién piensa vuestro coraçon y á quién apetece, que ese es el que elixe vuestro dios Vitzilopochtli.",
+  "summary_en": "At a royal election the orator tells the electors that the man they choose is the one their god chooses.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. VIII, p. 67.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n86",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 67",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n86"
+   }
+  ],
+  "images": [
+   "DUR-p505"
+  ],
+  "related": [
+   "D11",
+   "D10",
+   "D09"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. VIII",
+   "short": "Hist. cap. VIII",
+   "pg": "67"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "67",
+    "heading": null,
+    "text": "… si se escureció México con la muerte de vuestro rey salga luego el sol: elexí otro rey: mirá á quién echais los ojos y de quién piensa vuestro coraçon y á quién apetece, que ese es el que elixe vuestro dios Vitzilopochtli."
+   }
+  ]
+ },
+ {
+  "id": "D13",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. IX",
+  "folio": null,
+  "page": "vol. 1, p. 70",
+  "locator": "Historia, cap. IX; ed. Ramírez, vol. 1, p. 70",
+  "title": "Proposal to carry the god to Azcapotzalco",
+  "tags": [
+   "war",
+   "image"
+  ],
+  "themes": [
+   "War",
+   "Statue, images & impersonators"
+  ],
+  "episode": [
+   "War, conquest and empire"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "… y preguntándoles qué era lo que querian, respondieron, quel Rey nuevo de Azcaputzalco era hombre piadoso, que eran de parecer que tomasen á su dios Vitzilopochtli y se fuesen á Azcaputzalco á poner en las manos del Rey todos con toda omildad para que hiciese dellos lo que fuese su voluntad, y que quiçá los perdonarian y darian en Azcaputzalco lugar donde viviesen y los entretexerian entre los vecinos, …",
+  "summary_en": "Facing Azcapotzalco, some propose to take their god and go to Azcapotzalco to place themselves humbly in the new king's hands.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. IX, p. 70.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n89",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 70",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n89"
+   }
+  ],
+  "images": [
+   "DUR-p507"
+  ],
+  "related": [
+   "D14",
+   "D11",
+   "D15"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. IX",
+   "short": "Hist. cap. IX",
+   "pg": "70"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "70",
+    "heading": null,
+    "text": "… y preguntándoles qué era lo que querian, respondieron, quel Rey nuevo de Azcaputzalco era hombre piadoso, que eran de parecer que tomasen á su dios Vitzilopochtli y se fuesen á Azcaputzalco á poner en las manos del Rey todos con toda omildad para que hiciese dellos lo que fuese su voluntad, y que quiçá los perdonarian y darian en Azcaputzalco lugar donde viviesen y los entretexerian entre los vecinos, …"
+   }
+  ]
+ },
+ {
+  "id": "D14",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. X",
+  "folio": null,
+  "page": "vol. 1, p. 86",
+  "locator": "Historia, cap. X; ed. Ramírez, vol. 1, p. 86",
+  "title": "Nezahualcoyotl: the Mexica god fights for them",
+  "tags": [
+   "war"
+  ],
+  "themes": [
+   "War"
+  ],
+  "episode": [
+   "War, conquest and empire"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "El Rey Neçaualcoyotl, auiendo estado atento á las raçones del mensagero, se sonrió, y díxole: vení acá, tepanecas: agora inorais que su dios desos mexicanos, que es Vitzilopochtli, pelea por ellos y los fauorece, cosa de desatino; y de poca consideracion me parece querer pelear contra los dioses: …",
+  "summary_en": "Nezahualcoyotl tells the Tepanec messenger that the Mexica god fights for them and favours them, and that fighting against the gods is folly.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. X, p. 86.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n105",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 86",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n105"
+   }
+  ],
+  "images": [
+   "DUR-p507"
+  ],
+  "related": [
+   "D13",
+   "D15",
+   "D16"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. X",
+   "short": "Hist. cap. X",
+   "pg": "86"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "86",
+    "heading": null,
+    "text": "El Rey Neçaualcoyotl, auiendo estado atento á las raçones del mensagero, se sonrió, y díxole: vení acá, tepanecas: agora inorais que su dios desos mexicanos, que es Vitzilopochtli, pelea por ellos y los fauorece, cosa de desatino; y de poca consideracion me parece querer pelear contra los dioses: …"
+   }
+  ]
+ },
+ {
+  "id": "D15",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. XI",
+  "folio": null,
+  "page": "vol. 1, p. 95",
+  "locator": "Historia, cap. XI; ed. Ramírez, vol. 1, p. 95",
+  "title": "The god's office: drawing all nations to his service",
+  "tags": [
+   "war",
+   "empire"
+  ],
+  "themes": [
+   "War",
+   "Tribute & imperial mission"
+  ],
+  "episode": [
+   "War, conquest and empire"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "… ya está hecho y concluso y éste es vuestro oficio y exercicio para engrandecer á vuestra ciudad y ensanchar las aguas y la tierra y éste es el oficio de Vitzilopochtli nuestro dios y á esto fué venido para recoxer y atraer así y á su servicio todas las naciones con la fuerça de su pecho y de su caueça: …",
+  "summary_en": "Conquest is called the Mexica office and the office of the god, who came to draw all nations to his service by the strength of his chest and head.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. XI, p. 95.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n114",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 95",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n114"
+   }
+  ],
+  "images": [],
+  "related": [
+   "D14",
+   "D16",
+   "D13"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. XI",
+   "short": "Hist. cap. XI",
+   "pg": "95"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "95",
+    "heading": null,
+    "text": "… ya está hecho y concluso y éste es vuestro oficio y exercicio para engrandecer á vuestra ciudad y ensanchar las aguas y la tierra y éste es el oficio de Vitzilopochtli nuestro dios y á esto fué venido para recoxer y atraer así y á su servicio todas las naciones con la fuerça de su pecho y de su caueça: …"
+   }
+  ]
+ },
+ {
+  "id": "D16",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. XII",
+  "folio": null,
+  "page": "vol. 1, pp. 105, 106",
+  "locator": "Historia, cap. XII; ed. Ramírez, vol. 1, pp. 105, 106",
+  "title": "Stone and timber from Xochimilco for the god's temple",
+  "tags": [
+   "temple",
+   "war"
+  ],
+  "themes": [
+   "Temple & precinct",
+   "War"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "The Mexica ask Xochimilco for stone and pine timber for the god's temple, 'to build a chamber for the god'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. XII, pp. 105, 106.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n124",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 105",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n124"
+   },
+   {
+    "label": "Internet Archive, vol. 1, p. 106",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n125"
+   }
+  ],
+  "images": [
+   "DUR-p509"
+  ],
+  "related": [
+   "D15",
+   "D17",
+   "D14"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. XII",
+   "short": "Hist. cap. XII",
+   "pg": "105, 106"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "105",
+    "heading": null,
+    "text": "En este medio tiempo los mexicanos, seguros y sin sospecha ninguna, entendiendo que la amistad que entre sí tenian estaua con la mesma fuerça que antes, ofrecióseles necesidad de una poca de piedra y madera de pino aluar para el edificio del templo del ydolo Vitzilopochtli, y seguros de que reciuirian mala respuesta, enviaron sus mensajeros á los señores de Xuchimilco para que les diesen piedra y madera."
+   },
+   {
+    "page": "106",
+    "heading": null,
+    "text": "… todos los quatro señores de México, os besan vuestros piés y manos y os invian á saludar y os ofrecen este presente y piden el socorro de vuestro señorío y grandeça y generosidad, y es que quieren edificar un aposento al dios Vitzilopochtli: …"
+   }
+  ]
+ },
+ {
+  "id": "D17",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. XIV",
+  "folio": null,
+  "page": "vol. 1, pp. 118, 123",
+  "locator": "Historia, cap. XIV; ed. Ramírez, vol. 1, pp. 118, 123",
+  "title": "Feast for the god as a pretext; Itzcoatl's testament",
+  "tags": [
+   "temple",
+   "war"
+  ],
+  "themes": [
+   "Temple & precinct",
+   "War"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "The king plans a solemn feast for the god and invites the lord of Cuitlahuac. Later the king charges whoever succeeds him to build a sumptuous temple for the god and the other gods.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. XIV, pp. 118, 123.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n137",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 118",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n137"
+   },
+   {
+    "label": "Internet Archive, vol. 1, p. 123",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n142"
+   }
+  ],
+  "images": [
+   "DUR-p511"
+  ],
+  "related": [
+   "D16",
+   "D18",
+   "D15"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. XIV",
+   "short": "Hist. cap. XIV",
+   "pg": "118, 123"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "118",
+    "heading": null,
+    "text": "… yo quiero inviar dos de vosotros á Xuchitlolinqui, que de mi parte le digan que yo quiero hacer una fiesta muy solene á nuestro dios Vitzilopochtli, y que para que mas señaladamente se celebre, le convido para ella á él y á todos los señores de Cuitlauac, y juntamente le suplico trayga consigo todas las doncellas hijas y hermanas de señores, para quellas con sus cantos y bayles celebren esta solenidad, …"
+   },
+   {
+    "page": "123",
+    "heading": null,
+    "text": "… juntar todos los señores y principales, á los quales encomendó el culto de los dioses, y quel rey que fuese le rogaba mucho, pues él auia sujetado muchas ciudades, que hiciese el edificar un templo muy suntuoso á su dios Vitzilopochtli y á los demas dioses, y que su figura y la de los reyes sus antepasados, se esculpiesen en piedras para perpetua memoria."
+   }
+  ]
+ },
+ {
+  "id": "D18",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. XV",
+  "folio": null,
+  "page": "vol. 1, pp. 127, 129–130",
+  "locator": "Historia, cap. XV; ed. Ramírez, vol. 1, pp. 127, 129–130",
+  "title": "Texcoco submits under the god's protection",
+  "tags": [
+   "war",
+   "rulers"
+  ],
+  "themes": [
+   "War",
+   "Rulers & the god"
+  ],
+  "episode": [
+   "Rulers: election, coronation and the god"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "Nezahualcoyotl submits 'under the protection of our god Vitzilopochtli'. The ruler of Mexico is described as 'the likeness of the god', whom all must serve.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. XV, pp. 127, 129–130.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n146",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 127",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n146"
+   },
+   {
+    "label": "Internet Archive, vol. 1, p. 129",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n148"
+   }
+  ],
+  "images": [
+   "DUR-p511"
+  ],
+  "related": [
+   "D17",
+   "D16",
+   "D20"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. XV",
+   "short": "Hist. cap. XV",
+   "pg": "127, 129–130"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "127",
+    "heading": null,
+    "text": "… el rey de Tezcuco Neçaualcoyotl, deudo y pariente nuestro, dice que se somete y subjeta debajo del amparo de nuestro dios Vitzilopochtli nuestro y pide que le sustentemos en paz para siempre y quel con toda su prouincia quiere seruirnos y ser nuestros amigos para siempre …"
+   },
+   {
+    "page": "129–130",
+    "heading": null,
+    "text": "… mi padre y mi madre, ques México, y los señores del y el que tiene en él el mando, ques el que solo con el anhelito de su boca puede mandar y desmandar, destruir y desbaratar, el qual es la semejança del dios Vitzilopochtli, á quienes todos emos de ir á seruir y á dalle aguamanos y á barrer y á componer el lugar de su asiento donde se asienta, …"
+   }
+  ]
+ },
+ {
+  "id": "D19",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. XVI",
+  "folio": null,
+  "page": "vol. 1, pp. 132, 133, 144",
+  "locator": "Historia, cap. XVI; ed. Ramírez, vol. 1, pp. 132, 133, 144",
+  "title": "Motecuhzoma I builds the temple like Solomon",
+  "tags": [
+   "temple"
+  ],
+  "themes": [
+   "Temple & precinct"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "Motecuhzoma I decides during a time of peace to build the god's temple, in imitation of Solomon. He asks the neighbouring lords for help because the god 'has no house'; five hundred Chalca captives are later sacrificed to the god in fulfilment of a vow.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. XVI, pp. 132, 133, 144.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n151",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 132",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n151"
+   },
+   {
+    "label": "Internet Archive, vol. 1, p. 133",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n152"
+   },
+   {
+    "label": "Internet Archive, vol. 1, p. 144",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n163"
+   }
+  ],
+  "images": [],
+  "related": [
+   "D27",
+   "D29",
+   "D16"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. XVI",
+   "short": "Hist. cap. XVI",
+   "pg": "132, 133, 144"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "132",
+    "heading": null,
+    "text": "En el tiempo que Veuemoteucçuma estuvo de paz y quietud, que fueron doce ó trece años, con mucha paz y quietud y sosiego, seruido, obedecido de todas las ciudades y prouincias comarcanas, determinó de edificar el templo de su dios Vitzilopochtli, á imitacion de aquel pacífico rey Salomon, que haciendo paces con toda la tierra, siendo querido y amado de todos los reyes de la tierra y ayudado de todos ellos, edificó el templo de Hierusalen."
+   },
+   {
+    "page": "133",
+    "heading": null,
+    "text": "… sabed: que sois aquí venidos para rogaros encarecidamente que considereis que nuestro dios y vuestro padre y madre de todos, debaxo de cuyo amparo estamos, ques Vizilopochtli, no tiene casa ni donde pueda ser honrado; emos acordado de hacer un suntuoso templo dedicado á su nombre y al de todos nuestros dioses: …"
+   },
+   {
+    "page": "144",
+    "heading": null,
+    "text": "… de manera que por todos eran quinientos chalcas, los quales los lleuaron á México, y luego otro dia que llegaron, con parecer de Tlacaelel y del rey, sin mas detenimiento fueron sacrificados á su dios Vitzilopochtli, cumpliendo el voto que auia hecho, y ensangrentaron el templo con la sangre de quinientos hombres, …"
+   }
+  ]
+ },
+ {
+  "id": "D20",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. XVIII",
+  "folio": null,
+  "page": "vol. 1, pp. 160, 163",
+  "locator": "Historia, cap. XVIII; ed. Ramírez, vol. 1, pp. 160, 163",
+  "title": "Tepeaca comes to adore the god",
+  "tags": [
+   "war",
+   "empire"
+  ],
+  "themes": [
+   "War",
+   "Tribute & imperial mission"
+  ],
+  "episode": [
+   "War, conquest and empire"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "Tepeaca and neighbouring towns are ordered to go to Mexico to recognise and adore the god. Their lords are greeted in the name of the god 'who draws all nations to himself'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. XVIII, pp. 160, 163.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n179",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 160",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n179"
+   },
+   {
+    "label": "Internet Archive, vol. 1, p. 163",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n182"
+   }
+  ],
+  "images": [],
+  "related": [
+   "D18",
+   "D22",
+   "D17"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. XVIII",
+   "short": "Hist. cap. XVIII",
+   "pg": "160, 163"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "160",
+    "heading": null,
+    "text": "… lo mesmo hicieron los de Tecalli y los de Cuauhtinchan y los de Ecatzinco, que no menos ricos y grandes eran aquellos pueblos, á todos los quales les mandaron fuesen á reconocer y adorar á su dios Vitzilopochtli á México y á dalle la obediencia como á Supremo Señor."
+   },
+   {
+    "page": "163",
+    "heading": null,
+    "text": "… seas muy bien allado: descansá del trauajo pasado y padecido: aquí son venidos tus deudos y parientes, los señores de Tepeaca, á adorar á Vitzilopochtli, el qual allega y trae á sí á todas las naciones, y yo, como sieruo suyo, vengo á le servir y traigo todos los mis vasallos y sieruos á que le adoren y le reconozcan por tal señor, …"
+   }
+  ]
+ },
+ {
+  "id": "D21",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. XX",
+  "folio": null,
+  "page": "vol. 1, p. 176",
+  "locator": "Historia, cap. XX; ed. Ramírez, vol. 1, p. 176",
+  "title": "Sacrificers dressed as the gods",
+  "tags": [
+   "sacr",
+   "image"
+  ],
+  "themes": [
+   "Sacrifice & offerings",
+   "Statue, images & impersonators"
+  ],
+  "episode": [
+   "Statue, images and attire"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "Puestos allí, salieron luego los sacrificadores y puestos en su órden, conforme á la dignidad de su oficio; es de sauer que todos venian vestidos en áuito de los dioses: uno venia vestido con el traje de ydolo Vitzilopochtli, el otro en el áuito de Quetzatcoatl, otro en el de Toci, otro en el áuito de Yopi, otro en el de Opochtzin, otro en el áuito de Totec, y otro en el áuito de Itzpapalotl: otro venia en el áuito de tigre, otro en áuito de leon, otro en áuito de águila.",
+  "summary_en": "The sacrificers come out dressed as gods, one of them in the costume of Vitzilopochtli, others as Quetzalcoatl, Toci, Yopi, Opochtzin, Totec and Itzpapalotl.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. XX, p. 176.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n195",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 176",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n195"
+   }
+  ],
+  "images": [],
+  "related": [
+   "D23",
+   "D28",
+   "D13"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. XX",
+   "short": "Hist. cap. XX",
+   "pg": "176"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "176",
+    "heading": null,
+    "text": "Puestos allí, salieron luego los sacrificadores y puestos en su órden, conforme á la dignidad de su oficio; es de sauer que todos venian vestidos en áuito de los dioses: uno venia vestido con el traje de ydolo Vitzilopochtli, el otro en el áuito de Quetzatcoatl, otro en el de Toci, otro en el áuito de Yopi, otro en el de Opochtzin, otro en el áuito de Totec, y otro en el áuito de Itzpapalotl: otro venia en el áuito de tigre, otro en áuito de leon, otro en áuito de águila."
+   }
+  ]
+ },
+ {
+  "id": "D22",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. XXI",
+  "folio": null,
+  "page": "vol. 1, pp. 182, 186",
+  "locator": "Historia, cap. XXI; ed. Ramírez, vol. 1, pp. 182, 186",
+  "title": "War on Ahuilizapan for scorning the god",
+  "tags": [
+   "war"
+  ],
+  "themes": [
+   "War"
+  ],
+  "episode": [
+   "War, conquest and empire"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "Ahuilizapan is accused of scorning the god by stopping the messengers sent for sea shells and live turtles for his service. Captives are later led before the god's feet, where they eat earth.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. XXI, pp. 182, 186.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n201",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 182",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n201"
+   },
+   {
+    "label": "Internet Archive, vol. 1, p. 186",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n205"
+   }
+  ],
+  "images": [],
+  "related": [
+   "D20",
+   "D24",
+   "D18"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. XXI",
+   "short": "Hist. cap. XXI",
+   "pg": "182, 186"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "182",
+    "heading": null,
+    "text": "… aueis de sauer que an menospreciado los de Auiliçapan y toda aquella prouincia de la costa, á vuestro dios Vitzilopochtli, para cuyo seruicio enviáuamos por caracoles grandes y por algunas ycoteas vivas y otros juguetes de los que se crian en la mar, y no solamente no dexaron llegar á nuestros mensageros á Cempoala, pero á ellos y á todos los mercaderes mataron …"
+   },
+   {
+    "page": "186",
+    "heading": null,
+    "text": "… los viejos de los templos salieron con la órden dicha á reciuir á los presos y á los señores, haciendo las cerimonias de encensallos y hacelles la plática acostumbrada y llevallos delante de los piés del ydolo Vitzilopochtli, donde hacian aquella cerimonia de comer tierra con el dedo medio, y luego de allí los lleuaban delante de Monteçuma, …"
+   }
+  ]
+ },
+ {
+  "id": "D23",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. XXIII",
+  "folio": null,
+  "page": "vol. 1, pp. 196–197",
+  "locator": "Historia, cap. XXIII; ed. Ramírez, vol. 1, pp. 196–197",
+  "title": "The paper serpent at the Cuauhxicalli feast",
+  "tags": [
+   "sacr",
+   "image"
+  ],
+  "themes": [
+   "Sacrifice & offerings",
+   "Statue, images & impersonators"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "Acauado el sacrificio sacaron del lugar de donde estaua Vitzilopochtli una como serpiente hecha de papel, revuelta en un palo, todo de plumas, que oy en dia la e visto sacar en algunos bayles de México y de junto á México, y sacada aquella culebra, retuerta en aquel palo, trayala un sacerdote, encendíala y rodeaba la piedra á la redonda ençensándola con aquel humo, …",
+  "summary_en": "After the sacrifice a feathered paper serpent wound on a pole is brought from the god's place, lit and carried around the stone; Durán says he has seen it in dances of his own day.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. XXIII, pp. 196–197.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n215",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 196",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n215"
+   }
+  ],
+  "images": [
+   "DUR-p513"
+  ],
+  "related": [
+   "D21",
+   "D28",
+   "D30"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. XXIII",
+   "short": "Hist. cap. XXIII",
+   "pg": "196–197"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "196–197",
+    "heading": null,
+    "text": "Acauado el sacrificio sacaron del lugar de donde estaua Vitzilopochtli una como serpiente hecha de papel, revuelta en un palo, todo de plumas, que oy en dia la e visto sacar en algunos bayles de México y de junto á México, y sacada aquella culebra, retuerta en aquel palo, trayala un sacerdote, encendíala y rodeaba la piedra á la redonda ençensándola con aquel humo, …"
+   }
+  ]
+ },
+ {
+  "id": "D24",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. XXIV",
+  "folio": null,
+  "page": "vol. 1, pp. 206–207",
+  "locator": "Historia, cap. XXIV; ed. Ramírez, vol. 1, pp. 206–207",
+  "title": "Cuetlaxtla's lords before the god's image",
+  "tags": [
+   "war"
+  ],
+  "themes": [
+   "War"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "Monteçuma se lo agradeció, y saliendo de la presencia del rey fuéronse al templo, y allí llegando ante la imágen de Vitzilopochtli puestos en colochillas, tomaron con el dedo de la tierra santa y comiéronla y luego ofrecieron delante del ydolo gran ofrenda de mantas de á veinte braças y de plumas y de algodon, y luego joyas y piedras ricas blancas y coloradas …",
+  "summary_en": "Visiting lords go to the temple, eat earth before the god's image and offer mantles, feathers, cotton and jewels.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. XXIV, pp. 206–207.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n225",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 206",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n225"
+   }
+  ],
+  "images": [],
+  "related": [
+   "D22",
+   "D20",
+   "D28"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. XXIV",
+   "short": "Hist. cap. XXIV",
+   "pg": "206–207"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "206–207",
+    "heading": null,
+    "text": "Monteçuma se lo agradeció, y saliendo de la presencia del rey fuéronse al templo, y allí llegando ante la imágen de Vitzilopochtli puestos en colochillas, tomaron con el dedo de la tierra santa y comiéronla y luego ofrecieron delante del ydolo gran ofrenda de mantas de á veinte braças y de plumas y de algodon, y luego joyas y piedras ricas blancas y coloradas …"
+   }
+  ]
+ },
+ {
+  "id": "D25",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. XXV",
+  "folio": null,
+  "page": "vol. 1, p. 213",
+  "locator": "Historia, cap. XXV; ed. Ramírez, vol. 1, p. 213",
+  "title": "Tribute as the office left by the god",
+  "tags": [
+   "empire"
+  ],
+  "themes": [
+   "Tribute & imperial mission"
+  ],
+  "episode": [
+   "War, conquest and empire"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "… lo qual ganaron con su sudor y trauaxo y con la fuerza de su pecho y de su caueça y braço, sujetando todas las naciones y trayéndolas en perpetua esclavonía y seruidumbre; el qual exercicio y oficio les dexó el dios Vitzilopochtli, prometiéndoles su fauor y ayuda.",
+  "summary_en": "Tribute is presented as won by Mexica effort and as the office left to them by the god, who promised his favour.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. XXV, p. 213.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n232",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 213",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n232"
+   }
+  ],
+  "images": [],
+  "related": [
+   "D27",
+   "D20",
+   "D15"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. XXV",
+   "short": "Hist. cap. XXV",
+   "pg": "213"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "213",
+    "heading": null,
+    "text": "… lo qual ganaron con su sudor y trauaxo y con la fuerza de su pecho y de su caueça y braço, sujetando todas las naciones y trayéndolas en perpetua esclavonía y seruidumbre; el qual exercicio y oficio les dexó el dios Vitzilopochtli, prometiéndoles su fauor y ayuda."
+   }
+  ]
+ },
+ {
+  "id": "D26",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. XXVII",
+  "folio": null,
+  "page": "vol. 1, pp. 219, 223, 227–228",
+  "locator": "Historia, cap. XXVII; ed. Ramírez, vol. 1, pp. 219, 223, 227–228",
+  "title": "Expedition to Aztlan and Coatlicue, the god's mother",
+  "tags": [
+   "migr",
+   "coatlicue",
+   "euhem"
+  ],
+  "themes": [
+   "Migration",
+   "Coatlicue & Aztlan",
+   "The god as a man; polemic"
+  ],
+  "episode": [
+   "Motecuhzoma I's expedition to Aztlan and Coatlicue"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "Motecuhzoma I sends envoys to find the place where the god was born. Coatlicue, his mother, laments that he has left; the envoys report that he was to be expelled after a set time and return there.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. XXVII, pp. 219, 223, 227–228.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n238",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 219",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n238"
+   },
+   {
+    "label": "Internet Archive, vol. 1, p. 223",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n242"
+   },
+   {
+    "label": "Internet Archive, vol. 1, p. 227",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n246"
+   }
+  ],
+  "images": [],
+  "related": [
+   "D04",
+   "D69",
+   "D07"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. XXVII",
+   "short": "Hist. cap. XXVII",
+   "pg": "219, 223, 227–228"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "219",
+    "heading": null,
+    "text": "… pues no van á conquistar, sino á saber y ver donde auitaron y moraron nuestros padres y antepasados y el lugar donde nació nuestro dios Vitzilopochtli; y para esto antes auias de buscar bruxos ó encantadores y hechiceros que con sus encantamientos y hechicerías descubriesen estos lugares, …"
+   },
+   {
+    "page": "223",
+    "heading": null,
+    "text": "… traya la cara tan llena de suciedad y negra, que parecia cosa del infierno, y llorando amargamente les dixo a los mexicanos: seais bien venidos, hijos mios: auis de sauer que despues que se fué vuestro dios y mi hijo Vitzilopochtli, deste lugar, estoy en llanto y tristeça …"
+   },
+   {
+    "page": "227–228",
+    "heading": null,
+    "text": "… cómo en aquella tierra eran vivos todos los que sus antepasados auian dexado y de las quexas grandes que Coatlicue tenia de Vitzilopochtli su hijo, y de cómo lo esperaua y lo que le dexó dicho, que en cumpliéndose cierto tiempo auia de ser echado desta tierra y que se auia de volver á aquel lugar, porque por la mesma órden que auia de sujetar las naciones, por esa mesma órden le auian de ser quitadas y priuado del dominio y señorío que sobre ellas tenia."
+   }
+  ]
+ },
+ {
+  "id": "D27",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. XXVIII",
+  "folio": null,
+  "page": "vol. 1, pp. 232, 234, 238",
+  "locator": "Historia, cap. XXVIII; ed. Ramírez, vol. 1, pp. 232, 234, 238",
+  "title": "Temple completion and the god's world mission",
+  "tags": [
+   "temple",
+   "empire"
+  ],
+  "themes": [
+   "Temple & precinct",
+   "Tribute & imperial mission"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "A speech says the god was sent to subject the whole world. Temple servants called petlacontzitzquique carry feather insignia showing the temple is his, and warriors 'buy' jewels and feathers with their blood for his service.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. XXVIII, pp. 232, 234, 238.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n251",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 232",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n251"
+   },
+   {
+    "label": "Internet Archive, vol. 1, p. 234",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n253"
+   },
+   {
+    "label": "Internet Archive, vol. 1, p. 238",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n257"
+   }
+  ],
+  "images": [],
+  "related": [
+   "D25",
+   "D29",
+   "D20"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. XXVIII",
+   "short": "Hist. cap. XXVIII",
+   "pg": "232, 234, 238"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "232",
+    "heading": null,
+    "text": "… no es justo que lo que pudiéremos hacer en nuestros dias, con honra y gloria nuestra, lo dexemos para que la gane el que viniere: ya saueis que fué inviado nuestro dios, el admirable Vitzilopochtli, para sujetar á todo este mundo, como veis que lo ha sujetado ya: con su poder sustenta á toda la mayor parte de la tierra, da y reparte de sus bienes y grandeças, como veis; …"
+   },
+   {
+    "page": "234",
+    "heading": null,
+    "text": "… á otros llamauan petlacontzitzquique, que quiere decir, los que tenian los vasos y insinias diuinas, que eran unas mangas de plumas muy ricas, que eran como mangas de cruz y eran como guiones ó muestras de que aquel templo era de Vitzilopochtli."
+   },
+   {
+    "page": "238",
+    "heading": null,
+    "text": "… y exércitos acudan á estas ferias á comprar con su sangre y con la caueça y con su coraçon y vida las piedras preciosas y esmeraldas y rubies y las plumas anchas y relumbrantes, largas y bien puestas, para el seruicio del almirable Vitzilopochtli."
+   }
+  ]
+ },
+ {
+  "id": "D28",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. XXIX",
+  "folio": null,
+  "page": "vol. 1, p. 240",
+  "locator": "Historia, cap. XXIX; ed. Ramírez, vol. 1, p. 240",
+  "title": "The flower war: victims for the god",
+  "tags": [
+   "sacr",
+   "war"
+  ],
+  "themes": [
+   "Sacrifice & offerings",
+   "War"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "… para que los hijos de los grandes no estuviesen uciosos y el exercicio militar no se perdiese; y que lo que mas á esto le mouia era la honra y ençalçamiento de su dios Vitzilopochtli, el qual, pues tenia ya templo, era justo uviese vítimas que ofrecerle, y que ningunas le eran tan agradables como las de Tlaxcala y Vexotzinco y Cholula y Atlixco y Tecoac y Tliliuhquitepec, las quales seis ciudades elexia para su seruicio y comida, …",
+  "summary_en": "The flower war is justified by the honour of the god: now that he has a temple he needs victims, and none please him more than those of six named cities.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. XXIX, p. 240.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n259",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 240",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n259"
+   }
+  ],
+  "images": [],
+  "related": [
+   "D30",
+   "D31",
+   "D24"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. XXIX",
+   "short": "Hist. cap. XXIX",
+   "pg": "240"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "240",
+    "heading": null,
+    "text": "… para que los hijos de los grandes no estuviesen uciosos y el exercicio militar no se perdiese; y que lo que mas á esto le mouia era la honra y ençalçamiento de su dios Vitzilopochtli, el qual, pues tenia ya templo, era justo uviese vítimas que ofrecerle, y que ningunas le eran tan agradables como las de Tlaxcala y Vexotzinco y Cholula y Atlixco y Tecoac y Tliliuhquitepec, las quales seis ciudades elexia para su seruicio y comida, …"
+   }
+  ]
+ },
+ {
+  "id": "D29",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. XXXI",
+  "folio": null,
+  "page": "vol. 1, pp. 251–252",
+  "locator": "Historia, cap. XXXI; ed. Ramírez, vol. 1, pp. 251–252",
+  "title": "Motecuhzoma I: the temple built is enough",
+  "tags": [
+   "temple"
+  ],
+  "themes": [
+   "Temple & precinct"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "… pues justo será que nuestros hijos gocen del premio destos trauajos, y que desde luego los dexemos en ylado para que la nacion mexicana, siendo como es tan belicosa, no se atreva despues de nuestros dias á hacer lo contrario; y bastaba auer hecho y edificado el templo á nuestro dios Vitzilopochtli para que la nacion mexicana nos fuera grata y conocida en leuantar nuestros hijos y generacion.",
+  "summary_en": "It is argued that building the god's temple is enough to make the Mexica nation known.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. XXXI, pp. 251–252.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n270",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 251",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n270"
+   }
+  ],
+  "images": [
+   "DUR-p515"
+  ],
+  "related": [
+   "D27",
+   "D36",
+   "D37"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. XXXI",
+   "short": "Hist. cap. XXXI",
+   "pg": "251–252"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "251–252",
+    "heading": null,
+    "text": "… pues justo será que nuestros hijos gocen del premio destos trauajos, y que desde luego los dexemos en ylado para que la nacion mexicana, siendo como es tan belicosa, no se atreva despues de nuestros dias á hacer lo contrario; y bastaba auer hecho y edificado el templo á nuestro dios Vitzilopochtli para que la nacion mexicana nos fuera grata y conocida en leuantar nuestros hijos y generacion."
+   }
+  ]
+ },
+ {
+  "id": "D30",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. XXXIV",
+  "folio": null,
+  "page": "vol. 1, pp. 268–269, 269",
+  "locator": "Historia, cap. XXXIV; ed. Ramírez, vol. 1, pp. 268–269, 269",
+  "title": "Tlatelolco: the god's altar and statue",
+  "tags": [
+   "war",
+   "image"
+  ],
+  "themes": [
+   "War",
+   "Statue, images & impersonators"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "At the fall of Tlatelolco, Moquihuix and Teconal take refuge at the altar of the god. The victors order the god's statue removed and the temple made a dung-heap.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. XXXIV, pp. 268–269, 269.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n287",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 268",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n287"
+   },
+   {
+    "label": "Internet Archive, vol. 1, p. 269",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n288"
+   }
+  ],
+  "images": [
+   "DUR-p519"
+  ],
+  "related": [
+   "D28",
+   "D32",
+   "D33"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. XXXIV",
+   "short": "Hist. cap. XXXIV",
+   "pg": "268–269, 269"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "268–269",
+    "heading": null,
+    "text": "… el rey subió á lo alto del templo con otros caualleros suyos, aunque con mucho trauajo por la mucha resistencia que halló; pero cuando subió halló que Moquiuix y Teconal se auian acogido al altar donde estaua Vitzilopochtli."
+   },
+   {
+    "page": "269",
+    "heading": null,
+    "text": "… y que con esta condicion los perdonaria, y que luego quitasen la estatua de Vitzilopochtli, porque queria que aquel templo fuese secreta y muladar de los mexicanos, como ellos auian jurado de hacer el de la ciudad de México; …"
+   }
+  ]
+ },
+ {
+  "id": "D31",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. XXXV",
+  "folio": null,
+  "page": "vol. 1, p. 280",
+  "locator": "Historia, cap. XXXV; ed. Ramírez, vol. 1, p. 280",
+  "title": "Axayacatl before the god's statue",
+  "tags": [
+   "rulers",
+   "sacr"
+  ],
+  "themes": [
+   "Rulers & the god",
+   "Sacrifice & offerings"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "… le metieron en la ciudad con gran regocijo y fiesta, qual á otro Rey no se le auia hecho; y yendo derecho al templo fué ante la estatua de Vitzilopochtli á dar gracias á su dios de la vitoria que le auia dado, y de auelle librado de la muerte y manos de sus enemigos.",
+  "summary_en": "Axayacatl returns in triumph and goes straight to the god's statue to give thanks for the victory.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. XXXV, p. 280.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n299",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 280",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n299"
+   }
+  ],
+  "images": [
+   "DUR-p519"
+  ],
+  "related": [
+   "D32",
+   "D33",
+   "D28"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. XXXV",
+   "short": "Hist. cap. XXXV",
+   "pg": "280"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "280",
+    "heading": null,
+    "text": "… le metieron en la ciudad con gran regocijo y fiesta, qual á otro Rey no se le auia hecho; y yendo derecho al templo fué ante la estatua de Vitzilopochtli á dar gracias á su dios de la vitoria que le auia dado, y de auelle librado de la muerte y manos de sus enemigos."
+   }
+  ]
+ },
+ {
+  "id": "D32",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. XXXVIII",
+  "folio": null,
+  "page": "vol. 1, pp. 300, 301",
+  "locator": "Historia, cap. XXXVIII; ed. Ramírez, vol. 1, pp. 300, 301",
+  "title": "Funeral rites: impersonators of the gods",
+  "tags": [
+   "sacr",
+   "image"
+  ],
+  "themes": [
+   "Sacrifice & offerings",
+   "Statue, images & impersonators"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "Tlacaelel welcomes the warriors to the city 'where you serve your god Vitzilopochtli'. At the sacrifice the god is among the deities whose impersonators act as sacrificers.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. XXXVIII, pp. 300, 301.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n319",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 300",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n319"
+   },
+   {
+    "label": "Internet Archive, vol. 1, p. 301",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n320"
+   }
+  ],
+  "images": [
+   "DUR-p521"
+  ],
+  "related": [
+   "D31",
+   "D33",
+   "D30"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. XXXVIII",
+   "short": "Hist. cap. XXXVIII",
+   "pg": "300, 301"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "300",
+    "heading": null,
+    "text": "… donde Tlacaelel los recibió con mucho amor y les dixo: hijos mios, seais bien venidos á vuestra ciudad, donde teneis vuestra morada entre estos espadañales y cañaberales, donde seruís á vuestro dios Vitzilopochtli: descansá y tomá alivio de vuestros trauajos: …"
+   },
+   {
+    "page": "301",
+    "heading": null,
+    "text": "… y luego su coadjutor Tlacaelel; y luego los que representauan los dioses todos, como eran Quetzalcoatl y Tlaloc, Opochtli, Itzpapalotl, Youalaua, Apantecutli, Vitzilopochtli, y Toci, Ciuacoatl, Izquitecatl, Ycnopilli, Mixcoatl, Tepuztecatl, vestidos todos estos dioses para sacrificar encima de la piedra, todos subidos."
+   }
+  ]
+ },
+ {
+  "id": "D33",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. XXXIX",
+  "folio": null,
+  "page": "vol. 1, pp. 306, 307, 311",
+  "locator": "Historia, cap. XXXIX; ed. Ramírez, vol. 1, pp. 306, 307, 311",
+  "title": "Axayacatl's funeral and Tizoc's accession",
+  "tags": [
+   "rulers",
+   "image"
+  ],
+  "themes": [
+   "Rulers & the god",
+   "Statue, images & impersonators"
+  ],
+  "episode": [
+   "Rulers: election, coronation and the god"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "For the royal funeral the corpse is dressed in feathers 'with which he represented the god', and the effigy is burnt before the idol. The successor is told he inherits the seat of Quetzalcoatl, Topiltzin and the god only on loan.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. XXXIX, pp. 306, 307, 311.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n325",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 306",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n325"
+   },
+   {
+    "label": "Internet Archive, vol. 1, p. 307",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n326"
+   },
+   {
+    "label": "Internet Archive, vol. 1, p. 311",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n330"
+   }
+  ],
+  "images": [
+   "DUR-p523"
+  ],
+  "related": [
+   "D32",
+   "D31",
+   "D35"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. XXXIX",
+   "short": "Hist. cap. XXXIX",
+   "pg": "306, 307, 311"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "306",
+    "heading": null,
+    "text": "… y poníanle unas plumas que llaman ichcaxochitl, que quiere decir flor de algodon, y otras que llaman malacaquetzalli, que quiere decir plumas ahusadas, y un peto de plumas colgado al pecho, y cubríanle con una ropa muy galana, con la qual representaua al dios Vitzilopochtli."
+   },
+   {
+    "page": "307",
+    "heading": null,
+    "text": "Luego hecho esto, los mas principales alçauan aquella estatua y lleuábanla delante del ydolo Vitzilopochtli y ponian el cuerpo muerto junto á él y pegáuanle fuego, y mientras ardia andauan á la redonda del unos atiçadores, que eran diputados para aquel oficio, con unos palos meneando la lumbre para que ardiese presto."
+   },
+   {
+    "page": "311",
+    "heading": null,
+    "text": "… muy poderoso señor y valeroso mancebo: heredado as el estrado real de muy ricas y hermosas plumas y el aposento de piedras preciosas que dexó el dios Quetzacoatl y el gran Topiltzin y del marauilloso y admirable Vitzilopochtli, el qual no se te da mas de prestado, no para siempre, sino por algun tiempo."
+   }
+  ]
+ },
+ {
+  "id": "D34",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. XL",
+  "folio": null,
+  "page": "vol. 1, pp. 315, 322",
+  "locator": "Historia, cap. XL; ed. Ramírez, vol. 1, pp. 315, 322",
+  "title": "Captives and dead returned before the god",
+  "tags": [
+   "sacr",
+   "war"
+  ],
+  "themes": [
+   "Sacrifice & offerings",
+   "War"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "The elders weep at the god's feet for the warriors who died for his honour and who now dwell in the house of the sun. At a royal funeral the body, dressed as four gods, is burnt before the god's statue.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. XL, pp. 315, 322.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n334",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 315",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n334"
+   },
+   {
+    "label": "Internet Archive, vol. 1, p. 322",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n341"
+   }
+  ],
+  "images": [
+   "DUR-p523"
+  ],
+  "related": [
+   "D32",
+   "D31",
+   "D37"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. XL",
+   "short": "Hist. cap. XL",
+   "pg": "315, 322"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "315",
+    "heading": null,
+    "text": "… así llorando los unos y los otros, venian hasta el templo, y los viejos hasta llegar allí á los piés de Vitzilopochtli venian diciendo á voces: ó desdichados mexicanos, que dexaste á vuestra ciudad de México para no vella mas; pero qué se a de hacer, pues fuistes al exercicio de la muerte por honra de vuestro dios Vitzilopochtli, y allá fuistes todos asidos de las manos á goçar y á ver el modo que tiene la casa del sol, delante de quien andais volando: …"
+   },
+   {
+    "page": "322",
+    "heading": null,
+    "text": "Lo que ay que notar deste entierro es, que despues de auer vestido al cuerpo en semejança de los quatro dioses, al tiempo de quemalle delante de la estatua de Vitzilopochtli, los que salieron á atiçar el fuego salieron en cueros, todos embijados de negro y las caras tiznadas con tizne muy negro …"
+   }
+  ]
+ },
+ {
+  "id": "D35",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. XLI",
+  "folio": null,
+  "page": "vol. 1, pp. 328, 329",
+  "locator": "Historia, cap. XLI; ed. Ramírez, vol. 1, pp. 328, 329",
+  "title": "Tizoc's office: sustaining the world like the god",
+  "tags": [
+   "rulers"
+  ],
+  "themes": [
+   "Rulers & the god"
+  ],
+  "episode": [
+   "Rulers: election, coronation and the god"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "The new king is told he takes on the god's office of sustaining the world. Dressed and crowned, he is carried before the god's image.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. XLI, pp. 328, 329.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n347",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 328",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n347"
+   },
+   {
+    "label": "Internet Archive, vol. 1, p. 329",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n348"
+   }
+  ],
+  "images": [
+   "DUR-p525"
+  ],
+  "related": [
+   "D33",
+   "D38",
+   "D31"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. XLI",
+   "short": "Hist. cap. XLI",
+   "pg": "328, 329"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "328",
+    "heading": null,
+    "text": "… este dado una llaue para que sepas y deprendas á abrir y á cerrar: tomas el mesmo cargo que tiene el dios Vitzilopochtli de prouer y sustentar esta machina mundial en lo que toca al sustento de la comida y bebida, pues están puestos los ojos en tí las quatro partes del mundo: …"
+   },
+   {
+    "page": "329",
+    "heading": null,
+    "text": "Acauado de vestille y coronalle y de dalle todas las ynsinias reales, lo tomaron los grandes en los hombros y lo lleuaron delante la imágen de Vitzilopochtli, donde hiço su estacion y sacrificio, y en las otras quatro partes que del pasado rey diximos, …"
+   }
+  ]
+ },
+ {
+  "id": "D36",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. XLIII",
+  "folio": null,
+  "page": "vol. 1, p. 349",
+  "locator": "Historia, cap. XLIII; ed. Ramírez, vol. 1, p. 349",
+  "title": "Invitation to the temple's dedication",
+  "tags": [
+   "temple"
+  ],
+  "themes": [
+   "Temple & precinct"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "… le dixeron cómo ellos eran mexicanos y que venian de parte del rey Auitzotl de México á suplicalle se allase en la solenidad del templo y del dios Vitzilopochtli, cuya casa era acauada, y questo con toda seguridad y treguas; …",
+  "summary_en": "Ahuitzotl's envoys invite an enemy ruler to the dedication of the god's temple under safe-conduct.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. XLIII, p. 349.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n368",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 349",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n368"
+   }
+  ],
+  "images": [
+   "DUR-p525"
+  ],
+  "related": [
+   "D37",
+   "D27",
+   "D39"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. XLIII",
+   "short": "Hist. cap. XLIII",
+   "pg": "349"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "349",
+    "heading": null,
+    "text": "… le dixeron cómo ellos eran mexicanos y que venian de parte del rey Auitzotl de México á suplicalle se allase en la solenidad del templo y del dios Vitzilopochtli, cuya casa era acauada, y questo con toda seguridad y treguas; …"
+   }
+  ]
+ },
+ {
+  "id": "D37",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. XLIV",
+  "folio": null,
+  "page": "vol. 1, pp. 356–357, 358",
+  "locator": "Historia, cap. XLIV; ed. Ramírez, vol. 1, pp. 356–357, 358",
+  "title": "The dedication sacrifice before the statue (1487)",
+  "tags": [
+   "temple",
+   "sacr"
+  ],
+  "themes": [
+   "Temple & precinct",
+   "Sacrifice & offerings"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "At the temple dedication four lines of captives go to four sacrificial stones, the principal one before the god's statue. A speech says the wealth they enjoy is enjoyed by permission of the god.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. XLIV, pp. 356–357, 358.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n375",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 356",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n375"
+   },
+   {
+    "label": "Internet Archive, vol. 1, p. 358",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n377"
+   }
+  ],
+  "images": [
+   "DUR-p527"
+  ],
+  "related": [
+   "D36",
+   "D39",
+   "D34"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. XLIV",
+   "short": "Hist. cap. XLIV",
+   "pg": "356–357, 358"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "356–357",
+    "heading": null,
+    "text": "… Estas quatro rengleras y cada una dellas venian fronteros de quatro sacrificaderos que para quatro señores auia adereçados; el primero y principal quera delante de la estatua del ydolo Vitzilopochtli, cuya dedicacion de templo y renovacion se celebraua, era donde el rey de México Auitzotl auia de sacrificar: …"
+   },
+   {
+    "page": "358",
+    "heading": null,
+    "text": "… el qual es auido y adquirido por la fuerça y valor de nuestro poderoso braço, no hurtado ni auido con mala guerra, sino muriendo como valerosos, poniendo el pecho y caueça á qualquier peligro y trauajo, de lo qual goçamos por permision de nuestro dios Vitzilopochtli."
+   }
+  ]
+ },
+ {
+  "id": "D38",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. XLVII",
+  "folio": null,
+  "page": "vol. 1, pp. 376, 377",
+  "locator": "Historia, cap. XLVII; ed. Ramírez, vol. 1, pp. 376, 377",
+  "title": "Ahuitzotl's prayer and offering to the god",
+  "tags": [
+   "rulers",
+   "image"
+  ],
+  "themes": [
+   "Rulers & the god",
+   "Statue, images & impersonators"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "The king beheads quail before the god's statue and draws his own blood, then prays to the 'mighty and heroic Vitzilopochtli' who led them to this place for war.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. XLVII, pp. 376, 377.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n395",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 376",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n395"
+   },
+   {
+    "label": "Internet Archive, vol. 1, p. 377",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n396"
+   }
+  ],
+  "images": [
+   "DUR-p529"
+  ],
+  "related": [
+   "D40",
+   "D35",
+   "D41"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. XLVII",
+   "short": "Hist. cap. XLVII",
+   "pg": "376, 377"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "376",
+    "heading": null,
+    "text": "… y derramando la sangre al pié del altar, echaua el cuerpo al pié de los dioses, especialmente delante de la estatua de Vitzilopochtli, ante quien se ofrecian estas ostias pacíficas; …"
+   },
+   {
+    "page": "377",
+    "heading": null,
+    "text": "… pues sujetastes aquellas bárbaras naciones tan apartadas y remotas, debaxo de mi mando y señorío: tú lo ganaste, todo es tuio, para tí se ganó y para honra y alabança tuia, y así ¡oh poderoso y haçañoso Vitzilopochtli! que para este effeto y exercicio militar nos encaminaste á este lugar, …"
+   }
+  ]
+ },
+ {
+  "id": "D39",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. XLIX",
+  "folio": null,
+  "page": "vol. 1, p. 391",
+  "locator": "Historia, cap. XLIX; ed. Ramírez, vol. 1, p. 391",
+  "title": "Greeting the water in the god's city",
+  "tags": [
+   "temple"
+  ],
+  "themes": [
+   "Temple & precinct"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "O diosa poderosa del agua: seas muy bien venida á tu ciudad, cuio protector y abogado es el dios Vitzilopochtli, prodigioso y admirable en sus azañas y hechos: mirá, señora y diosa poderosa, que vienes á ser favorable á los mexicanos tus siervos y á suplir sus miserias y necesidades en esta vida temporal que viuimos, …",
+  "summary_en": "The water brought into the city is greeted as a goddess welcomed to the city whose protector is the god.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. XLIX, p. 391.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n410",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 391",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n410"
+   }
+  ],
+  "images": [
+   "DUR-p531"
+  ],
+  "related": [
+   "D37",
+   "D36",
+   "D43"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. XLIX",
+   "short": "Hist. cap. XLIX",
+   "pg": "391"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "391",
+    "heading": null,
+    "text": "O diosa poderosa del agua: seas muy bien venida á tu ciudad, cuio protector y abogado es el dios Vitzilopochtli, prodigioso y admirable en sus azañas y hechos: mirá, señora y diosa poderosa, que vienes á ser favorable á los mexicanos tus siervos y á suplir sus miserias y necesidades en esta vida temporal que viuimos, …"
+   }
+  ]
+ },
+ {
+  "id": "D40",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. LI",
+  "folio": null,
+  "page": "vol. 1, pp. 406, 408",
+  "locator": "Historia, cap. LI; ed. Ramírez, vol. 1, pp. 406, 408",
+  "title": "Ahuitzotl's funeral at the god's feet",
+  "tags": [
+   "rulers",
+   "sacr"
+  ],
+  "themes": [
+   "Rulers & the god",
+   "Sacrifice & offerings"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "A lament for Ahuitzotl recalls the guests who came to the god's greatness. His body is carried to the god's feet while funeral music plays.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. LI, pp. 406, 408.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n425",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 406",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n425"
+   },
+   {
+    "label": "Internet Archive, vol. 1, p. 408",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n427"
+   }
+  ],
+  "images": [
+   "DUR-p533"
+  ],
+  "related": [
+   "D41",
+   "D38",
+   "D42"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. LI",
+   "short": "Hist. cap. LI",
+   "pg": "406, 408"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "406",
+    "heading": null,
+    "text": "… donde te era forçoso ospedar y recibir á los que acudian á la grandeza del dios Vitzilopochtli y á esta insigne ciudad: as dexado guerfanos á los señores y grandes de tu Reyno y á los viejos y viejas, guerfanos y viudas y á todos los pobres que tenian puestos los ojos en tí para remedio de su pobreça: …"
+   },
+   {
+    "page": "408",
+    "heading": null,
+    "text": "Luego que llegó el cuerpo á los piés del ydolo Vitzilopochtli tocaron los ynstrumentos funerales, aquellos tañedores que tenian este oficio, los quales tocauan un son muy diferente del que se tocaua en las fiestas y solenidades."
+   }
+  ]
+ },
+ {
+  "id": "D41",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. LVI",
+  "folio": null,
+  "page": "vol. 1, p. 450",
+  "locator": "Historia, cap. LVI; ed. Ramírez, vol. 1, p. 450",
+  "title": "Thanks to the god after the Quetzaltepec war",
+  "tags": [
+   "war",
+   "rulers"
+  ],
+  "themes": [
+   "War",
+   "Rulers & the god"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "… donde Monteçuma hiço su ordinario sacrificio de sangrar sus orejas y molledos y espinillas, y hiço gracias al dios Vitzilopochtli por la merced de la victoria.",
+  "summary_en": "Motecuhzoma II draws blood from his ears and limbs and thanks the god for the victory.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. LVI, p. 450.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n469",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 450",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n469"
+   }
+  ],
+  "images": [
+   "DUR-p537"
+  ],
+  "related": [
+   "D40",
+   "D42",
+   "D38"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. LVI",
+   "short": "Hist. cap. LVI",
+   "pg": "450"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "450",
+    "heading": null,
+    "text": "… donde Monteçuma hiço su ordinario sacrificio de sangrar sus orejas y molledos y espinillas, y hiço gracias al dios Vitzilopochtli por la merced de la victoria."
+   }
+  ]
+ },
+ {
+  "id": "D42",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. LVII",
+  "folio": null,
+  "page": "vol. 1, p. 454",
+  "locator": "Historia, cap. LVII; ed. Ramírez, vol. 1, p. 454",
+  "title": "Atlixco dead: statues burned before the god",
+  "tags": [
+   "sacr",
+   "war"
+  ],
+  "themes": [
+   "Sacrifice & offerings",
+   "War"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "Pero acauadas las osequias y llanto de las mugeres y cantos funerales, los grandes de la ciudad y de las demas prouincias tomaron aquellas estatuas en los hombros y las lleuaron ante el ydolo Vitzilopochtli, donde les pegaron fuego y mataron á todos aquellos esclavos que les auian ofrecido, y quemados juntamente con ellos, las ceniças se cogieron y las enterraron en el altar de las águilas, que ellos llamauan, que era junto á la piedra del sol, …",
+  "summary_en": "Statues of the dead from Atlixco are burnt before the god together with slaves, and the ashes are buried at the eagle altar beside the sun stone.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. LVII, p. 454.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n473",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 454",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n473"
+   }
+  ],
+  "images": [
+   "DUR-f168v",
+   "DUR-p539"
+  ],
+  "related": [
+   "D41",
+   "D40",
+   "D37"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. LVII",
+   "short": "Hist. cap. LVII",
+   "pg": "454"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "454",
+    "heading": null,
+    "text": "Pero acauadas las osequias y llanto de las mugeres y cantos funerales, los grandes de la ciudad y de las demas prouincias tomaron aquellas estatuas en los hombros y las lleuaron ante el ydolo Vitzilopochtli, donde les pegaron fuego y mataron á todos aquellos esclavos que les auian ofrecido, y quemados juntamente con ellos, las ceniças se cogieron y las enterraron en el altar de las águilas, que ellos llamauan, que era junto á la piedra del sol, …"
+   }
+  ]
+ },
+ {
+  "id": "D43",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. LVIII",
+  "folio": null,
+  "page": "vol. 1, pp. 456, 456",
+  "locator": "Historia, cap. LVIII; ed. Ramírez, vol. 1, pp. 456, 456",
+  "title": "The Coateocalli inside the god's precinct",
+  "tags": [
+   "temple",
+   "image"
+  ],
+  "themes": [
+   "Temple & precinct",
+   "Statue, images & impersonators"
+  ],
+  "episode": [
+   "Temple precinct (Coatepetl) and temple servants"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "Motecuhzoma II builds the Coateocalli, a temple for all the gods of the land, within the precinct of the god, where the houses of Acevedo now stand.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. LVIII, pp. 456, 456.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n475",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 456",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n475"
+   }
+  ],
+  "images": [
+   "DUR-p539"
+  ],
+  "related": [
+   "D44",
+   "D45",
+   "D39"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. LVIII",
+   "short": "Hist. cap. LVIII",
+   "pg": "456, 456"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "456",
+    "heading": "chapter heading",
+    "text": "De cómo Monteçuma mandó edificar el templo de Coatlan contenido con el de Vitzilopuchtli, que le llamauan Coateocalli, que quiere decir el templo de la culebra, que sin metáfora quiere decir, templo de Diversos Dioses, y de la insine fiesta que con muerte de muchos se hiço."
+   },
+   {
+    "page": "456",
+    "heading": null,
+    "text": "Parecióle al Rey Monteçuma que faltaua un templo que fuese conmemoriacion de todos los ydolos que en esta tierra adorauan, y movido con celo de religion mandó que se edificase, el qual se edificó contenido en el de Vitzilopuchtli, en el lugar que son agora las casas de Acevedo: llámanle Coateocalli, que quiere decir Casa de diversos dioses, á causa que toda la diversidad de dioses que auia en todos los pueblos y prouincias, los tenian allí allegados dentro de una sala, …"
+   }
+  ]
+ },
+ {
+  "id": "D44",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. LXIII",
+  "folio": null,
+  "page": "vol. 1, pp. 488–489, 489",
+  "locator": "Historia, cap. LXIII; ed. Ramírez, vol. 1, pp. 488–489, 489",
+  "title": "The comet and the god's impersonator",
+  "tags": [
+   "omens",
+   "image"
+  ],
+  "themes": [
+   "Omens",
+   "Statue, images & impersonators"
+  ],
+  "episode": [
+   "Omens before the conquest"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "Men doing a year of penance in the god's temple are described, along with a youth who serves as the god's likeness. Motecuhzoma II asks the god's likeness to interpret the comet.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. LXIII, pp. 488–489, 489.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n507",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 488",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n507"
+   },
+   {
+    "label": "Internet Archive, vol. 1, p. 489",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n508"
+   }
+  ],
+  "images": [
+   "DUR-f182r",
+   "DUR-p545"
+  ],
+  "related": [
+   "D45",
+   "D46",
+   "D43"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. LXIII",
+   "short": "Hist. cap. LXIII",
+   "pg": "488–489, 489"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "488–489",
+    "heading": null,
+    "text": "… á los quales llamauan Mocexiuhcauhque, que quiere decir, los que hacian penitencia y se abstenian de llegar á mugeres ni de ofender á dios por un año en el templo de Vitzilopochtli. Estaua un generoso mancebo por semejança del dios Vitzilopochtli, el qual se llamaua Tzocoztli."
+   },
+   {
+    "page": "489",
+    "heading": null,
+    "text": "Otro dia de mañana mandó llamar á la semejança de su dios Vitzilopochtli y díxole como él se auia querido satisfacer de lo que le auia dicho y como auia visto aquella noche la cometa; que le rogaba le declarase qué podia ser y qué sinificaba."
+   }
+  ]
+ },
+ {
+  "id": "D45",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. LXVIII",
+  "folio": null,
+  "page": "vol. 1, p. 526",
+  "locator": "Historia, cap. LXVIII; ed. Ramírez, vol. 1, p. 526",
+  "title": "Dream of the god's temple in flames",
+  "tags": [
+   "omens",
+   "temple"
+  ],
+  "themes": [
+   "Omens",
+   "Temple & precinct"
+  ],
+  "episode": [
+   "Conquest of 1519–1521",
+   "Omens before the conquest"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "As de saber que estas noches pasadas nos mostraron los Señores del Sueño, cómo el templo de Vitzilopochtli lo viamos arder á grandes y encendidas llamas, y que piedra por piedra se deshacia y caya sin quedar en él cosa enhiesta, y al mismo Vitzilopochtli lo viamos caido y derribado por esos suelos, y esto es lo que emos soñado.",
+  "summary_en": "Dreamers tell Motecuhzoma II that they saw the god's temple burn and the god himself cast down.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. LXVIII, p. 526.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n545",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 526",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n545"
+   }
+  ],
+  "images": [
+   "DUR-p549"
+  ],
+  "related": [
+   "D44",
+   "D60",
+   "D43"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. LXVIII",
+   "short": "Hist. cap. LXVIII",
+   "pg": "526"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "526",
+    "heading": null,
+    "text": "As de saber que estas noches pasadas nos mostraron los Señores del Sueño, cómo el templo de Vitzilopochtli lo viamos arder á grandes y encendidas llamas, y que piedra por piedra se deshacia y caya sin quedar en él cosa enhiesta, y al mismo Vitzilopochtli lo viamos caido y derribado por esos suelos, y esto es lo que emos soñado."
+   }
+  ]
+ },
+ {
+  "id": "D46",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. LXXIV",
+  "folio": null,
+  "page": "vol. 2, p. 35",
+  "locator": "Historia, cap. LXXIV; ed. Ramírez, vol. 2, p. 35",
+  "title": "Reverence to Cortés as to the god",
+  "tags": [
+   "conq"
+  ],
+  "themes": [
+   "Conquest"
+  ],
+  "episode": [
+   "Conquest of 1519–1521"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "… despues de los cuales llegaron todos los grandes haciéndole la reverencia y ceremonia que á su mesmo Dios Huitzilipochtly hacian, y así acabada la prolija y larga salutacion, Montezuma, por lengua de Marina, habló al Marques y le dió la buena venida á aquella su ciudad …",
+  "summary_en": "The Mexica lords greet Cortés with the reverence they gave the god.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 2 (México: Imprenta de Ignacio Escalante, 1880), cap. LXXIV, p. 35.",
+  "source_link": "https://archive.org/details/historiadelasind02dur/page/n42",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 2, p. 35",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n42"
+   }
+  ],
+  "images": [
+   "DUR-p555"
+  ],
+  "related": [
+   "D47",
+   "D48",
+   "D59"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 2,
+   "lab": "cap. LXXIV",
+   "short": "Hist. cap. LXXIV",
+   "pg": "35"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "35",
+    "heading": null,
+    "text": "… despues de los cuales llegaron todos los grandes haciéndole la reverencia y ceremonia que á su mesmo Dios Huitzilipochtly hacian, y así acabada la prolija y larga salutacion, Montezuma, por lengua de Marina, habló al Marques y le dió la buena venida á aquella su ciudad …"
+   }
+  ]
+ },
+ {
+  "id": "D47",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. LXXV",
+  "folio": null,
+  "page": "vol. 2, pp. 41–42",
+  "locator": "Historia, cap. LXXV; ed. Ramírez, vol. 2, pp. 41–42",
+  "title": "The Toxcatl feast of 1520",
+  "tags": [
+   "conq",
+   "fest"
+  ],
+  "themes": [
+   "Conquest",
+   "Feasts & calendar"
+  ],
+  "episode": [
+   "Conquest of 1519–1521",
+   "Toxcatl massacre (1520)"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "Montezuma, con ánimo sincero y llano, sin caer en su entendimiento malicia ni sospechar cautela tan atroz y mal pensada, mandó llamar á sus principales y díxoles que aquellos españoles querían goçar de la grandeza y exelencia de México y de su nobleza: que el día de la fiesta del Dios Huitzilopochtly, interpretada Toxcatl saliesen todos los mas principales Señores al baile con todas sus riquezas, y con ellos todos los valerosos hombres de la ciudad y todos los principales, y que mostrasen la grandeza de México, con sus atavíos y arreos, …",
+  "summary_en": "Motecuhzoma II orders the lords to dance in all their finery at the god's feast, Toxcatl.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 2 (México: Imprenta de Ignacio Escalante, 1880), cap. LXXV, pp. 41–42.",
+  "source_link": "https://archive.org/details/historiadelasind02dur/page/n48",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 2, p. 41",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n48"
+   }
+  ],
+  "images": [
+   "DUR-p555"
+  ],
+  "related": [
+   "D55",
+   "D67",
+   "D53"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 2,
+   "lab": "cap. LXXV",
+   "short": "Hist. cap. LXXV",
+   "pg": "41–42"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "41–42",
+    "heading": null,
+    "text": "Montezuma, con ánimo sincero y llano, sin caer en su entendimiento malicia ni sospechar cautela tan atroz y mal pensada, mandó llamar á sus principales y díxoles que aquellos españoles querían goçar de la grandeza y exelencia de México y de su nobleza: que el día de la fiesta del Dios Huitzilopochtly, interpretada Toxcatl saliesen todos los mas principales Señores al baile con todas sus riquezas, y con ellos todos los valerosos hombres de la ciudad y todos los principales, y que mostrasen la grandeza de México, con sus atavíos y arreos, …"
+   }
+  ]
+ },
+ {
+  "id": "D48",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. LXXVII",
+  "folio": null,
+  "page": "vol. 2, p. 61",
+  "locator": "Historia, cap. LXXVII; ed. Ramírez, vol. 2, p. 61",
+  "title": "The great Cu of Huitzilopochtli in the siege",
+  "tags": [
+   "conq",
+   "temple"
+  ],
+  "themes": [
+   "Conquest",
+   "Temple & precinct"
+  ],
+  "episode": [
+   "Conquest of 1519–1521"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "… valerosos chalca: ya veis como los tlaxcalteca ni tetzcocanos no an podido entrar á los mexicanos; ruegoos que tomeis hoy la empresa y que hagais todo vuestro poder para que entremos y siquiera ganemos el Cu grande de Vitzilopochtli, donde nos aposentemos; y esto os encargo porque os tengo por gente valerosa y de mucho esfuerzo y ánimo.",
+  "summary_en": "During the siege Marina urges the Chalca to take at least the great Cu of the god so the Spaniards can lodge there.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 2 (México: Imprenta de Ignacio Escalante, 1880), cap. LXXVII, p. 61.",
+  "source_link": "https://archive.org/details/historiadelasind02dur/page/n68",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 2, p. 61",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n68"
+   }
+  ],
+  "images": [
+   "DUR-p557"
+  ],
+  "related": [
+   "D47",
+   "D46",
+   "D45"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 2,
+   "lab": "cap. LXXVII",
+   "short": "Hist. cap. LXXVII",
+   "pg": "61"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "61",
+    "heading": null,
+    "text": "… valerosos chalca: ya veis como los tlaxcalteca ni tetzcocanos no an podido entrar á los mexicanos; ruegoos que tomeis hoy la empresa y que hagais todo vuestro poder para que entremos y siquiera ganemos el Cu grande de Vitzilopochtli, donde nos aposentemos; y esto os encargo porque os tengo por gente valerosa y de mucho esfuerzo y ánimo."
+   }
+  ]
+ },
+ {
+  "id": "D49",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Libro de los ritos",
+  "book": null,
+  "chapter": "Ritos, cap. 2 (cap. LXXX of this ed.)",
+  "folio": null,
+  "page": "vol. 2, p. 79",
+  "locator": "Libro de los ritos, Ritos, cap. 2 (cap. LXXX of this ed.); ed. Ramírez, vol. 2, p. 79",
+  "title": "Ritos ch. 2: the most solemn feast of the land",
+  "tags": [
+   "fest"
+  ],
+  "themes": [
+   "Feasts & calendar"
+  ],
+  "episode": [
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "La fiesta mas celebrada y mas solene de toda esta tierra y en particular de los tezcucanos y mexicanos, fue la del ydolo llamado Vitzilopochtli, en la cual fiesta y cerimonias abrá mucho que notar, por aver una mezcla de cerimonias tan diberssas, que unas acuden á nuestra religion xpstiana. y otras á la de la ley bieja y otras endemoniadas y satánicas, …",
+  "summary_en": "Opening of the chapter on the god: his feast was the most solemn in the land, a mixture of rites that Durán compares with Christian, Old Testament and diabolical ones.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 2 (México: Imprenta de Ignacio Escalante, 1880), Ritos, cap. 2 (cap. LXXX of this ed.), p. 79.",
+  "source_link": "https://archive.org/details/historiadelasind02dur/page/n86",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 2, p. 79",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n86"
+   }
+  ],
+  "images": [
+   "DUR-p565"
+  ],
+  "related": [
+   "D53",
+   "D69",
+   "D68"
+  ],
+  "page_fields": {
+   "b": 2,
+   "v": 2,
+   "lab": "Ritos, cap. 2 (cap. LXXX of this ed.)",
+   "short": "Ritos cap. 2",
+   "pg": "79"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "79",
+    "heading": null,
+    "text": "La fiesta mas celebrada y mas solene de toda esta tierra y en particular de los tezcucanos y mexicanos, fue la del ydolo llamado Vitzilopochtli, en la cual fiesta y cerimonias abrá mucho que notar, por aver una mezcla de cerimonias tan diberssas, que unas acuden á nuestra religion xpstiana. y otras á la de la ley bieja y otras endemoniadas y satánicas, …"
+   }
+  ]
+ },
+ {
+  "id": "D50",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Libro de los ritos",
+  "book": null,
+  "chapter": "Ritos, cap. 2 (cap. LXXX of this ed.)",
+  "folio": null,
+  "page": "vol. 2, p. 80",
+  "locator": "Libro de los ritos, Ritos, cap. 2 (cap. LXXX of this ed.); ed. Ramírez, vol. 2, p. 80",
+  "title": "The wooden statue of Huitzilopochtli",
+  "tags": [
+   "image"
+  ],
+  "themes": [
+   "Statue, images & impersonators"
+  ],
+  "episode": [
+   "Statue, images and attire"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "Huitzilopochtli era una estatua de palo entallada á la figura de un hombre sentada en un escaño de palo açul á manera de andas por quanto de cada esquina salia un palo vassidron con una caveça de sierpe, alcavo del largor quanto un hombre lo podia poner en el hombro, era este escaño açul de color de cielo que denotava estar en el cielo asentado …",
+  "summary_en": "Description of the wooden statue, seated on a blue bench carried like a litter, with a serpent head at the end of each pole. The blue colour signified that he was seated in heaven.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 2 (México: Imprenta de Ignacio Escalante, 1880), Ritos, cap. 2 (cap. LXXX of this ed.), p. 80.",
+  "source_link": "https://archive.org/details/historiadelasind02dur/page/n87",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 2, p. 80",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n87"
+   }
+  ],
+  "images": [
+   "DUR-p565"
+  ],
+  "related": [
+   "D01",
+   "D53",
+   "D11"
+  ],
+  "page_fields": {
+   "b": 2,
+   "v": 2,
+   "lab": "Ritos, cap. 2 (cap. LXXX of this ed.)",
+   "short": "Ritos cap. 2",
+   "pg": "80"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "80",
+    "heading": null,
+    "text": "Huitzilopochtli era una estatua de palo entallada á la figura de un hombre sentada en un escaño de palo açul á manera de andas por quanto de cada esquina salia un palo vassidron con una caveça de sierpe, alcavo del largor quanto un hombre lo podia poner en el hombro, era este escaño açul de color de cielo que denotava estar en el cielo asentado …"
+   }
+  ]
+ },
+ {
+  "id": "D51",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Libro de los ritos",
+  "book": null,
+  "chapter": "Ritos, cap. 2 (cap. LXXX of this ed.)",
+  "folio": null,
+  "page": "vol. 2, pp. 83, 84",
+  "locator": "Libro de los ritos, Ritos, cap. 2 (cap. LXXX of this ed.); ed. Ramírez, vol. 2, pp. 83, 84",
+  "title": "The temple: serpent wall and stairs",
+  "tags": [
+   "temple"
+  ],
+  "themes": [
+   "Temple & precinct"
+  ],
+  "episode": [
+   "Temple precinct (Coatepetl) and temple servants"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "The temple's serpent wall (coatepantli), whose stones now serve as pillar bases, and the thirty long steps in front of its main door.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 2 (México: Imprenta de Ignacio Escalante, 1880), Ritos, cap. 2 (cap. LXXX of this ed.), pp. 83, 84.",
+  "source_link": "https://archive.org/details/historiadelasind02dur/page/n90",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 2, p. 83",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n90"
+   },
+   {
+    "label": "Internet Archive, vol. 2, p. 84",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n91"
+   }
+  ],
+  "images": [
+   "DUR-p567"
+  ],
+  "related": [
+   "D59",
+   "D58",
+   "D48"
+  ],
+  "page_fields": {
+   "b": 2,
+   "v": 2,
+   "lab": "Ritos, cap. 2 (cap. LXXX of this ed.)",
+   "short": "Ritos cap. 2",
+   "pg": "83, 84"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "83",
+    "heading": null,
+    "text": "Estas piedras que agora alli sirven de bassas sirbieron de cerca en el templo de Huitzilopochtly llamabanla á esta cerca coatepantli que quiere decir cerca de culebras tenia en la cumbre de las camaras o adoratorios donde el ydolo estava un pretil muy galano de unas piedrecitas pequeñas negras como açavache puestas por mucha órden y concierto rebocado todo el campo de blanco y colorado que lucia de avajo estrañamente …"
+   },
+   {
+    "page": "84",
+    "heading": null,
+    "text": "Frontero de la puerta prencipal deste tenplo de Hvitzilopochtly havía treinta gradas largas de treinta braças de largo que las dividia una calle questava entre la cerca del patio y ellas."
+   }
+  ]
+ },
+ {
+  "id": "D52",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Libro de los ritos",
+  "book": null,
+  "chapter": "Ritos, cap. 2 (cap. LXXX of this ed.)",
+  "folio": null,
+  "page": "vol. 2, pp. 86, 88",
+  "locator": "Libro de los ritos, Ritos, cap. 2 (cap. LXXX of this ed.); ed. Ramírez, vol. 2, pp. 86, 88",
+  "title": "The young men and women who served the temple",
+  "tags": [
+   "priests"
+  ],
+  "themes": [
+   "Ayos, priests & temple servants"
+  ],
+  "episode": [
+   "Temple precinct (Coatepetl) and temple servants"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "The young men and the young women who lived enclosed in the god's temple, in chastity and service.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 2 (México: Imprenta de Ignacio Escalante, 1880), Ritos, cap. 2 (cap. LXXX of this ed.), pp. 86, 88.",
+  "source_link": "https://archive.org/details/historiadelasind02dur/page/n93",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 2, p. 86",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n93"
+   },
+   {
+    "label": "Internet Archive, vol. 2, p. 88",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n95"
+   }
+  ],
+  "images": [
+   "DUR-p569"
+  ],
+  "related": [
+   "D63",
+   "D60",
+   "D56"
+  ],
+  "page_fields": {
+   "b": 2,
+   "v": 2,
+   "lab": "Ritos, cap. 2 (cap. LXXX of this ed.)",
+   "short": "Ritos cap. 2",
+   "pg": "86, 88"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "86",
+    "heading": null,
+    "text": "Estas figuras son las de los mancevos recoxidos que servian en el tenplo de Huitzilopochtly los quales bevian en castidad pobreça y obediencia y hacian el oficio de levitas administrando á los sacerdotes y dignidades del tenplo."
+   },
+   {
+    "page": "88",
+    "heading": null,
+    "text": "La presente figura demuestra la manera que tenian las moças recogidas que servian en el tenplo de Hvitzilopochtly las quales bíbian con el mesmo encerramiento y claussura que biben agora las monjas hasta cierto tienpo con toda honestidad y limpieça y estas barrian y regaban los lugares sagrados y hacian de comer á los diosses …"
+   }
+  ]
+ },
+ {
+  "id": "D53",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Libro de los ritos",
+  "book": null,
+  "chapter": "Ritos, cap. 2 (cap. LXXX of this ed.)",
+  "folio": null,
+  "page": "vol. 2, pp. 90, 90–91, 91",
+  "locator": "Libro de los ritos, Ritos, cap. 2 (cap. LXXX of this ed.); ed. Ramírez, vol. 2, pp. 90, 90–91, 91",
+  "title": "The dough image, the fast procession and the god's bones",
+  "tags": [
+   "fest",
+   "image",
+   "sacr"
+  ],
+  "themes": [
+   "Feasts & calendar",
+   "Statue, images & impersonators",
+   "Sacrifice & offerings"
+  ],
+  "episode": [
+   "Statue, images and attire",
+   "Dough image of the god",
+   "Panquetzaliztli",
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "At the feast the enclosed maidens, called the god's sisters, bring the dough image. The fast procession is called ipaina Huitzilopochtli, and the dough pieces are called the god's bones and flesh.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 2 (México: Imprenta de Ignacio Escalante, 1880), Ritos, cap. 2 (cap. LXXX of this ed.), pp. 90, 90–91, 91.",
+  "source_link": "https://archive.org/details/historiadelasind02dur/page/n97",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 2, p. 90",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n97"
+   },
+   {
+    "label": "Internet Archive, vol. 2, p. 91",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n98"
+   }
+  ],
+  "images": [
+   "DUR-p565"
+  ],
+  "related": [
+   "D69",
+   "D68",
+   "D50"
+  ],
+  "page_fields": {
+   "b": 2,
+   "v": 2,
+   "lab": "Ritos, cap. 2 (cap. LXXX of this ed.)",
+   "short": "Ritos cap. 2",
+   "pg": "90, 90–91, 91"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "90",
+    "heading": null,
+    "text": "Adereçado el ydolo de massa y puesto en este escaño ó andas benida la mañana de la fiesta una ora antes que amaneciesse salian todas estas doncellas bestidas de blanco con camisas y naguas nuebas á las quales por aquel dia las llamaban las hermanas de Hvitzilopochtly: conbiene assaver ipilhuan Huitzilopochtly estas benian todas coronadas con guirnaldas en las caueças de maiz tostado y rebentado que ellos llaman momochitl …"
+   },
+   {
+    "page": "90–91",
+    "heading": null,
+    "text": "Llamauan á esta proçesion ipaina Huitzilopochtli que quiere decir el beloz y apresurado camino de Huitzilopochtly dixeronme algunos que esta proçesion no era el mesmo dia sino en su otaba porque la tenian de veinte dias …"
+   },
+   {
+    "page": "91",
+    "heading": null,
+    "text": "… y ponianlos á los pies del ydolo y por todo aquel lugar asta que no cauian mas porque segun relaçion eran quatroçientos guessos de massa á esta massa en figura de guessos llamauan los guessos de Huitzilopochtly y la carne …"
+   }
+  ]
+ },
+ {
+  "id": "D54",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Libro de los ritos",
+  "book": null,
+  "chapter": "Ritos, cap. 3 (cap. LXXXI of this ed.)",
+  "folio": null,
+  "page": "vol. 2, p. 95",
+  "locator": "Libro de los ritos, Ritos, cap. 3 (cap. LXXXI of this ed.); ed. Ramírez, vol. 2, p. 95",
+  "title": "Ritos ch. 3: sacrifice and the end of the god's feast",
+  "tags": [
+   "sacr",
+   "fest"
+  ],
+  "themes": [
+   "Sacrifice & offerings",
+   "Feasts & calendar"
+  ],
+  "episode": [
+   "Dough image of the god",
+   "Panquetzaliztli",
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "Hecha la relacion del modo que en el sacrificar se tenia como en el principio del capitulo lo doy pintado para mas claridad y noticia de la crueldad con que se exercitaua, quiero agora dar fin á las cerimonias que en la fiesta de uitzilopochtly se hacian despues de acabado el sacrificio lo qual era que despues muertos todos los que de bictimas hauian servido y el ydolo de massa y aquellos troços que en nombre de carne y guesso de aquel ydolo estaban consagrados …",
+  "summary_en": "How the god's feast ended after the sacrifice, with the dough idol and the pieces consecrated as his flesh and bones.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 2 (México: Imprenta de Ignacio Escalante, 1880), Ritos, cap. 3 (cap. LXXXI of this ed.), p. 95.",
+  "source_link": "https://archive.org/details/historiadelasind02dur/page/n102",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 2, p. 95",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n102"
+   }
+  ],
+  "images": [
+   "DUR-p569"
+  ],
+  "related": [
+   "D53",
+   "D55",
+   "D57"
+  ],
+  "page_fields": {
+   "b": 2,
+   "v": 2,
+   "lab": "Ritos, cap. 3 (cap. LXXXI of this ed.)",
+   "short": "Ritos cap. 3",
+   "pg": "95"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "95",
+    "heading": null,
+    "text": "Hecha la relacion del modo que en el sacrificar se tenia como en el principio del capitulo lo doy pintado para mas claridad y noticia de la crueldad con que se exercitaua, quiero agora dar fin á las cerimonias que en la fiesta de uitzilopochtly se hacian despues de acabado el sacrificio lo qual era que despues muertos todos los que de bictimas hauian servido y el ydolo de massa y aquellos troços que en nombre de carne y guesso de aquel ydolo estaban consagrados …"
+   }
+  ]
+ },
+ {
+  "id": "D55",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Libro de los ritos",
+  "book": null,
+  "chapter": "Ritos, cap. 4 (cap. LXXXII of this ed.)",
+  "folio": null,
+  "page": "vol. 2, p. 98",
+  "locator": "Libro de los ritos, Ritos, cap. 4 (cap. LXXXII of this ed.); ed. Ramírez, vol. 2, p. 98",
+  "title": "Toxcatl: Tezcatlipoca's feast equalled with the god's",
+  "tags": [
+   "fest"
+  ],
+  "themes": [
+   "Feasts & calendar"
+  ],
+  "episode": [
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "… era esta del ydolo llamado Tezcatlipoca la qual solenizaua esta supesticiosa gente con tanta diferencias de ritos y sacrifiçios que era cossa de notar en lo qual manifestauan la mucha reverencia que le tenian pues ygualauan su solenidad con la de Huitzilopochtly.",
+  "summary_en": "Tezcatlipoca's feast was celebrated with so many rites that it equalled the god's feast.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 2 (México: Imprenta de Ignacio Escalante, 1880), Ritos, cap. 4 (cap. LXXXII of this ed.), p. 98.",
+  "source_link": "https://archive.org/details/historiadelasind02dur/page/n105",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 2, p. 98",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n105"
+   }
+  ],
+  "images": [
+   "DUR-p571"
+  ],
+  "related": [
+   "D47",
+   "D67",
+   "D54"
+  ],
+  "page_fields": {
+   "b": 2,
+   "v": 2,
+   "lab": "Ritos, cap. 4 (cap. LXXXII of this ed.)",
+   "short": "Ritos cap. 4",
+   "pg": "98"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "98",
+    "heading": null,
+    "text": "… era esta del ydolo llamado Tezcatlipoca la qual solenizaua esta supesticiosa gente con tanta diferencias de ritos y sacrifiçios que era cossa de notar en lo qual manifestauan la mucha reverencia que le tenian pues ygualauan su solenidad con la de Huitzilopochtly."
+   }
+  ]
+ },
+ {
+  "id": "D56",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Libro de los ritos",
+  "book": null,
+  "chapter": "Ritos, cap. 5 (cap. LXXXIII of this ed.)",
+  "folio": null,
+  "page": "vol. 2, pp. 107, 108",
+  "locator": "Libro de los ritos, Ritos, cap. 5 (cap. LXXXIII of this ed.); ed. Ramírez, vol. 2, pp. 107, 108",
+  "title": "Tezcatlipoca's temple compared with the god's",
+  "tags": [
+   "temple",
+   "priests"
+  ],
+  "themes": [
+   "Temple & precinct",
+   "Ayos, priests & temple servants"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "Tezcatlipoca's temple was no less fine than the god's. His priests, unlike those who served the god, did not come from particular barrios.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 2 (México: Imprenta de Ignacio Escalante, 1880), Ritos, cap. 5 (cap. LXXXIII of this ed.), pp. 107, 108.",
+  "source_link": "https://archive.org/details/historiadelasind02dur/page/n114",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 2, p. 107",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n114"
+   },
+   {
+    "label": "Internet Archive, vol. 2, p. 108",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n115"
+   }
+  ],
+  "images": [
+   "DUR-p571"
+  ],
+  "related": [
+   "D58",
+   "D59",
+   "D52"
+  ],
+  "page_fields": {
+   "b": 2,
+   "v": 2,
+   "lab": "Ritos, cap. 5 (cap. LXXXIII of this ed.)",
+   "short": "Ritos cap. 5",
+   "pg": "107, 108"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "107",
+    "heading": null,
+    "text": "Alli estaua este ydolo en su tenplo no menos galano y torreado y almenado quel de Hvitzilopochtly edificado con tanta curiosidad de efigies y tallas y rebocados que aplacia qualquiera bista …"
+   },
+   {
+    "page": "108",
+    "heading": null,
+    "text": "Los sacerdotes y dignidades deste templo no eran gente diputada para el servicio del como lo eran los que seruian a Hvitzilopochtli que hauian de ser ciertos varrios particulares."
+   }
+  ]
+ },
+ {
+  "id": "D57",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Libro de los ritos",
+  "book": null,
+  "chapter": "Ritos, cap. 7 (cap. LXXXV of this ed.)",
+  "folio": null,
+  "page": "vol. 2, p. 126",
+  "locator": "Libro de los ritos, Ritos, cap. 7 (cap. LXXXV of this ed.); ed. Ramírez, vol. 2, p. 126",
+  "title": "Camaxtli revered like Huitzilopochtli",
+  "tags": [
+   "fest"
+  ],
+  "themes": [
+   "Feasts & calendar"
+  ],
+  "episode": [
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "Auiendo pues tratado de Quetzalcoatl dios de los chololteca bengamos agora á tratar del de Huexotzinco donde le tenian en tanta reuerencia y beneracion como a Hvitzilopochtly en Mexico los mexicanos.",
+  "summary_en": "Camaxtli, the god of Huexotzinco, was revered there as Huitzilopochtli was in Mexico.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 2 (México: Imprenta de Ignacio Escalante, 1880), Ritos, cap. 7 (cap. LXXXV of this ed.), p. 126.",
+  "source_link": "https://archive.org/details/historiadelasind02dur/page/n133",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 2, p. 126",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n133"
+   }
+  ],
+  "images": [
+   "DUR-p573"
+  ],
+  "related": [
+   "D55",
+   "D54",
+   "D53"
+  ],
+  "page_fields": {
+   "b": 2,
+   "v": 2,
+   "lab": "Ritos, cap. 7 (cap. LXXXV of this ed.)",
+   "short": "Ritos cap. 7",
+   "pg": "126"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "126",
+    "heading": null,
+    "text": "Auiendo pues tratado de Quetzalcoatl dios de los chololteca bengamos agora á tratar del de Huexotzinco donde le tenian en tanta reuerencia y beneracion como a Hvitzilopochtly en Mexico los mexicanos."
+   }
+  ]
+ },
+ {
+  "id": "D58",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Libro de los ritos",
+  "book": null,
+  "chapter": "Ritos, cap. 8 (cap. LXXXVI of this ed.)",
+  "folio": null,
+  "page": "vol. 2, pp. 135, 135",
+  "locator": "Libro de los ritos, Ritos, cap. 8 (cap. LXXXVI of this ed.); ed. Ramírez, vol. 2, pp. 135, 135",
+  "title": "Tlaloc enthroned beside Huitzilopochtli",
+  "tags": [
+   "temple",
+   "image"
+  ],
+  "themes": [
+   "Temple & precinct",
+   "Statue, images & impersonators"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "Tlaloc sat in the same temple next to the god's chamber, honoured as much as he was.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 2 (México: Imprenta de Ignacio Escalante, 1880), Ritos, cap. 8 (cap. LXXXVI of this ed.), pp. 135, 135.",
+  "source_link": "https://archive.org/details/historiadelasind02dur/page/n142",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 2, p. 135",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n142"
+   }
+  ],
+  "images": [
+   "DUR-p573"
+  ],
+  "related": [
+   "D51",
+   "D61",
+   "D59"
+  ],
+  "page_fields": {
+   "b": 2,
+   "v": 2,
+   "lab": "Ritos, cap. 8 (cap. LXXXVI of this ed.)",
+   "short": "Ritos cap. 8",
+   "pg": "135, 135"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "135",
+    "heading": null,
+    "text": "En la relaçion que hiçimos del ydolo llamado Hvitzilopochtly a quien los mexicanos celebrauan solenisima fiesta dixe como junto a la pieça donde el estaua en el mesmo tenplo tenia a otro conpañero a caussa de que no estubiese menos honrrado y reuerenciado quel …"
+   },
+   {
+    "page": "135",
+    "heading": null,
+    "text": "… el asiento perpetuo del qual era en el mesmo tenplo del gran Hvitzilopochtly y a su lado donde le tenian hecha vna pieça particular y muy adereçada de los adereços comunes de mantas plumas joias y piedras todo lo mas rico que podian."
+   }
+  ]
+ },
+ {
+  "id": "D59",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Libro de los ritos",
+  "book": null,
+  "chapter": "Ritos, cap. 9 (cap. LXXXVII of this ed.)",
+  "folio": null,
+  "page": "vol. 2, p. 152",
+  "locator": "Libro de los ritos, Ritos, cap. 9 (cap. LXXXVII of this ed.); ed. Ramírez, vol. 2, p. 152",
+  "title": "The serpent stones of the god's courtyard",
+  "tags": [
+   "temple",
+   "conq"
+  ],
+  "themes": [
+   "Temple & precinct",
+   "Conquest"
+  ],
+  "episode": [
+   "Temple precinct (Coatepetl) and temple servants"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "… y aun tanbien de ber desuaratada la yglesia mayor y hecha la nueba es porque se quiten aquellas culebras de piedra questan por bassas de los pilares las quales eran cerca del patio de Hvitzilopochtly donde se yo que han ydo a llorar algunos biejos y biejas la destruizion de su tenplo biendo alli las reliquias y plega a la divina bondad que no ayan ydo alli algunos a adorar aquellas piedras y no a dios.",
+  "summary_en": "Durán wants the serpent stones from the god's courtyard removed from the cathedral, where old people weep for the temple and may still worship them.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 2 (México: Imprenta de Ignacio Escalante, 1880), Ritos, cap. 9 (cap. LXXXVII of this ed.), p. 152.",
+  "source_link": "https://archive.org/details/historiadelasind02dur/page/n159",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 2, p. 152",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n159"
+   }
+  ],
+  "images": [
+   "DUR-p575"
+  ],
+  "related": [
+   "D58",
+   "D60",
+   "D61"
+  ],
+  "page_fields": {
+   "b": 2,
+   "v": 2,
+   "lab": "Ritos, cap. 9 (cap. LXXXVII of this ed.)",
+   "short": "Ritos cap. 9",
+   "pg": "152"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "152",
+    "heading": null,
+    "text": "… y aun tanbien de ber desuaratada la yglesia mayor y hecha la nueba es porque se quiten aquellas culebras de piedra questan por bassas de los pilares las quales eran cerca del patio de Hvitzilopochtly donde se yo que han ydo a llorar algunos biejos y biejas la destruizion de su tenplo biendo alli las reliquias y plega a la divina bondad que no ayan ydo alli algunos a adorar aquellas piedras y no a dios."
+   }
+  ]
+ },
+ {
+  "id": "D60",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Libro de los ritos",
+  "book": null,
+  "chapter": "Ritos, cap. 13 (cap. XCI of this ed.)",
+  "folio": null,
+  "page": "vol. 2, pp. 173, 177",
+  "locator": "Libro de los ritos, Ritos, cap. 13 (cap. XCI of this ed.); ed. Ramírez, vol. 2, pp. 173, 177",
+  "title": "Cihuacoatl, the god's sister; the statue cast down",
+  "tags": [
+   "image",
+   "conq"
+  ],
+  "themes": [
+   "Statue, images & impersonators",
+   "Conquest"
+  ],
+  "episode": [
+   "Conquest of 1519–1521"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "A conquistador told Durán that no Indian dared to throw down the god's statue, so Cortés ordered Gil González de Benavides to do it. Cihuacoatl is called the god's sister and was served by the same enclosed women.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 2 (México: Imprenta de Ignacio Escalante, 1880), Ritos, cap. 13 (cap. XCI of this ed.), pp. 173, 177.",
+  "source_link": "https://archive.org/details/historiadelasind02dur/page/n180",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 2, p. 173",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n180"
+   },
+   {
+    "label": "Internet Archive, vol. 2, p. 177",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n184"
+   }
+  ],
+  "images": [
+   "DUR-p577"
+  ],
+  "related": [
+   "D03",
+   "D45",
+   "D59"
+  ],
+  "page_fields": {
+   "b": 2,
+   "v": 2,
+   "lab": "Ritos, cap. 13 (cap. XCI of this ed.)",
+   "short": "Ritos cap. 13",
+   "pg": "173, 177"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "173",
+    "heading": null,
+    "text": "… y fue que acauada ya de ganar la tierra mando el marquez del valle que los yndios mesmos subiesen y echasen abajo al gran Hvitzilopochtli y certificome que no hauia hauido yndio neguno en toda la tierra que tal ossase haçer ni por amenaças ni por caricias lo qual bisto por el marques mando a Gil Gonçales de Benauides padre de Alonso de Auila que subiese y lo arrojase abajo …"
+   },
+   {
+    "page": "177",
+    "heading": null,
+    "text": "A esta diossa Cihuacoatl llamanle hermana de Huitzilopochtly el gran dios de Mexico a cuya caussa la seruian las monjas recoxidas que seruian al ydolo su hermano, las quales hauia en aquel recoximiento que en su fiesta tratamos."
+   }
+  ]
+ },
+ {
+  "id": "D61",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Libro de los ritos",
+  "book": null,
+  "chapter": "Ritos, cap. 14 (cap. XCII of this ed.)",
+  "folio": null,
+  "page": "vol. 2, pp. 180, 182–183",
+  "locator": "Libro de los ritos, Ritos, cap. 14 (cap. XCII of this ed.); ed. Ramírez, vol. 2, pp. 180, 182–183",
+  "title": "Chicomecoatl beside the god's shrine",
+  "tags": [
+   "temple",
+   "fest"
+  ],
+  "themes": [
+   "Temple & precinct",
+   "Feasts & calendar"
+  ],
+  "episode": [
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "Chicomecoatl's shrine stood beside the god's chamber, and her procession had to pass by it.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 2 (México: Imprenta de Ignacio Escalante, 1880), Ritos, cap. 14 (cap. XCII of this ed.), pp. 180, 182–183.",
+  "source_link": "https://archive.org/details/historiadelasind02dur/page/n187",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 2, p. 180",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n187"
+   },
+   {
+    "label": "Internet Archive, vol. 2, p. 182",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n189"
+   }
+  ],
+  "images": [
+   "DUR-p577"
+  ],
+  "related": [
+   "D62",
+   "D59",
+   "D63"
+  ],
+  "page_fields": {
+   "b": 2,
+   "v": 2,
+   "lab": "Ritos, cap. 14 (cap. XCII of this ed.)",
+   "short": "Ritos cap. 14",
+   "pg": "180, 182–183"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "180",
+    "heading": null,
+    "text": "… la qual estaua en una pieça en lo alto de los tenplos al lado de la pieza del gran Hvitzilopochtly y esto por mas excelencia y honrra la qual pieça no era muy grande enpero muy rica y galanamente adereçada de mantas y plumas y joyas de oro y piedras …"
+   },
+   {
+    "page": "182–183",
+    "heading": null,
+    "text": "… y los otros tañendo y cantando la lleuaban en procesion por el patio grande de la cerca de culebras y pasauanla por la punta de la pieça donde estaua Hvitzilopochtly lo qual era de ecencia de la cerimonia el passalla por alli: luego la lleuauan derecha al apossento donde estaua la diossa de palo quella representaua …"
+   }
+  ]
+ },
+ {
+  "id": "D62",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Libro de los ritos",
+  "book": null,
+  "chapter": "Ritos, cap. 15 (cap. XCIII of this ed.)",
+  "folio": null,
+  "page": "vol. 2, p. 191",
+  "locator": "Libro de los ritos, Ritos, cap. 15 (cap. XCIII of this ed.); ed. Ramírez, vol. 2, p. 191",
+  "title": "Toci's feast held in the god's temple",
+  "tags": [
+   "fest",
+   "temple"
+  ],
+  "themes": [
+   "Feasts & calendar",
+   "Temple & precinct"
+  ],
+  "episode": [
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "Toda la fiesta de esta diossa se celebraua en el tenplo solene de Hvitzilopochtly a caussa de que no tenia tenplo particular sino era aquella hermita que hemos referido.",
+  "summary_en": "Toci's feast was held in the god's temple because she had no temple of her own.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 2 (México: Imprenta de Ignacio Escalante, 1880), Ritos, cap. 15 (cap. XCIII of this ed.), p. 191.",
+  "source_link": "https://archive.org/details/historiadelasind02dur/page/n198",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 2, p. 191",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n198"
+   }
+  ],
+  "images": [
+   "DUR-p577"
+  ],
+  "related": [
+   "D71",
+   "D61",
+   "D63"
+  ],
+  "page_fields": {
+   "b": 2,
+   "v": 2,
+   "lab": "Ritos, cap. 15 (cap. XCIII of this ed.)",
+   "short": "Ritos cap. 15",
+   "pg": "191"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "191",
+    "heading": null,
+    "text": "Toda la fiesta de esta diossa se celebraua en el tenplo solene de Hvitzilopochtly a caussa de que no tenia tenplo particular sino era aquella hermita que hemos referido."
+   }
+  ]
+ },
+ {
+  "id": "D63",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Libro de los ritos",
+  "book": null,
+  "chapter": "Ritos, cap. 16 (cap. XCIV of this ed.)",
+  "folio": null,
+  "page": "vol. 2, p. 194",
+  "locator": "Libro de los ritos, Ritos, cap. 16 (cap. XCIV of this ed.); ed. Ramírez, vol. 2, p. 194",
+  "title": "Pachtontli: dough set before the god's statue",
+  "tags": [
+   "fest",
+   "image"
+  ],
+  "themes": [
+   "Feasts & calendar",
+   "Statue, images & impersonators"
+  ],
+  "episode": [
+   "Statue, images and attire",
+   "Dough image of the god",
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "Pues volviendo á nuestra fiesta deminutiva de cpachtontly y de la Diosa Xochiquetzalli es de saber que este día en amaneciendo empezaban las recogidas monjas de aquel templo de Hvitzilopochtly á moler maiz y hacian una gran pella de maza la cual ponían muy apretada en una batea grande muy pintada y galana y subianla con gran veneracion y reverencia todas las dignidades del templo á lo alto de él y á la oracion ponianla delante de la estatua de Hvitzilopochtly …",
+  "summary_en": "The enclosed women of the god's temple make a mass of dough and place it before his statue.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 2 (México: Imprenta de Ignacio Escalante, 1880), Ritos, cap. 16 (cap. XCIV of this ed.), p. 194.",
+  "source_link": "https://archive.org/details/historiadelasind02dur/page/n201",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 2, p. 194",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n201"
+   }
+  ],
+  "images": [
+   "DUR-p579"
+  ],
+  "related": [
+   "D52",
+   "D53",
+   "D62"
+  ],
+  "page_fields": {
+   "b": 2,
+   "v": 2,
+   "lab": "Ritos, cap. 16 (cap. XCIV of this ed.)",
+   "short": "Ritos cap. 16",
+   "pg": "194"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "194",
+    "heading": null,
+    "text": "Pues volviendo á nuestra fiesta deminutiva de cpachtontly y de la Diosa Xochiquetzalli es de saber que este día en amaneciendo empezaban las recogidas monjas de aquel templo de Hvitzilopochtly á moler maiz y hacian una gran pella de maza la cual ponían muy apretada en una batea grande muy pintada y galana y subianla con gran veneracion y reverencia todas las dignidades del templo á lo alto de él y á la oracion ponianla delante de la estatua de Hvitzilopochtly …"
+   }
+  ]
+ },
+ {
+  "id": "D64",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Libro de los ritos",
+  "book": null,
+  "chapter": "Ritos, cap. 21 (cap. XCIX of this ed.)",
+  "folio": null,
+  "page": "vol. 2, p. 231",
+  "locator": "Libro de los ritos, Ritos, cap. 21 (cap. XCIX of this ed.); ed. Ramírez, vol. 2, p. 231",
+  "title": "Rose dance in the god's main temple",
+  "tags": [
+   "fest"
+  ],
+  "themes": [
+   "Feasts & calendar"
+  ],
+  "episode": [
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "El baile de que ellos mas gustaban era el que con aderezos de rosas se hacia con las cuales se coronaban y cercaban para el cual baile en el momoztly principal del templo de su gran dios Hvitsilopochtly hacían una casa de rosas y hacían unos árboles á mano muy llenos de flores olorosas á donde hacían sentar á la diosa Xochiquetzally …",
+  "summary_en": "For the rose dance a house of roses is built on the main platform of the god's temple, and Xochiquetzal is seated in it.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 2 (México: Imprenta de Ignacio Escalante, 1880), Ritos, cap. 21 (cap. XCIX of this ed.), p. 231.",
+  "source_link": "https://archive.org/details/historiadelasind02dur/page/n238",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 2, p. 231",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n238"
+   }
+  ],
+  "images": [
+   "DUR-p583"
+  ],
+  "related": [
+   "D63",
+   "D62",
+   "D66"
+  ],
+  "page_fields": {
+   "b": 2,
+   "v": 2,
+   "lab": "Ritos, cap. 21 (cap. XCIX of this ed.)",
+   "short": "Ritos cap. 21",
+   "pg": "231"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "231",
+    "heading": null,
+    "text": "El baile de que ellos mas gustaban era el que con aderezos de rosas se hacia con las cuales se coronaban y cercaban para el cual baile en el momoztly principal del templo de su gran dios Hvitsilopochtly hacían una casa de rosas y hacían unos árboles á mano muy llenos de flores olorosas á donde hacían sentar á la diosa Xochiquetzally …"
+   }
+  ]
+ },
+ {
+  "id": "D65",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Calendario antiguo",
+  "book": null,
+  "chapter": "Calendario, epístola",
+  "folio": null,
+  "page": "vol. 2, p. 250",
+  "locator": "Calendario antiguo, Calendario, epístola; ed. Ramírez, vol. 2, p. 250",
+  "title": "Calendar epistle: the memory of the gods",
+  "tags": [
+   "euhem"
+  ],
+  "themes": [
+   "The god as a man; polemic"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "Y aunque sea así que la memoria de Huitzilopochtly y de Tezcatlypoca y de Quetzacoatl y de los demas inumerables dioses que esta nacion adoraba esté ya olvidada y aquel sacrificarse á los dioses y aquel matar de hombres y ofrecer de sacrificios y aquel comer carne humana &c.",
+  "summary_en": "Durán concedes that the memory of Huitzilopochtli and the other gods, and of sacrifice, may now be forgotten. The epistle then turns to his suspicion that the old rites survive.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 2 (México: Imprenta de Ignacio Escalante, 1880), Calendario, epístola, p. 250.",
+  "source_link": "https://archive.org/details/historiadelasind02dur/page/n257",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 2, p. 250",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n257"
+   }
+  ],
+  "images": [],
+  "related": [
+   "D69",
+   "D26",
+   "D03"
+  ],
+  "page_fields": {
+   "b": 3,
+   "v": 2,
+   "lab": "Calendario, epístola",
+   "short": "Cal. epístola",
+   "pg": "250"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "250",
+    "heading": null,
+    "text": "Y aunque sea así que la memoria de Huitzilopochtly y de Tezcatlypoca y de Quetzacoatl y de los demas inumerables dioses que esta nacion adoraba esté ya olvidada y aquel sacrificarse á los dioses y aquel matar de hombres y ofrecer de sacrificios y aquel comer carne humana &c."
+   }
+  ]
+ },
+ {
+  "id": "D66",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Calendario antiguo",
+  "book": null,
+  "chapter": "Calendario, month 4",
+  "folio": null,
+  "page": "vol. 2, p. 277",
+  "locator": "Calendario antiguo, Calendario, month 4; ed. Ramírez, vol. 2, p. 277",
+  "title": "Fourth month: children offered at the great temple",
+  "tags": [
+   "fest",
+   "sacr"
+  ],
+  "themes": [
+   "Feasts & calendar",
+   "Sacrifice & offerings"
+  ],
+  "episode": [
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "En lo que digimos que tambien parecía esta ceremonia que en este dia se hacía circuncicion de niños parécelo por lo que diré y era que llegando al gran templo de Huitzilopochtly allí tomaban al niño por pequeñito que fuese y ofrecianlo al sacerdote …",
+  "summary_en": "Children are brought to the god's great temple and have their ears and genitals cut, which Durán likens to circumcision.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 2 (México: Imprenta de Ignacio Escalante, 1880), Calendario, month 4, p. 277.",
+  "source_link": "https://archive.org/details/historiadelasind02dur/page/n284",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 2, p. 277",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n284"
+   }
+  ],
+  "images": [
+   "DUR-p591"
+  ],
+  "related": [
+   "D67",
+   "D64",
+   "D68"
+  ],
+  "page_fields": {
+   "b": 3,
+   "v": 2,
+   "lab": "Calendario, month 4",
+   "short": "Cal. month 4",
+   "pg": "277"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "277",
+    "heading": null,
+    "text": "En lo que digimos que tambien parecía esta ceremonia que en este dia se hacía circuncicion de niños parécelo por lo que diré y era que llegando al gran templo de Huitzilopochtly allí tomaban al niño por pequeñito que fuese y ofrecianlo al sacerdote …"
+   }
+  ]
+ },
+ {
+  "id": "D67",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Calendario antiguo",
+  "book": null,
+  "chapter": "Calendario, month 5",
+  "folio": null,
+  "page": "vol. 2, p. 279",
+  "locator": "Calendario antiguo, Calendario, month 5; ed. Ramírez, vol. 2, p. 279",
+  "title": "Fifth month (Toxcatl) compared with the god's feast",
+  "tags": [
+   "fest"
+  ],
+  "themes": [
+   "Feasts & calendar"
+  ],
+  "episode": [
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "Tenían este día por tan principal y mas que el de Huitzilopochtly y así lo dige y referí en el dicho capítulo que su fiesta y regocijo y bailes farzas y representaciones igualaban con la del Santísimo Sacramento que casi siempre caé por ese tiempo.",
+  "summary_en": "The day was held to be as important as the god's feast or more, and its celebrations were equal to those of Corpus Christi.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 2 (México: Imprenta de Ignacio Escalante, 1880), Calendario, month 5, p. 279.",
+  "source_link": "https://archive.org/details/historiadelasind02dur/page/n286",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 2, p. 279",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n286"
+   }
+  ],
+  "images": [
+   "DUR-p591"
+  ],
+  "related": [
+   "D47",
+   "D55",
+   "D66"
+  ],
+  "page_fields": {
+   "b": 3,
+   "v": 2,
+   "lab": "Calendario, month 5",
+   "short": "Cal. month 5",
+   "pg": "279"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "279",
+    "heading": null,
+    "text": "Tenían este día por tan principal y mas que el de Huitzilopochtly y así lo dige y referí en el dicho capítulo que su fiesta y regocijo y bailes farzas y representaciones igualaban con la del Santísimo Sacramento que casi siempre caé por ese tiempo."
+   }
+  ]
+ },
+ {
+  "id": "D68",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Calendario antiguo",
+  "book": null,
+  "chapter": "Calendario, month 12",
+  "folio": null,
+  "page": "vol. 2, pp. 294, 295",
+  "locator": "Calendario antiguo, Calendario, month 12; ed. Ramírez, vol. 2, pp. 294, 295",
+  "title": "Twelfth month: the god's advent in the dough",
+  "tags": [
+   "fest",
+   "image"
+  ],
+  "themes": [
+   "Feasts & calendar",
+   "Statue, images & impersonators"
+  ],
+  "episode": [
+   "Dough image of the god",
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "This month's feast was also the feast of the god's coming: a bowl of dough was watched over until a child's footprint appeared in it, and everyone ate bread made from that dough.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 2 (México: Imprenta de Ignacio Escalante, 1880), Calendario, month 12, pp. 294, 295.",
+  "source_link": "https://archive.org/details/historiadelasind02dur/page/n301",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 2, p. 294",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n301"
+   },
+   {
+    "label": "Internet Archive, vol. 2, p. 295",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n302"
+   }
+  ],
+  "images": [
+   "DUR-p593"
+  ],
+  "related": [
+   "D70",
+   "D53",
+   "D67"
+  ],
+  "page_fields": {
+   "b": 3,
+   "v": 2,
+   "lab": "Calendario, month 12",
+   "short": "Cal. month 12",
+   "pg": "294, 295"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "294",
+    "heading": null,
+    "text": "Esta fiesta demas de ser una de las de los principios de los meses era tambien fiesta particular del idolo llamado Huitzilopochtly donde se hacía la solenidad de su advenimiento como en su lugar queda dicho cuando ponían aquella xicara llena de masa desde las siete de la noche para abajo en lo alto del templo y sobre ella velaban visitándola con mucho cuidado y vigilancia hasta que impreso en la masa á aquel pie de niño …"
+   },
+   {
+    "page": "295",
+    "heading": null,
+    "text": "Comían todos aquel día el pan hecho de aquel genero de masa de que era lo que en la xicalli estaba donde había llegado el bestigio de Huitzilopozchtli y asi concluia esta fiesta de la cual era octava la venidera."
+   }
+  ]
+ },
+ {
+  "id": "D69",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Calendario antiguo",
+  "book": null,
+  "chapter": "Calendario, month 15",
+  "folio": null,
+  "page": "vol. 2, pp. 298, 299",
+  "locator": "Calendario antiguo, Calendario, month 15; ed. Ramírez, vol. 2, pp. 298, 299",
+  "title": "Fifteenth month: Panquetzaliztli and the god's race",
+  "tags": [
+   "fest",
+   "euhem",
+   "image"
+  ],
+  "themes": [
+   "Feasts & calendar",
+   "The god as a man; polemic",
+   "Statue, images & impersonators"
+  ],
+  "episode": [
+   "Panquetzaliztli",
+   "Festivals and calendar",
+   "Euhemerism and colonial polemic"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": null,
+  "summary_en": "Panquetzaliztli included the god's fast procession, called Ypayna Huitzilopochtli, in honour of his swiftness: in life he was never caught or taken in war.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 2 (México: Imprenta de Ignacio Escalante, 1880), Calendario, month 15, pp. 298, 299.",
+  "source_link": "https://archive.org/details/historiadelasind02dur/page/n305",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 2, p. 298",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n305"
+   },
+   {
+    "label": "Internet Archive, vol. 2, p. 299",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n306"
+   }
+  ],
+  "images": [
+   "DUR-p593"
+  ],
+  "related": [
+   "D53",
+   "D04",
+   "D68"
+  ],
+  "page_fields": {
+   "b": 3,
+   "v": 2,
+   "lab": "Calendario, month 15",
+   "short": "Cal. month 15",
+   "pg": "298, 299"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "298",
+    "heading": "month heading",
+    "text": "QUINCENO MES DEL AÑO que hacemos mencion era de veinte dias y la fiesta que el primero día de él se celebraba tenía por nombre Panquetzaliztli que quiere decir enzalzamiento de banderas celebraban juntamente la solene y larga procesion presurosa del gran dios de los mexicanos llamado Huitzilopochtli."
+   },
+   {
+    "page": "299",
+    "heading": null,
+    "text": "… llamaban á esta priesa Ypayna Huitzilopochtli la priesa y velocidad y ligereza de Huitzilopochtli llamábanle así á esta solenidad y conmemoracion á causa de que en todo el tiempo que vivió nunca fué alcanzado de nadie ni preso en guerra y que siempre salió vitorioso de sus enemigos y por pies ninguno se le fué ni menos siendo seguido le alcanzó y así esta fiesta era á honra de esta ligereza …"
+   }
+  ]
+ },
+ {
+  "id": "D70",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Calendario antiguo",
+  "book": null,
+  "chapter": "Calendario, month 16",
+  "folio": null,
+  "page": "vol. 2, pp. 300–301",
+  "locator": "Calendario antiguo, Calendario, month 16; ed. Ramírez, vol. 2, pp. 300–301",
+  "title": "Sixteenth month: commemoration of the god's descent",
+  "tags": [
+   "fest"
+  ],
+  "themes": [
+   "Feasts & calendar"
+  ],
+  "episode": [
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "… y así esta fiesta que en el principio de este mes diez y seis se celebraba era una conmemoracion de la bajada de Huitzilopochtli al mundo y de su abominable advenimiento del cual hicimos mencion en el mes doceno de este año había en este principio de este mes memoria y muy particular culto y cerimonia de su venida la cual fiesta caía segun nuestro calendario á veinte y seis de Diciembre un dia despues del nacimiento de Ntro. Redentor Jesucristo día del glorioso San Estevan.",
+  "summary_en": "Month 16 opened with a commemoration of the god's descent to the world, which fell on 26 December.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 2 (México: Imprenta de Ignacio Escalante, 1880), Calendario, month 16, pp. 300–301.",
+  "source_link": "https://archive.org/details/historiadelasind02dur/page/n307",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 2, p. 300",
+    "url": "https://archive.org/details/historiadelasind02dur/page/n307"
+   }
+  ],
+  "images": [
+   "DUR-p595"
+  ],
+  "related": [
+   "D68",
+   "D69",
+   "D67"
+  ],
+  "page_fields": {
+   "b": 3,
+   "v": 2,
+   "lab": "Calendario, month 16",
+   "short": "Cal. month 16",
+   "pg": "300–301"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "300–301",
+    "heading": null,
+    "text": "… y así esta fiesta que en el principio de este mes diez y seis se celebraba era una conmemoracion de la bajada de Huitzilopochtli al mundo y de su abominable advenimiento del cual hicimos mencion en el mes doceno de este año había en este principio de este mes memoria y muy particular culto y cerimonia de su venida la cual fiesta caía segun nuestro calendario á veinte y seis de Diciembre un dia despues del nacimiento de Ntro. Redentor Jesucristo día del glorioso San Estevan."
+   }
+  ]
+ },
+ {
+  "id": "D71",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. LXII",
+  "folio": null,
+  "page": "vol. 1, p. 484",
+  "locator": "Historia, cap. LXII; ed. Ramírez, vol. 1, p. 484",
+  "title": "The Culhuacan princess married to the god (Toci)",
+  "tags": [
+   "sacr",
+   "migr"
+  ],
+  "themes": [
+   "Sacrifice & offerings",
+   "Migration"
+  ],
+  "episode": [
+   "Culhuacan: the princess demanded and flayed"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "… la causa de tanta solenidad era porque era tenida por madre de los dioses, la qual, si no se nos a olvidado, era la hija del rey de Culhuacan que los mexicanos, recien venidos á esta tierra, pidieron para casalla con su dios, la qual fué muerta y desollada y adorada por diosa su efigie, de donde resultó la guerra y enemistad entre los mexicanos y los de Culhuacan.",
+  "summary_en": "The goddess of this feast, held to be mother of the gods, is the Culhuacan princess asked for as wife of 'their god', then killed, flayed and worshipped. The god is not named here; the identification rests on the account in cap. IV.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. LXII, p. 484.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n503",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 484",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n503"
+   }
+  ],
+  "images": [
+   "DUR-f181r",
+   "DUR-p543"
+  ],
+  "related": [
+   "D06",
+   "D62",
+   "D72"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. LXII",
+   "short": "Hist. cap. LXII",
+   "pg": "484"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "484",
+    "heading": null,
+    "text": "… la causa de tanta solenidad era porque era tenida por madre de los dioses, la qual, si no se nos a olvidado, era la hija del rey de Culhuacan que los mexicanos, recien venidos á esta tierra, pidieron para casalla con su dios, la qual fué muerta y desollada y adorada por diosa su efigie, de donde resultó la guerra y enemistad entre los mexicanos y los de Culhuacan."
+   }
+  ]
+ },
+ {
+  "id": "D72",
+  "source": "duran",
+  "work": "Historia de las Indias de Nueva-España y islas de Tierra Firme",
+  "part": "Historia",
+  "book": null,
+  "chapter": "cap. XIX",
+  "folio": null,
+  "page": "vol. 1, p. 173",
+  "locator": "Historia, cap. XIX; ed. Ramírez, vol. 1, p. 173",
+  "title": "Huaxtec captives fattened for \"our god's\" feast",
+  "tags": [
+   "sacr",
+   "war"
+  ],
+  "themes": [
+   "Sacrifice & offerings",
+   "War"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "… y mirá no se os uyan ó se os mueran, mirá que son hijos del sol: daldes muy bien de comer, questen gordos y buenos para quando se llegue el dia de la fiesta de nuestro dios para ser sacrificados, para que se festege nuestro dios con ellos, pues son suyos.",
+  "summary_en": "Captives are shared out among the barrios and fattened for 'the feast of our god', to whom they belong.",
+  "named_or_inferred": "inferred",
+  "check_note": "The god is not named: the speaker says only 'nuestro dios'. The reference to Huitzilopochtli is likely in context but not explicit in the text.",
+  "citation": "Diego Durán, Historia de las Indias de Nueva-España y islas de Tierra Firme, ed. José F. Ramírez, vol. 1 (México: Imprenta de J. M. Andrade y F. Escalante, 1867), cap. XIX, p. 173.",
+  "source_link": "https://archive.org/details/historiadelasind01dur/page/n192",
+  "source_links": [
+   {
+    "label": "Internet Archive, vol. 1, p. 173",
+    "url": "https://archive.org/details/historiadelasind01dur/page/n192"
+   }
+  ],
+  "images": [],
+  "related": [
+   "D71",
+   "D66",
+   "D54"
+  ],
+  "page_fields": {
+   "b": 1,
+   "v": 1,
+   "lab": "cap. XIX",
+   "short": "Hist. cap. XIX",
+   "pg": "173"
+  },
+  "text_spanish_excerpts": [
+   {
+    "page": "173",
+    "heading": null,
+    "text": "… y mirá no se os uyan ó se os mueran, mirá que son hijos del sol: daldes muy bien de comer, questen gordos y buenos para quando se llegue el dia de la fiesta de nuestro dios para ser sacrificados, para que se festege nuestro dios con ellos, pues son suyos."
+   }
+  ]
+ }
+]

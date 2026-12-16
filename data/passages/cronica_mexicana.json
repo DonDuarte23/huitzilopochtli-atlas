@@ -1,0 +1,4745 @@
+[
+ {
+  "id": "TCM-001",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Migration and foundation (caps. I–III)",
+  "book": null,
+  "chapter": "cap. I",
+  "folio": null,
+  "page": "p. 223",
+  "locator": "cap. I (Migration and foundation (caps. I–III)), p. 223",
+  "title": "Aztlan: the temple of Huitzilopochtli",
+  "tags": [
+   "migr",
+   "temple"
+  ],
+  "themes": [
+   "Migration & foundation",
+   "Temple building"
+  ],
+  "episode": [
+   "Aztlan and the departure"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "Y así ellos propios persuadiendo á los Naturales por la estrechura en que estaban, determinó y les habló su Dios, en quien ellos adoraban Huitzilopochtli, Quetzalcoatl, Tlalocateutl, y otros como se irán tratando. […] Tenian en las Lagunas, y su tierra Aztlan un Cú, y en ella el templo de Huitzilopochtli, Idolo, Dios de ellos, en su mano una flor blanca, en la propia rama del grandor de una rosa de Castilla, de mas de una vara en largo, que llaman ellos Aztaxochitl, de suave olor.",
+  "summary_en": "The chronicle opens: the Mexica's god speaks to them; among the gods they adore are Huitzilopochtli, Quetzalcoatl and Tlalocateutl. In Aztlan they had a Cú with a temple of Huitzilopochtli, whose image held a white flower called aztaxochitl.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 1, 223.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n238/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 223",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n238/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-002",
+   "TCM-008",
+   "TCM-009"
+  ],
+  "page_fields": {
+   "ch": 1,
+   "r": "I",
+   "pp": "223",
+   "pc": "223",
+   "leaf": 238,
+   "more": "",
+   "sec": 0,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-002",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Migration and foundation (caps. I–III)",
+  "book": null,
+  "chapter": "cap. I",
+  "folio": null,
+  "page": "pp. 223–224",
+  "locator": "cap. I (Migration and foundation (caps. I–III)), pp. 223–224",
+  "title": "The migration under his command",
+  "tags": [
+   "migr",
+   "polem"
+  ],
+  "themes": [
+   "Migration & foundation",
+   "Christian polemic"
+  ],
+  "episode": [
+   "Migration"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "[…] el tiempo que á ella llegaron viniendo huyendo desbaratados de los naturales Indios de Culhacan su vecino, que ahora es á dos leguas de la Ciudad de México, persuadidos del Demonio Huitzilopochtli, llegaron á la dicha Ciudad, que es ahora México Tenuchtitlan […]. […] hasta en tanta diminucion, que de veinte dias luego alzaban el sarzo, por mandato de su Dios Huitzilopochtli, y les hablaba, y ellos respondian, y luego á su mandado les decia: adelante Mexicanos que ya vamos llegando al lugar […]. […] pero sobre todo en las partes que llegaban, lo primero que hacian era el Cú, ó templo de su Idolo Dios Huitzilopochtli, y como venian cantidad de ellos, que eran de siete Varrios, cada uno traia el nombre de su Dios; […] y los que mas hablaban con los Indios eran Huitzilopochtli, Tlacolteutli y Mictlantlecutli.",
+  "summary_en": "Persuaded by 'the Demon Huitzilopochtli' the Mexica reach the site of Tenochtitlan. On the way they settle and move on at his command, he speaks to them, and wherever they stop they first build his Cú. He is one of the gods who speak most with them.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 1, 223–24.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n238/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 223",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n238/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-001",
+   "TCM-008",
+   "TCM-009"
+  ],
+  "page_fields": {
+   "ch": 1,
+   "r": "I",
+   "pp": "223–224",
+   "pc": "223–24",
+   "leaf": 238,
+   "more": "",
+   "sec": 0,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-003",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Migration and foundation (caps. I–III)",
+  "book": null,
+  "chapter": "cap. I",
+  "folio": null,
+  "page": "p. 225",
+  "locator": "cap. I (Migration and foundation (caps. I–III)), p. 225",
+  "title": "Malinalxoch is left behind",
+  "tags": [
+   "myth",
+   "bund",
+   "migr"
+  ],
+  "themes": [
+   "Malinalxoch & Coyolxauh",
+   "God-bearers, idol & sacred objects",
+   "Migration & foundation"
+  ],
+  "episode": [
+   "Migration",
+   "Teomamaque, bundle and carried god",
+   "Malinalxoch"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "La hermana mayor que allí quedó con ellos llamada Malinalxoch, que se intitulaba ser hermana del dios Huitzilopochtli, venia con ellos […]. […] usaba del arte de la bruja, con que se transformaba en ave ó animal que ella queria, y por esta causa el dios Huitzilopochtli permitió no traerla en compañía de los mexicanos, que la dexaron dormida en un camino, siendo como era, y se jactaba de ser hermana la Malinalxoch del referido Huitzilopochtli, dejándola él y los viejos dormida; y á esto dijo Tlamacazqui Huitzilopochtli á los viejos que la solian traer cargada (que se llamaban Quauhtlonquetzque, y Axoloa el segundo, y el tercero llamado Tlamacazqui Cuauhcoatl, y el cuarto Ococaltzin): […]",
+  "summary_en": "Malinalxoch, who called herself Huitzilopochtli's sister, used sorcery; for this reason the god let the Mexica leave her asleep on the road. He then speaks to the four elders who carried him (Quauhtlonquetzque, Axoloa, Tlamacazqui Cuauhcoatl, Ococaltzin).",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 1, 225.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n242/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 225",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n242/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-004",
+   "TCM-006",
+   "TCM-057",
+   "TCM-007",
+   "TCM-008"
+  ],
+  "page_fields": {
+   "ch": 1,
+   "r": "I",
+   "pp": "225",
+   "pc": "225",
+   "leaf": 242,
+   "more": "",
+   "sec": 0,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-004",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Migration and foundation (caps. I–III)",
+  "book": null,
+  "chapter": "cap. II",
+  "folio": null,
+  "page": "p. 227",
+  "locator": "cap. II (Migration and foundation (caps. I–III)), p. 227",
+  "title": "Malinalxoch's lament",
+  "tags": [
+   "myth"
+  ],
+  "themes": [
+   "Malinalxoch & Coyolxauh"
+  ],
+  "episode": [
+   "Malinalxoch"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "Trata de lo que hizo y dijo Malinalxoch, hermana de Huitzilopochtli, quando recordó al otro dia que la dejaron dormida y enagenada. […] Padres mios, ¿dónde iremos, pues que con engaño manifiesto me dejó mi hermano Huitzilopochtli? ¿Por dónde se fué, que no veo rastro de su ida, y aquellos malvados con él? Sepamos á qué tierra fueron á parar, adónde hicieron asiento […]",
+  "summary_en": "Chapter heading and Malinalxoch's speech on waking: her 'brother Huitzilopochtli' has left her by deceit, and she asks where he and his people went.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 2, 227.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n244/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 227",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n244/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-003",
+   "TCM-006",
+   "TCM-057"
+  ],
+  "page_fields": {
+   "ch": 2,
+   "r": "II",
+   "pp": "227",
+   "pc": "227",
+   "leaf": 244,
+   "more": "",
+   "sec": 0,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-005",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Migration and foundation (caps. I–III)",
+  "book": null,
+  "chapter": "cap. II",
+  "folio": null,
+  "page": "pp. 227–228",
+  "locator": "cap. II (Migration and foundation (caps. I–III)), pp. 227–228",
+  "title": "Coatepec: his temple and subject gods",
+  "tags": [
+   "temple",
+   "bund",
+   "migr"
+  ],
+  "themes": [
+   "Temple building",
+   "God-bearers, idol & sacred objects",
+   "Migration & foundation"
+  ],
+  "episode": [
+   "Coatepec as a migration station",
+   "Migration",
+   "Temple precinct (Coatepetl) and temple servants"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "Los mexicanos, despues de haber hecho asiento, casas, buhiyos, su templo y Cú de su Dios, comenzaron á hacer casa y adoracion de Huitzilopochtli, y hecho el templo, pusieron luego al pié de Huitzilopochtli una gran xícara, como batea grande, á manera de una fuente de plata grande, con que se demanda limosna ahora en nuestra religion cristiana: habiendo hecho luego á los lados del gran diablo Huitzilopochtli, le pusieron otros demonios á manera de santos, que fueron estos: Yopico, Tlacochcalco, Huitznahuac, Tlacatecpan, Tzommolco, Atempan, Texcacoac, Tlamatzinco, Mollocotlilan, Nonohualco, Zihuatecpan, Izquitlan, Milnahuac, Coaxoxouhcan, Aticpan, todos demonios sugetos al Huitzilopochtli, todo por estilo y órden de Huitzilopochtli por ser el mayoral de todos ellos […]. […] todo por mandado del dios Huitzilopochtli: luego el mismo dios Huitzilopochtli les habló á los mexicanos, quienes no lo veian, sino entendian lo que les hablaba […]. […] y allí les dijo á los mexicanos que el Izcahuitl colorado era su propio cuerpo de Huitzilopochtli, y era su sangre, su sér entero de su cuerpo, y luego les comenzó un cantar, que dice cuicoyan nohuan mitotia.",
+  "summary_en": "At Coatepec the Mexica build Huitzilopochtli's temple, set a great xícara at his feet and place around him other gods (the calpulli names Yopico, Tlacochcalco, Huitznahuac and others), all subject to him. He speaks to them unseen and says the red izcahuitl is his own body and blood.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 2, 227–28.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n244/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 227",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n244/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-012",
+   "TCM-026",
+   "TCM-061",
+   "TCM-015"
+  ],
+  "page_fields": {
+   "ch": 2,
+   "r": "II",
+   "pp": "227–228",
+   "pc": "227–28",
+   "leaf": 244,
+   "more": "",
+   "sec": 0,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-006",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Migration and foundation (caps. I–III)",
+  "book": null,
+  "chapter": "cap. II",
+  "folio": null,
+  "page": "p. 229",
+  "locator": "cap. II (Migration and foundation (caps. I–III)), p. 229",
+  "title": "Coatepec: Coyolxauh killed",
+  "tags": [
+   "myth",
+   "sacr"
+  ],
+  "themes": [
+   "Malinalxoch & Coyolxauh",
+   "Sacrifice & ritual"
+  ],
+  "episode": [
+   "Coatepec: Coyolxauh and the Centzonhuitznahua killed"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "[…] y luego todos ellos juntos Zentzon huitznahuaca, le dieron muchas gracias con mucha humildad, reverencia y lágrimas, y allí se enojó con palabras soberbiosas Huitzilopochtli y les dixo: […]. […] el Huitzilopochtli dixo: ya me comienzo á esforzar, que vienen sobre los Zentzon napam, y sobre mí que soy Huitzilopochtli, que en el juego de pelota teotlachco comen á sus padres que mira, y devisa contra ellos una mujer llamada Coyolxauh, y en el propio lugar de Tlachco, en el agujero del agua que está enmedio tomó Huitzilopochtli á la Coyolxauh, la mató, degolló y le sacó el corazon: amanecido otro dia muy de mañana se vieron los Zentzonapas mexicanos todos los cuerpos agugerados, que no tenia ninguno de ellos corazon, que todos los comió Huitzilopochtli, quien se tornó gran brujo, donde se atemorizaron los mexicanos […]",
+  "summary_en": "Huitzilopochtli grows angry at the Centzon Huitznahua. At the ball court (teotlachco, Tlachco) he seizes Coyolxauh, kills her and takes her heart; next morning the Centzonapas are found without hearts, all eaten by him.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 2, 229.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n246/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 229",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n246/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-003",
+   "TCM-004",
+   "TCM-057"
+  ],
+  "page_fields": {
+   "ch": 2,
+   "r": "II",
+   "pp": "229",
+   "pc": "229",
+   "leaf": 246,
+   "more": "",
+   "sec": 0,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-007",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Migration and foundation (caps. I–III)",
+  "book": null,
+  "chapter": "cap. III",
+  "folio": null,
+  "page": "pp. 230–231",
+  "locator": "cap. III (Migration and foundation (caps. I–III)), pp. 230–231",
+  "title": "Chapultepec: the god-bearers",
+  "tags": [
+   "bund",
+   "migr"
+  ],
+  "themes": [
+   "God-bearers, idol & sacred objects",
+   "Migration & foundation"
+  ],
+  "episode": [
+   "Migration",
+   "Teomamaque, bundle and carried god",
+   "Chapultepec"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "Que trata el comienzo principio de otros años, y primero por Cetecpatl de año, una piedra pedernal, que fué en el nacimiento de Huitzilopochtli, y venida de Tula. Despues de haver comenzado año nuevo, por ellos les habló Huitzilopochtli: alzad el sarzo y caminemos, que cerca de aquí descansaremos otra vez […]. […] y allí cumplió otro año, Ome tuchtli, y allí les habló Huitzilopochtli á los mexicanos, á los sacerdotes que son nombrados Teomamoque, cargadores del dios, que eran Cuauhtlo quetzqui, Axoloa, Tlamacazqui y Aococaltzin […]",
+  "summary_en": "Chapter heading (the year Ce Tecpatl, 'the birth of Huitzilopochtli'). He orders the march to go on; at Chapultepec he speaks to the priests called Teomamoque, 'bearers of the god': Cuauhtlo quetzqui, Axoloa, Tlamacazqui and Aococaltzin.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 3, 230–31.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n247/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 230",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n247/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-008",
+   "TCM-091",
+   "TCM-003"
+  ],
+  "page_fields": {
+   "ch": 3,
+   "r": "III",
+   "pp": "230–231",
+   "pc": "230–31",
+   "leaf": 247,
+   "more": "",
+   "sec": 0,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-008",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Migration and foundation (caps. I–III)",
+  "book": null,
+  "chapter": "cap. III",
+  "folio": null,
+  "page": "pp. 231–232",
+  "locator": "cap. III (Migration and foundation (caps. I–III)), pp. 231–232",
+  "title": "Founding of Tenochtitlan",
+  "tags": [
+   "migr",
+   "temple",
+   "bund"
+  ],
+  "themes": [
+   "Migration & foundation",
+   "Temple building",
+   "God-bearers, idol & sacred objects"
+  ],
+  "episode": [
+   "Teomamaque, bundle and carried god",
+   "Founding of Tenochtitlan",
+   "First temple at the founding"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "[…] hagamos un poco de lugar para sitio, adonde vimos el águila estar encima del tunal, que algun dia querrá venir allí nuestro dios el Tlamacazqui Huitzilopochtli, y así cortaron alguna cantidad de céspedes, y fueron alargando y ensanchando el sitio del águila desde junto á la quebrada y ojo grande de agua hondable, que así le dijo y mandó el sacerdote lo hiciesen los mexicanos por mandado del ídolo dios Huitzilopochtli de los mexicanos, lo qual iban haciendo cada dia con mucho trabajo, y luego hicieron una hermita pequeña toda de carrizo y tule de el Quetzalcoatl, junto al tunal del águila y ojo de agua, por no tener adobes […]. […] y ni mas ni menos estacaron la casa del ídolo Huitzilopochtli, y siendo de noche hicieron junta y les dijo el sacerdote Quauhtloquetzqui: hermanos, ya es tiempo que os dividais un trecho unos de otros, en cuatro partes, cercando enmedio el templo de Huitzilopochtli y nombrad los barrios en cada una parte, y así concertado para dividirse les habló el propio ídolo Huitzilopochtli á todos […]",
+  "summary_en": "At the eagle on the cactus the Mexica clear a site 'where our god the Tlamacazqui Huitzilopochtli will come'. By his order they build a small reed shrine, stake out his house, and divide into four parts around his temple; the idol itself speaks to all of them.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 3, 231–32.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n248/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 231",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n248/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-007",
+   "TCM-091",
+   "TCM-003",
+   "TCM-009"
+  ],
+  "page_fields": {
+   "ch": 3,
+   "r": "III",
+   "pp": "231–232",
+   "pc": "231–32",
+   "leaf": 248,
+   "more": "",
+   "sec": 0,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-009",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Migration and foundation (caps. I–III)",
+  "book": null,
+  "chapter": "cap. III",
+  "folio": null,
+  "page": "p. 232",
+  "locator": "cap. III (Migration and foundation (caps. I–III)), p. 232",
+  "title": "He consoles the Mexica",
+  "tags": [
+   "migr"
+  ],
+  "themes": [
+   "Migration & foundation"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "Entendido por los mexicanos, entristeciéronse y comenzaron á llorar amargamente; visto por su dios Huitzilopochtli, llamólos, aunque no le veian visiblemente, y dijo á Ococaltzin, sacerdote y principal: […]. […] Consolados los mexicanos por el mandato del dios Huitzilopochtli […]",
+  "summary_en": "When the Mexica weep, their god Huitzilopochtli calls them, unseen, and speaks through the priest Ococaltzin; they are consoled by his command.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 3, 232.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n249/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 232",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n249/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-008",
+   "TCM-002",
+   "TCM-001"
+  ],
+  "page_fields": {
+   "ch": 3,
+   "r": "III",
+   "pp": "232",
+   "pc": "232",
+   "leaf": 249,
+   "more": "",
+   "sec": 0,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-010",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Acamapichtli to Chimalpopoca (caps. IV–V)",
+  "book": null,
+  "chapter": "cap. IV",
+  "folio": null,
+  "page": "pp. 233–234",
+  "locator": "cap. IV (Acamapichtli to Chimalpopoca (caps. IV–V)), pp. 233–234",
+  "title": "Huitzilihuitl and the house of the abusión",
+  "tags": [
+   "rule",
+   "epit"
+  ],
+  "themes": [
+   "Kingship & coronation",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [
+   "Rulers: election, coronation and the god"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "[…] asimismo esté, asista y repare la casa antigua de la abusion Tetzahuitl, dios Huitzilopochtli, quién será el que será padre de este nuestro ídolo Huitzilopochtli […]. […] ¿á quién podremos demandar por nuestro rey y señor, estando como estamos congregados los cuatro barrios de México Tenuchtitlan, si no es á nuestro nieto hijo muy querido Huitzilihuitl? que aunque es mancebo, él guardará, regirá la casa de la abusion Huitzilopochtli y patria mexicana […]. […] es querido, reverenciado y adorado la abusion de Huitzilopochtli, tan estimado y querido de todos nosotros […]",
+  "summary_en": "After Acamapichtli's death the elders seek a ruler to guard and repair 'the old house of the abusión Tetzahuitl, god Huitzilopochtli', and choose Huitzilihuitl.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 4, 233–34.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n250/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 233",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n250/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-011",
+   "TCM-047",
+   "TCM-052",
+   "TCM-071"
+  ],
+  "page_fields": {
+   "ch": 4,
+   "r": "IV",
+   "pp": "233–234",
+   "pc": "233–34",
+   "leaf": 250,
+   "more": "",
+   "sec": 1,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-011",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Itzcoatl (caps. VI–XVIII)",
+  "book": null,
+  "chapter": "cap. VI",
+  "folio": null,
+  "page": "pp. 239–240",
+  "locator": "cap. VI (Itzcoatl (caps. VI–XVIII)), pp. 239–240",
+  "title": "Itzcoatl's installation",
+  "tags": [
+   "rule",
+   "epit"
+  ],
+  "themes": [
+   "Kingship & coronation",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [
+   "Rulers: election, coronation and the god"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "Nieto muy preciado y querido nuestro y de toda esta República Mexicana, mirad que este cargo y trabajo que ahora tomais, le tuvieron y trajeron vuestros antepasados á cuestas, mirando, gobernando y haciendo justicia, acrecentando la casa de Huitzilopochtli, abusion Tetzauh teutl, mirando con prudencia y humildad á los viejos y viejas, niños y niñas […]. […] y con esto quedó en su asiento lugar de judicatura y audiencia, y primeramente hizo su humillacion y acatamiento al dios abusion Tetzauh Huitzilopochtli, y entendido por los tecpanecas el nuevo rey electo, recibieron gran dolor y pesar todos ellos en sus corazones, por las malas intenciones y rencor que tenian.",
+  "summary_en": "The elders charge Itzcoatl to increase 'the house of Huitzilopochtli, abusión Tetzauh teutl'; once seated, he first pays homage to the god.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 6, 239–40.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n256/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 239",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n256/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-010",
+   "TCM-047",
+   "TCM-052",
+   "TCM-071"
+  ],
+  "page_fields": {
+   "ch": 6,
+   "r": "VI",
+   "pp": "239–240",
+   "pc": "239–40",
+   "leaf": 256,
+   "more": "",
+   "sec": 2,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-012",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Itzcoatl (caps. VI–XVIII)",
+  "book": null,
+  "chapter": "cap. VI",
+  "folio": null,
+  "page": "p. 240",
+  "locator": "cap. VI (Itzcoatl (caps. VI–XVIII)), p. 240",
+  "title": "Should the idol go to Azcapotzalco?",
+  "tags": [
+   "war",
+   "bund",
+   "epit"
+  ],
+  "themes": [
+   "War, tribute & empire",
+   "God-bearers, idol & sacred objects",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] de mi albedrío digo que será bien, para conseguir libertad á las pobres mujeres, viejos y niños, y tambien nosotros, que nos sometamos á los tecpanecas, llevémosles allá el abusion ídolo Huitzilopochtli, que puestos y salidos de esta laguna acordaremos lo que mas nos convenga á todos […]. […] Responded lo que á vosotros os parece, dejar en poder ageno á nuestro dios Tetzauh Huitzilopochtli, sobre esto no nos suceda peor partido. […] ó no ser sugetos los mexicanos á los de Azcaputzalco, y llevar á su poder á nuestro ídolo Huitzilopochtli, sepamos este consejo y acuerdo, ¿ó pensais de pasar por ello? ¿Quién será el mensajero que irá con tal embajada? […]",
+  "summary_en": "In the Tepanec crisis some propose submitting and carrying 'the abusión idol Huitzilopochtli' to the Tepanecs; the council debates leaving 'our god Tetzauh Huitzilopochtli' in foreign hands.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 6, 240.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n257/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 240",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n257/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-005",
+   "TCM-026",
+   "TCM-061",
+   "TCM-013"
+  ],
+  "page_fields": {
+   "ch": 6,
+   "r": "VI",
+   "pp": "240",
+   "pc": "240",
+   "leaf": 257,
+   "more": "",
+   "sec": 2,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-013",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Itzcoatl (caps. VI–XVIII)",
+  "book": null,
+  "chapter": "cap. XII",
+  "folio": null,
+  "page": "pp. 258–259",
+  "locator": "cap. XII (Itzcoatl (caps. VI–XVIII)), pp. 258–259",
+  "title": "Coyoacan is warned",
+  "tags": [
+   "war"
+  ],
+  "themes": [
+   "War, tribute & empire"
+  ],
+  "episode": [
+   "War, conquest and empire"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "[…] habeis de saber, que los mexicanos tambien son enviados, y traidos allí por su Dios Huitzilopochtli, el cual es recio, y poderoso, mirad vosotros ahora lo que pretendeis hacer, y la junta que haceis, y mirad como os sucederá […]",
+  "summary_en": "A speaker warns the Tepanec alliance that the Mexica were sent and brought by their god Huitzilopochtli, who is strong and powerful.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 12, 258–59.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n277/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 258",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n277/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-012",
+   "TCM-014",
+   "TCM-016",
+   "TCM-017"
+  ],
+  "page_fields": {
+   "ch": 12,
+   "r": "XII",
+   "pp": "258–259",
+   "pc": "258–59",
+   "leaf": 277,
+   "more": "",
+   "sec": 2,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-014",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Itzcoatl (caps. VI–XVIII)",
+  "book": null,
+  "chapter": "cap. XV",
+  "folio": null,
+  "page": "p. 268",
+  "locator": "cap. XV (Itzcoatl (caps. VI–XVIII)), p. 268",
+  "title": "After the Tepanec war",
+  "tags": [
+   "war",
+   "epit"
+  ],
+  "themes": [
+   "War, tribute & empire",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [
+   "War, conquest and empire"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "Ea señores y hermanos mios, id y descansad del gran trabajo que habeis llevado, y hecho en la guerra, para la quietud de vuestro pueblo mexicano y su grandeza, y su señorio que habeis de tener de hoy en adelante en Tenuchtitlan, pues por mandado de nuestro Dios Huitzilipochtli que hemos de aguardar, y esperar á todas las naciones de este mundo, para su honra y fama, y nombramiento en todo el mundo, que es como abusion Tetzahuitl este nuestro Dios Huitzilipochtli. […] que el Dios Huitzilopochtli le acrecentase mucho años de vida, estado y gobierno, y le diese mucho mas señorío, que lo agradecian con buena voluntad.",
+  "summary_en": "After the victory over the Tepanecs the Mexica are told that, by command of 'our god Huitzilipochtli', they will await all nations; he is called 'abusión Tetzahuitl'. The lords answer, wishing that the god grant the ruler long life.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 15, 268.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n287/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 268",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n287/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-013",
+   "TCM-012",
+   "TCM-016",
+   "TCM-017"
+  ],
+  "page_fields": {
+   "ch": 15,
+   "r": "XV",
+   "pp": "268",
+   "pc": "268",
+   "leaf": 287,
+   "more": "",
+   "sec": 2,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-015",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Itzcoatl (caps. VI–XVIII)",
+  "book": null,
+  "chapter": "cap. XVI",
+  "folio": null,
+  "page": "p. 273",
+  "locator": "cap. XVI (Itzcoatl (caps. VI–XVIII)), p. 273",
+  "title": "Stone and wood for his house",
+  "tags": [
+   "temple"
+  ],
+  "themes": [
+   "Temple building"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "[…] besan vuestros exelentes pies, y manos, y suplican á esta excelente corte y república de señores principales, les deis licencia para que podamos llevar una poca de piedra de peñas para labrar la casa de nuestro Dios Huitzilipochtli, y una poca de madera de ayauhcuahuitl pinabete, y esto es á lo que venimos.",
+  "summary_en": "A request for leave to take stone and pine wood (ayauhcuahuitl) to build the house of 'our god Huitzilipochtli'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 16, 273.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n294/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 273",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n294/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-018",
+   "TCM-019",
+   "TCM-005",
+   "TCM-026"
+  ],
+  "page_fields": {
+   "ch": 16,
+   "r": "XVI",
+   "pp": "273",
+   "pc": "273",
+   "leaf": 294,
+   "more": "",
+   "sec": 2,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-016",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Itzcoatl (caps. VI–XVIII)",
+  "book": null,
+  "chapter": "cap. XVIII",
+  "folio": null,
+  "page": "p. 281",
+  "locator": "cap. XVIII (Itzcoatl (caps. VI–XVIII)), p. 281",
+  "title": "Cuitlahuac sends its daughters",
+  "tags": [
+   "war",
+   "epit"
+  ],
+  "themes": [
+   "War, tribute & empire",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "Señores mios, preciados mexicanos, amigos y vasallos del Rey Itzcoatl, veis aquí todas estas cosas, que estas serán cosas de nuestro pecho y tributo, y hagamos lo que mandais, llevaremos al gran Palacio Mexicano nuestras hijas y hermanas á donde tiene su silla y asiento el Tezahuitl abusion Huitzilopochtli, y las llevaremos al lugar de los cantos y areitos como vosotros lo mandais en Cuicoyan lugar público de canto de los mancebos conquistadores […]",
+  "summary_en": "The lords of Cuitlahuac agree to bring their daughters and sisters to the palace where 'the Tezahuitl abusión Huitzilopochtli' has his seat, for the songs and dances at the cuicoyan.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 18, 281.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n302/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 281",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n302/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-017",
+   "TCM-014",
+   "TCM-013",
+   "TCM-012"
+  ],
+  "page_fields": {
+   "ch": 18,
+   "r": "XVIII",
+   "pp": "281",
+   "pc": "281",
+   "leaf": 302,
+   "more": "",
+   "sec": 2,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-017",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma I (caps. XIX–XLI)",
+  "book": null,
+  "chapter": "cap. XX",
+  "folio": null,
+  "page": "p. 285",
+  "locator": "cap. XX (Moctezuma I (caps. XIX–XLI)), p. 285",
+  "title": "Acolhua lands for the Mexica",
+  "tags": [
+   "war",
+   "epit"
+  ],
+  "themes": [
+   "War, tribute & empire",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] tomad, señores mexicanos, un poco de tierra, y haced entre vosotros reparticion de las tierras á donde coman y beban mis hermanos é hijos los mexicanos como á mi padre y madre, que es México Tenuchtitlan y señores de él, y sea en mayor aumento á Tetzahuitl abusion Huitzilipochtli, y les serviremos con agua manos […]",
+  "summary_en": "Nezahualcoyotl gives land to the Mexica, 'for the greater increase of the Tetzahuitl abusión Huitzilipochtli'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 20, 285.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n306/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 285",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n306/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-016",
+   "TCM-014",
+   "TCM-020",
+   "TCM-013"
+  ],
+  "page_fields": {
+   "ch": 20,
+   "r": "XX",
+   "pp": "285",
+   "pc": "285",
+   "leaf": 306,
+   "more": "",
+   "sec": 3,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-018",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma I (caps. XIX–XLI)",
+  "book": null,
+  "chapter": "cap. XXI",
+  "folio": null,
+  "page": "pp. 287–288",
+  "locator": "cap. XXI (Moctezuma I (caps. XIX–XLI)), pp. 287–288",
+  "title": "Moctezuma I begins the temple",
+  "tags": [
+   "temple",
+   "epit",
+   "rule"
+  ],
+  "themes": [
+   "Temple building",
+   "Tetzahuitl / abusión epithets",
+   "Kingship & coronation"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "Pasados algunos años dijo el rey Moctezuma á Cihuacoatl Tlacaeleltzin general y oidor, ¿paréceme que ha muchos dias que estamos muy ociosos? Comencemos, pues, y labremos el templo y casa de Tetzahuitl abusion Huitzilipochtli, y para esto quisiera que fueran mensajeros á los señores de los pueblos á darles aviso de ello […]. […] Vosotros, señores, todos sois hijos adoptivos de Tetzahuitl abusion Huitzilipochtli, estais recibidos en su gracia y amparo, que ya en sus haldas y seno os tiene puestos á todos, y mirad que de hoy en adelante por vosotros, como á verdaderos hijos queridos y regalados como los demás, es necesario que á un Dios tan verdadero y favorecedor de sus hijos, le hagamos su templo y casa nombrada por todo el mundo, conforme á la grandeza de su alto valor.",
+  "summary_en": "Moctezuma I proposes to build the temple of 'Tetzahuitl abusión Huitzilipochtli'; Tlacaelel tells the subject lords they are the god's 'adopted children' and must build him a temple famed throughout the world.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 21, 287–88.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n308/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 287",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n308/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-031",
+   "TCM-032",
+   "TCM-033",
+   "TCM-034",
+   "TCM-045"
+  ],
+  "page_fields": {
+   "ch": 21,
+   "r": "XXI",
+   "pp": "287–288",
+   "pc": "287–88",
+   "leaf": 308,
+   "more": "289",
+   "sec": 3,
+   "n": ""
+  },
+  "also_named_in_chapter": "p. 289"
+ },
+ {
+  "id": "TCM-019",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma I (caps. XIX–XLI)",
+  "book": null,
+  "chapter": "cap. XXI",
+  "folio": null,
+  "page": "p. 289",
+  "locator": "cap. XXI (Moctezuma I (caps. XIX–XLI)), p. 289",
+  "title": "Stone requested from Chalco",
+  "tags": [
+   "temple",
+   "war"
+  ],
+  "themes": [
+   "Temple building",
+   "War, tribute & empire"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "[…] nos quieran favorecer en darnos de merced, una poca de piedra pesada para la obra y casa de nuestro gran Dios Tetzazuitl Huitzilopochtli, que se lo envian á rogar los señores, el Rey Moctezuma, y Cihuacoatl Tlacaeleltzin […]",
+  "summary_en": "Envoys are sent to ask Chalco for heavy stone for the house of 'our great god Tetzazuitl Huitzilopochtli'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 21, 289.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n310/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 289",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n310/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-018",
+   "TCM-015",
+   "TCM-026",
+   "TCM-031"
+  ],
+  "page_fields": {
+   "ch": 21,
+   "r": "XXI",
+   "pp": "289",
+   "pc": "289",
+   "leaf": 310,
+   "more": "",
+   "sec": 3,
+   "n": "Spelling as printed in the 1878 edition: “Tetzazuitl”."
+  },
+  "edition_note": "Spelling as printed in the 1878 edition: “Tetzazuitl”."
+ },
+ {
+  "id": "TCM-020",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma I (caps. XIX–XLI)",
+  "book": null,
+  "chapter": "cap. XXII",
+  "folio": null,
+  "page": "p. 291",
+  "locator": "cap. XXII (Moctezuma I (caps. XIX–XLI)), p. 291",
+  "title": "The Chalco war",
+  "tags": [
+   "war"
+  ],
+  "themes": [
+   "War, tribute & empire"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] ahora es ello: ea, señor; y llamando á Huitzilipochtli con vosotros, comenzaron los chalcas á vocear diciéndoles: Ea, mexicanos, ahora se ha de […]",
+  "summary_en": "Fragment of an exchange in the Chalco war in which Huitzilipochtli is invoked; the chalcas then shout at the Mexica.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 22, 291.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n312/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 291",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n312/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-021",
+   "TCM-017",
+   "TCM-023",
+   "TCM-016"
+  ],
+  "page_fields": {
+   "ch": 22,
+   "r": "XXII",
+   "pp": "291",
+   "pc": "291",
+   "leaf": 312,
+   "more": "",
+   "sec": 3,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-021",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma I (caps. XIX–XLI)",
+  "book": null,
+  "chapter": "cap. XXIII",
+  "folio": null,
+  "page": "p. 293",
+  "locator": "cap. XXIII (Moctezuma I (caps. XIX–XLI)), p. 293",
+  "title": "'Our god is more excellent'",
+  "tags": [
+   "war",
+   "epit"
+  ],
+  "themes": [
+   "War, tribute & empire",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] por eso que nuestro Dios Huitzilopochtli hueitetzahuitl es mas aventajado […]",
+  "summary_en": "In the battle with Chalco: 'our god Huitzilopochtli hueitetzahuitl is more excellent'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 23, 293.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n314/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 293",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n314/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-020",
+   "TCM-023",
+   "TCM-024",
+   "TCM-017"
+  ],
+  "page_fields": {
+   "ch": 23,
+   "r": "XXIII",
+   "pp": "293",
+   "pc": "293",
+   "leaf": 314,
+   "more": "",
+   "sec": 3,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-022",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma I (caps. XIX–XLI)",
+  "book": null,
+  "chapter": "cap. XXV",
+  "folio": null,
+  "page": "pp. 300–301",
+  "locator": "cap. XXV (Moctezuma I (caps. XIX–XLI)), pp. 300–301",
+  "title": "Mourning the dead of Chalco",
+  "tags": [
+   "funer"
+  ],
+  "themes": [
+   "Funerary rites"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] y mandó que hiciesen en la plaza y patio del templo de Huitzilipochtli asentar la música con canto y baile triste […]. […] esto duró cuatro dias, y al cabo de ellos todos juntos toman el bulto vestido y en medio del gran patio, frontero del gran Cú de Huitzilipochtli, quemaron el bulto á fuego bravo que llaman quitlepanquetza, gran ceremonia de idolatría, quiere decir, quemaban los cuerpos muertos en la guerra pasada.",
+  "summary_en": "Songs and a mourning dance are held in the patio of his temple; after four days the effigies of the war dead are burnt before his great Cú (quitlepanquetza).",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 25, 300–301.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n321/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 300",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n321/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-046",
+   "TCM-051",
+   "TCM-078",
+   "TCM-070"
+  ],
+  "page_fields": {
+   "ch": 25,
+   "r": "XXV",
+   "pp": "300–301",
+   "pc": "300–301",
+   "leaf": 321,
+   "more": "",
+   "sec": 3,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-023",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma I (caps. XIX–XLI)",
+  "book": null,
+  "chapter": "cap. XXVI",
+  "folio": null,
+  "page": "p. 303",
+  "locator": "cap. XXVI (Moctezuma I (caps. XIX–XLI)), p. 303",
+  "title": "Return from Chalco",
+  "tags": [
+   "war",
+   "epit"
+  ],
+  "themes": [
+   "War, tribute & empire",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "Señor, llegado hemos á nuestra casa y á nuestro real imperio, lugar y silla vuestra, y de toda esta corte de Tenuchtitlan, México, Toltzalan, Acatzalan, adonde está ya visto, rige, gobierna y trabaja en su alto lugar el abusion y Dios Tetzahuitl Huitzilopochtli, y han de ser los chalcas totalmente perdidos, porque en nuestras manos están […]",
+  "summary_en": "The captains tell Moctezuma that in Tenochtitlan 'the abusión and god Tetzahuitl Huitzilopochtli' rules from his high place, and that Chalco is lost.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 26, 303.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n324/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 303",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n324/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-024",
+   "TCM-021",
+   "TCM-020",
+   "TCM-027"
+  ],
+  "page_fields": {
+   "ch": 26,
+   "r": "XXVI",
+   "pp": "303",
+   "pc": "303",
+   "leaf": 324,
+   "more": "",
+   "sec": 3,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-024",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma I (caps. XIX–XLI)",
+  "book": null,
+  "chapter": "cap. XXVII",
+  "folio": null,
+  "page": "p. 309",
+  "locator": "cap. XXVII (Moctezuma I (caps. XIX–XLI)), p. 309",
+  "title": "Tepeaca submits",
+  "tags": [
+   "war",
+   "sacr"
+  ],
+  "themes": [
+   "War, tribute & empire",
+   "Sacrifice & ritual"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] y allí delante de Huitzilipochtli, hicieron sacrificio sacándose sangre de encima de las orejas y de las puntas de las lenguas […]. […] señor nuestro y rey natural, todos vuestros vasallos, viejos, mozos, niños, mugeres y niñas han venido á darse por esclavos á nuestro gran Dios que ahora es Huitzilipochtli, y hacer creer en él y á vuestra magestad, y daros nuestro vasallage y obediencia, nosotros los naturales de Tepeaca, y nos hémos ofrecido por vasallos de Huitzilopochtli y vuestro […]",
+  "summary_en": "Blood offerings are made before Huitzilipochtli; the people of Tepeaca give themselves as slaves 'to our great god who now is Huitzilipochtli' and as vassals of him and of the ruler.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 27, 309.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n332/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 309",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n332/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-023",
+   "TCM-021",
+   "TCM-027",
+   "TCM-020"
+  ],
+  "page_fields": {
+   "ch": 27,
+   "r": "XXVII",
+   "pp": "309",
+   "pc": "309",
+   "leaf": 332,
+   "more": "",
+   "sec": 3,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-025",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma I (caps. XIX–XLI)",
+  "book": null,
+  "chapter": "cap. XXIX",
+  "folio": null,
+  "page": "p. 317",
+  "locator": "cap. XXIX (Moctezuma I (caps. XIX–XLI)), p. 317",
+  "title": "Huastec captives for his feast",
+  "tags": [
+   "sacr",
+   "war",
+   "epit"
+  ],
+  "themes": [
+   "Sacrifice & ritual",
+   "War, tribute & empire",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] que con ellos habian de celebrar la fiesta de Huitzilopachtli, ó aspados, ó abiertos por los pechos, ó quemados con fuego, ó en areito y mitote del baile en el gran Cú del Huitzilopochtli […]. […] pues primeramente se hace esto por el Tetzahuitl abusion Huitzilopochtli, y luego la honra de nuestro imperio mexicano, que tan temido es en el mundo.",
+  "summary_en": "Captives are fed to be sacrificed at 'the feast of Huitzilopachtli' (so printed); war is waged first 'for the Tetzahuitl abusión Huitzilopochtli' and then for the empire.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 29, 317.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n340/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 317",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n340/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-029",
+   "TCM-041",
+   "TCM-042",
+   "TCM-043"
+  ],
+  "page_fields": {
+   "ch": 29,
+   "r": "XXIX",
+   "pp": "317",
+   "pc": "317",
+   "leaf": 340,
+   "more": "316",
+   "sec": 3,
+   "n": "Spelling as printed in the 1878 edition: “Huitzilopachtli”."
+  },
+  "edition_note": "Spelling as printed in the 1878 edition: “Huitzilopachtli”.",
+  "also_named_in_chapter": "p. 316"
+ },
+ {
+  "id": "TCM-026",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma I (caps. XIX–XLI)",
+  "book": null,
+  "chapter": "cap. XXX",
+  "folio": null,
+  "page": "pp. 318–321",
+  "locator": "cap. XXX (Moctezuma I (caps. XIX–XLI)), pp. 318–321",
+  "title": "Moctezuma's feast and the stone",
+  "tags": [
+   "temple",
+   "sacr",
+   "bund"
+  ],
+  "themes": [
+   "Temple building",
+   "Sacrifice & ritual",
+   "God-bearers, idol & sacred objects"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "Trata cómo Moctezuma acordó para honra de Huitzilipochtli, y recordacion de los años para su festividad, y para los años de bisiesto celebrar una gran Pascua con mortandad de los esclavos habidos en guerra. […] que ellos ensalzasen y aventajasen la altura de la casa y templo de Huitzilipochtli, y que allí ni mas ni menos se comenzase el sacrificio de Huitzilopochtli, con matar allí á los huastecos presos […]. […] y de el Idolo Huitzilipochtli, que este era labrado de piedra, arrimado á la pared, cosa que estuviera mirando á la piedra, ó rodesno […]. […] Otros viejos representaron la figura de diversos dioses sugetos al Huitzilopochtli, al uno llamaron Itzpapalotl […]",
+  "summary_en": "Moctezuma orders a great feast in Huitzilipochtli's honour; his temple is raised and a great stone placed before 'the idol Huitzilipochtli, made of stone'; old men represent gods subject to him.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 30, 318–21.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n341/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 318",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n341/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-029",
+   "TCM-039",
+   "TCM-087",
+   "TCM-012",
+   "TCM-005"
+  ],
+  "page_fields": {
+   "ch": 30,
+   "r": "XXX",
+   "pp": "318–321",
+   "pc": "318–21",
+   "leaf": 341,
+   "more": "",
+   "sec": 3,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-027",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma I (caps. XIX–XLI)",
+  "book": null,
+  "chapter": "cap. XXXI",
+  "folio": null,
+  "page": "p. 327",
+  "locator": "cap. XXXI (Moctezuma I (caps. XIX–XLI)), p. 327",
+  "title": "Revenge for the envoys",
+  "tags": [
+   "war",
+   "epit"
+  ],
+  "themes": [
+   "War, tribute & empire",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] pues lo que iban á pedir y demandar de nuestra parte no era para nosotros, sino ofrenda al tetzahuitl Huitzilopochtli, y á él se le hizo esta ofensa y agravio, no á nosotros […]",
+  "summary_en": "The killing of envoys is an offence against 'the tetzahuitl Huitzilopochtli', since the tribute they sought was an offering to him.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 31, 327.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n352/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 327",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n352/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-028",
+   "TCM-024",
+   "TCM-030",
+   "TCM-023"
+  ],
+  "page_fields": {
+   "ch": 31,
+   "r": "XXXI",
+   "pp": "327",
+   "pc": "327",
+   "leaf": 352,
+   "more": "",
+   "sec": 3,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-028",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma I (caps. XIX–XLI)",
+  "book": null,
+  "chapter": "cap. XXXII",
+  "folio": null,
+  "page": "pp. 329–333",
+  "locator": "cap. XXXII (Moctezuma I (caps. XIX–XLI)), pp. 329–333",
+  "title": "Penance before the war",
+  "tags": [
+   "war",
+   "sacr"
+  ],
+  "themes": [
+   "War, tribute & empire",
+   "Sacrifice & ritual"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] y ante todas cosas, para el acierto de nuestra victoria, coged viznagas y puntas de magueyes, y haced en vuestras personas penitencia ante el templo y Dios Huitzilopochtli […]. […] caminando derecho al gran Cú del templo de Huitzilopochtli, y hecha su oracion se fueron luego á hacer reverencia á Moctezuma y á todo el Senado […]. […] sino que los regalasen para cuando fuesen menester al gran sacrificio de Huitzilopochtli.",
+  "summary_en": "Warriors do penance before the temple and god; on return they go to his great Cú, and captives are kept for his great sacrifice.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 32, 329–33.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n354/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 329",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n354/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-027",
+   "TCM-030",
+   "TCM-024",
+   "TCM-023"
+  ],
+  "page_fields": {
+   "ch": 32,
+   "r": "XXXII",
+   "pp": "329–333",
+   "pc": "329–33",
+   "leaf": 354,
+   "more": "",
+   "sec": 3,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-029",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma I (caps. XIX–XLI)",
+  "book": null,
+  "chapter": "cap. XXXIII",
+  "folio": null,
+  "page": "pp. 338–339",
+  "locator": "cap. XXXIII (Moctezuma I (caps. XIX–XLI)), pp. 338–339",
+  "title": "The Teocuauhxicalli",
+  "tags": [
+   "sacr",
+   "bund"
+  ],
+  "themes": [
+   "Sacrifice & ritual",
+   "God-bearers, idol & sacred objects"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "Otro dia dijo Moctezuma á Cihuacoatl y Tlacaeleltzin: será bien que se ponga el vaso de madera ó de piedra para el sacrificio de nuestro dios Huitzilopochtli, que es Teocuauhxicalli […]. […] el proprio Moctezuma, como el primero y principal, abria al miserable indio con el pedernal por los pechos, teniéndole tres ó cuatro de los matadores, y tomando la sangre caliente la arrojaba hácia el Oriente del Sol, y luego los otros le sacaban el corazon caliente y lo presentaban al idolo Huitzilopochtli, que estaba delante arrimado á la pared, de bulto, mayor que de estado y medio, como ahora se vé. […] se hacia solemne baile, mitote y areito en la gran plaza de Huitzilopochtli y frontero del palacio […]",
+  "summary_en": "Moctezuma proposes a vessel for the sacrifice of 'our god Huitzilopochtli' (Teocuauhxicalli); hearts are offered to his life-size idol, and dances are held in his plaza.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 33, 338–39.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n365/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 338",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n365/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-026",
+   "TCM-039",
+   "TCM-087",
+   "TCM-025"
+  ],
+  "page_fields": {
+   "ch": 33,
+   "r": "XXXIII",
+   "pp": "338–339",
+   "pc": "338–39",
+   "leaf": 365,
+   "more": "",
+   "sec": 3,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-030",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma I (caps. XIX–XLI)",
+  "book": null,
+  "chapter": "cap. XXXV",
+  "folio": null,
+  "page": "pp. 347–349",
+  "locator": "cap. XXXV (Moctezuma I (caps. XIX–XLI)), pp. 347–349",
+  "title": "Cuetlaxtlan pledges tribute",
+  "tags": [
+   "war",
+   "epit"
+  ],
+  "themes": [
+   "War, tribute & empire",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] allende de nuestro tributo que antes habiamos prometido dar á la corona mexicana, por los merecimientos del muy gran dios Tetzahuitl Huitzilopochtli y por nuestro rey Moctezuma […]. […] tambien dieron palabra de ser fieles y leales vasallos del Tetzahuitl Huitzilopochtli, y á la corona y señorío de México Tenuchtitlan, y con esto subieron al gran Cú de Huitzilopochtli, y muy humildes y arrodillados besaron con un dedo de su mano la tierra del suelo, en señal de obediencia […]",
+  "summary_en": "The Huastecs pledge more tribute 'by the merits of the very great god Tetzahuitl Huitzilopochtli'; the Cuetlaxtecas swear loyalty to him and kiss the earth at his Cú.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 35, 347–49.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n374/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 347",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n374/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-028",
+   "TCM-027",
+   "TCM-035",
+   "TCM-024"
+  ],
+  "page_fields": {
+   "ch": 35,
+   "r": "XXXV",
+   "pp": "347–349",
+   "pc": "347–49",
+   "leaf": 374,
+   "more": "",
+   "sec": 3,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-031",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma I (caps. XIX–XLI)",
+  "book": null,
+  "chapter": "cap. XXXVII",
+  "folio": null,
+  "page": "p. 357",
+  "locator": "cap. XXXVII (Moctezuma I (caps. XIX–XLI)), p. 357",
+  "title": "Jewels in the foundations",
+  "tags": [
+   "temple"
+  ],
+  "themes": [
+   "Temple building"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "[…] estas piedras se mandaron mezclar con cal y arena, tezontlali, para el cimiento de la casa de Huitzilopochtli. Esto segun entre estos dos señores Moctezuma y Cihuacoatl Tlacaeleltzin por persuacion del proprio Huitzilopochtli, y esto con cantidad de oro en polvo, los que tenian lo dieron.",
+  "summary_en": "Precious stones are mixed into the foundations of his house, 'at the persuasion of Huitzilopochtli himself'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 37, 357.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n384/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 357",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n384/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-018",
+   "TCM-032",
+   "TCM-033",
+   "TCM-034",
+   "TCM-045"
+  ],
+  "page_fields": {
+   "ch": 37,
+   "r": "XXXVII",
+   "pp": "357",
+   "pc": "357",
+   "leaf": 384,
+   "more": "355, 356",
+   "sec": 3,
+   "n": ""
+  },
+  "also_named_in_chapter": "pp. 355, 356"
+ },
+ {
+  "id": "TCM-032",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma I (caps. XIX–XLI)",
+  "book": null,
+  "chapter": "cap. XXXVIII",
+  "folio": null,
+  "page": "pp. 358–361",
+  "locator": "cap. XXXVIII (Moctezuma I (caps. XIX–XLI)), pp. 358–361",
+  "title": "Captives for the new temple",
+  "tags": [
+   "temple",
+   "sacr",
+   "war"
+  ],
+  "themes": [
+   "Temple building",
+   "Sacrifice & ritual",
+   "War, tribute & empire"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "[…] que ellos estaban puestos y aparejados con ánimos valerosos para traer las ofrendas que pertenecian á Huitzilopochtli por la nueva casa y Cú que se le habia hecho y acabado […]. […] Luego que llegaron se fueron derechos al gran Cú de Huitzilopochtli, y arrodillados delante de él, con el dedo de enmedio de la mano tomaban tierra, y la comian en señal de obediencia y vasallage […]. […] Soy de dictámen, si os parece á vos, que con estos de Huaxaca hagamos gran sacrificio á Huitzilopochtli, pues veis lo mucho que por nosotros hace, y siempre somos vencedores en las guerras, y mediante él tenemos tantos vasallos, pueblos, rentas y riquezas.",
+  "summary_en": "Warriors go to bring the offerings owed to Huitzilopochtli for his new house and Cú; captives eat earth before him, and Moctezuma proposes a great sacrifice to him.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 38, 358–61.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n385/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 358",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n385/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-018",
+   "TCM-031",
+   "TCM-033",
+   "TCM-034",
+   "TCM-045"
+  ],
+  "page_fields": {
+   "ch": 38,
+   "r": "XXXVIII",
+   "pp": "358–361",
+   "pc": "358–61",
+   "leaf": 385,
+   "more": "",
+   "sec": 3,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-033",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma I (caps. XIX–XLI)",
+  "book": null,
+  "chapter": "cap. XXXIX",
+  "folio": null,
+  "page": "p. 362",
+  "locator": "cap. XXXIX (Moctezuma I (caps. XIX–XLI)), p. 362",
+  "title": "Finishing the great Cú",
+  "tags": [
+   "temple",
+   "epit"
+  ],
+  "themes": [
+   "Temple building",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "Trata de las cosas que pasaron entre Moctezuma y Cihuacoatl Tlacaeleltzin, sobre el acabar el gran Cú de Huitzilopochtli y brasero de piedra, y celebrar el sacrificio con los naturales esclavos de Huaxaca. […] y entiendan que todo es mediante el abusion tetzahuitl Huitzilopochtli.",
+  "summary_en": "Chapter heading on finishing his great Cú and stone brazier; everything is obtained 'through the abusión tetzahuitl Huitzilopochtli'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 39, 362.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n389/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 362",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n389/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-018",
+   "TCM-031",
+   "TCM-032",
+   "TCM-034",
+   "TCM-045"
+  ],
+  "page_fields": {
+   "ch": 39,
+   "r": "XXXIX",
+   "pp": "362",
+   "pc": "362",
+   "leaf": 389,
+   "more": "",
+   "sec": 3,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-034",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma I (caps. XIX–XLI)",
+  "book": null,
+  "chapter": "cap. XL",
+  "folio": null,
+  "page": "p. 370",
+  "locator": "cap. XL (Moctezuma I (caps. XIX–XLI)), p. 370",
+  "title": "Famine and the unfinished house",
+  "tags": [
+   "temple",
+   "epit"
+  ],
+  "themes": [
+   "Temple building",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "[…] en fin, habemos comenzado de la casa de nuestro abusion tetzahuitl Huitzilopochtli, nuestro valeroso Dios.",
+  "summary_en": "During the famine: 'we have begun the house of our abusión tetzahuitl Huitzilopochtli, our valiant god'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 40, 370.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n397/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 370",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n397/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-018",
+   "TCM-031",
+   "TCM-032",
+   "TCM-033",
+   "TCM-045"
+  ],
+  "page_fields": {
+   "ch": 40,
+   "r": "XL",
+   "pp": "370",
+   "pc": "370",
+   "leaf": 397,
+   "more": "",
+   "sec": 3,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-035",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Axayacatl (caps. XLII–LV)",
+  "book": null,
+  "chapter": "cap. XLIII",
+  "folio": null,
+  "page": "p. 382",
+  "locator": "cap. XLIII (Axayacatl (caps. XLII–LV)), p. 382",
+  "title": "War with Tlatelolco",
+  "tags": [
+   "war",
+   "epit"
+  ],
+  "themes": [
+   "War, tribute & empire",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] y sois manos, piés y cabeza de México Tenuchtitlan, de la casa del abusion tetzahuitl Huitzilopochtli. […] mediante el gran favor, ayuda y socorro del tetzahuitl Huitzilopochtli, que aun por su mandato dijo, que luego les acometiésemos, que él iba con vosotros […]",
+  "summary_en": "A speech to the warriors: they are 'hands, feet and head' of the house of the abusión tetzahuitl Huitzilopochtli, whose help won the first conquest.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 43, 382.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n409/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 382",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n409/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-037",
+   "TCM-038",
+   "TCM-030",
+   "TCM-040"
+  ],
+  "page_fields": {
+   "ch": 43,
+   "r": "XLIII",
+   "pp": "382",
+   "pc": "382",
+   "leaf": 409,
+   "more": "",
+   "sec": 4,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-036",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Axayacatl (caps. XLII–LV)",
+  "book": null,
+  "chapter": "cap. XLIV",
+  "folio": null,
+  "page": "p. 389",
+  "locator": "cap. XLIV (Axayacatl (caps. XLII–LV)), p. 389",
+  "title": "Charge to Axayacatl",
+  "tags": [
+   "rule",
+   "epit"
+  ],
+  "themes": [
+   "Kingship & coronation",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [
+   "Rulers: election, coronation and the god"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "[…] y así con esto, hijo y señor mio, Axayaca, mirad que os encargo el servicio y honra del tetzahuitl Huitzilopochtli, y á los viejos y viejas, y niños de poca edad y criaturas, y si necesario es que deis la vida por vuestro pueblo, bien es que murais […]",
+  "summary_en": "Axayacatl is charged with the service and honour of the tetzahuitl Huitzilopochtli.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 44, 389.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n416/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 389",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n416/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-047",
+   "TCM-049",
+   "TCM-050",
+   "TCM-052"
+  ],
+  "page_fields": {
+   "ch": 44,
+   "r": "XLIV",
+   "pp": "389",
+   "pc": "389",
+   "leaf": 416,
+   "more": "",
+   "sec": 4,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-037",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Axayacatl (caps. XLII–LV)",
+  "book": null,
+  "chapter": "cap. XLV",
+  "folio": null,
+  "page": "pp. 391–393",
+  "locator": "cap. XLV (Axayacatl (caps. XLII–LV)), pp. 391–393",
+  "title": "Fall of Tlatelolco",
+  "tags": [
+   "war",
+   "temple"
+  ],
+  "themes": [
+   "War, tribute & empire",
+   "Temple building"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "Luego fué Cihuacoatl á la azotea y alto de Huitxilopochtli, y visto el tiempo y la ocasion, dió voces desde lo alto y dijo: ea, mancebo rey, hijo mio […]. […] que subió el primero Axayaca, y despues el capitan Tlacochcalcatl y Cacamatzin, y puestos en lo alto del Cú del ídolo Huitzilopochtli, Axayaca proprio y Tlacochcalcatl arrebataron al rey Moquihuix y despeñáronlo de lo alto del Cú, que vino abajo hecho pedazos […]",
+  "summary_en": "Cihuacoatl shouts from the top of Huitzilopochtli's temple; Moquihuix is thrown from the Cú of the idol Huitzilopochtli.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 45, 391–93.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n418/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 391",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n418/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-038",
+   "TCM-035",
+   "TCM-040",
+   "TCM-030"
+  ],
+  "page_fields": {
+   "ch": 45,
+   "r": "XLV",
+   "pp": "391–393",
+   "pc": "391–93",
+   "leaf": 418,
+   "more": "",
+   "sec": 4,
+   "n": "Spelling as printed in the 1878 edition: “Huitxilopochtli”."
+  },
+  "edition_note": "Spelling as printed in the 1878 edition: “Huitxilopochtli”."
+ },
+ {
+  "id": "TCM-038",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Axayacatl (caps. XLII–LV)",
+  "book": null,
+  "chapter": "cap. XLVI",
+  "folio": null,
+  "page": "pp. 395–397",
+  "locator": "cap. XLVI (Axayacatl (caps. XLII–LV)), pp. 395–397",
+  "title": "Tlatelolco loses its temple",
+  "tags": [
+   "war",
+   "sacr"
+  ],
+  "themes": [
+   "War, tribute & empire",
+   "Sacrifice & ritual"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] y pues fuisteis vencidos en justa guerra, y muertos, ya no habeis de tener palacio ni templo de Huitzilopochtli, que de hoy en adelante servirá para corral. […] y así que llegasen de vuelta á Tenuchtitlan habian de presentar sus esclavos para el servicio y sacrificio del tetzahuitl Huitzilopochtli, y cuando no trajesen esclavos, les habian de dar de pena y castigo […]",
+  "summary_en": "The defeated are told they will no longer have a temple of Huitzilopochtli; captives are to be brought for the service and sacrifice of the tetzahuitl.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 46, 395–97.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n424/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 395",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n424/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-037",
+   "TCM-040",
+   "TCM-035",
+   "TCM-044"
+  ],
+  "page_fields": {
+   "ch": 46,
+   "r": "XLVI",
+   "pp": "395–397",
+   "pc": "395–97",
+   "leaf": 424,
+   "more": "",
+   "sec": 4,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-039",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Axayacatl (caps. XLII–LV)",
+  "book": null,
+  "chapter": "cap. XLVII",
+  "folio": null,
+  "page": "p. 398",
+  "locator": "cap. XLVII (Axayacatl (caps. XLII–LV)), p. 398",
+  "title": "A new stone for his temple",
+  "tags": [
+   "temple",
+   "sacr",
+   "bund"
+  ],
+  "themes": [
+   "Temple building",
+   "Sacrifice & ritual",
+   "God-bearers, idol & sacred objects"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "Señor y padre, mucho quisiera que renovásemos la piedra redonda que está por brasero y degolladero arriba de la casa y templo de tetzahuitl Huitzilopochtli, ó si os parece, que se labre otro mayor de mejores labores, y el que ahora está sirva para otro templo de Dios. […] Traida, la comenzaron á labrar con pedernales recios y agudos, historiando en la labor á los dioses, y principalmente el de Huitzilopochtli […]. […] para la sangre de los degollados en sacrificio, pues es nuestra ofrenda y honra de nuestro amo y señor Huitzilopochtli.",
+  "summary_en": "Axayacatl and Tlacaelel renew the sacrificial stone at his temple; it is carved with gods, 'chiefly that of Huitzilopochtli'; a cuauhxicalli is made for the blood offered to him.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 47, 398.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n427/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 398",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n427/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-026",
+   "TCM-029",
+   "TCM-087",
+   "TCM-034"
+  ],
+  "page_fields": {
+   "ch": 47,
+   "r": "XLVII",
+   "pp": "398",
+   "pc": "398",
+   "leaf": 427,
+   "more": "399",
+   "sec": 4,
+   "n": ""
+  },
+  "also_named_in_chapter": "p. 399"
+ },
+ {
+  "id": "TCM-040",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Axayacatl (caps. XLII–LV)",
+  "book": null,
+  "chapter": "cap. XLVIII",
+  "folio": null,
+  "page": "p. 403",
+  "locator": "cap. XLVIII (Axayacatl (caps. XLII–LV)), p. 403",
+  "title": "Toluca: 'he is with us'",
+  "tags": [
+   "war",
+   "epit"
+  ],
+  "themes": [
+   "War, tribute & empire",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "Nosotros tenemos gran ventaja, porque el propio Tetzahuitl Huitzilopochtli es con nosotros, que él solo hará mas que mil de nosotros, pues hemos visto en muchas partes su ayuda, valor y esfuerzo […]",
+  "summary_en": "Before battle: 'the Tetzahuitl Huitzilopochtli himself is with us'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 48, 403.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n432/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 403",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n432/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-038",
+   "TCM-037",
+   "TCM-044",
+   "TCM-035"
+  ],
+  "page_fields": {
+   "ch": 48,
+   "r": "XLVIII",
+   "pp": "403",
+   "pc": "403",
+   "leaf": 432,
+   "more": "",
+   "sec": 4,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-041",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Axayacatl (caps. XLII–LV)",
+  "book": null,
+  "chapter": "cap. XLIX",
+  "folio": null,
+  "page": "pp. 407–412",
+  "locator": "cap. XLIX (Axayacatl (caps. XLII–LV)), pp. 407–412",
+  "title": "Axayacatl's return and Tlacaxipehualiztli",
+  "tags": [
+   "sacr",
+   "rule"
+  ],
+  "themes": [
+   "Sacrifice & ritual",
+   "Kingship & coronation"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "Del recibimiento que se le hizo al rey Axayaca en México Tenuchtitlan, y como celebraron el sacrificio de Huitzilopochtli. […] luego que entraron se fueron derecho a humillarse y hacerle reverencia á Huitzilopochtli en su templo. […] hecho esto, todos los presos toluqueños que trageron hicieron reverencia y se echaron á los piés del ídolo Huitzilopochtli, luego los esclavos rodearon la gran piedra, y fueron y se hincaron de rodillas al brasero que llaman Cuauhxicalli […]. […] y para que se publique y venga á noticia de todos los reyes comarcanos y vasallos de Huitzilopochtli, que es el temalacatl nuevo […]",
+  "summary_en": "Chapter heading on the sacrifice of Huitzilopochtli; the victors humble themselves before him; the Toluca captives bow at the idol's feet; the feast is announced to his vassals.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 49, 407–12.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n436/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 407",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n436/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-042",
+   "TCM-043",
+   "TCM-029",
+   "TCM-025"
+  ],
+  "page_fields": {
+   "ch": 49,
+   "r": "XLIX",
+   "pp": "407–412",
+   "pc": "407–12",
+   "leaf": 436,
+   "more": "",
+   "sec": 4,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-042",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Axayacatl (caps. XLII–LV)",
+  "book": null,
+  "chapter": "cap. L",
+  "folio": null,
+  "page": "pp. 415–416",
+  "locator": "cap. L (Axayacatl (caps. XLII–LV)), pp. 415–416",
+  "title": "Tlacaxipehualiztli",
+  "tags": [
+   "sacr",
+   "polem"
+  ],
+  "themes": [
+   "Sacrifice & ritual",
+   "Christian polemic"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] y el otro llamado Huitzilopochtli y napateuctli, cuatro veces principal […]. […] le sacan muy de prisa el corazon y lo llevan al agugero del brasero, y con la sangre de el miserable rocian al ídolo Huitzilopochtli primero: luego al otro ídolo nuevo Dios Tlatlauhquitezcatl […] sin merecer mal alguno, solo por la gloria del gran diablo Huitzilopochtli, que esto es lo que trajo á los gentiles mexicanos de su tierra Aztlan chicomoztoc […]",
+  "summary_en": "Among the deity impersonators is one called Huitzilopochtli; the blood of the victims is first sprinkled on his idol. The narrator calls him 'the great devil'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 50, 415–16.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n444/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 415",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n444/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-041",
+   "TCM-043",
+   "TCM-029",
+   "TCM-025"
+  ],
+  "page_fields": {
+   "ch": 50,
+   "r": "L",
+   "pp": "415–416",
+   "pc": "415–16",
+   "leaf": 444,
+   "more": "413, 417",
+   "sec": 4,
+   "n": ""
+  },
+  "also_named_in_chapter": "pp. 413, 417"
+ },
+ {
+  "id": "TCM-043",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Axayacatl (caps. XLII–LV)",
+  "book": null,
+  "chapter": "cap. LI",
+  "folio": null,
+  "page": "pp. 418–419",
+  "locator": "cap. LI (Axayacatl (caps. XLII–LV)), pp. 418–419",
+  "title": "Fires on his house",
+  "tags": [
+   "sacr",
+   "polem",
+   "migr"
+  ],
+  "themes": [
+   "Sacrifice & ritual",
+   "Christian polemic",
+   "Migration & foundation"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "Los sacerdotes Tlamacazque todas las tres noches y dias hicieron grandes hogueras encima de la casa alta del Huitzilopochtli, y asimismo la música de los caracoles y atabales […]. […] y son llamados tarascos, y el Hutzilopochtli era en su ayuda y favor, y traian algunos cautivos de allá, que con ellos habian de estrenar el Cuauhxicalli, vaso y brasero de piedra, (mejor le llamaremos degolladero de inocentes y hartura de almas para el demonio Huitzilopochtli).",
+  "summary_en": "Fires burn on his high house; the Tarascans are explained as Mexica left behind, with Huitzilopochtli's help; the stone is 'a feast of souls for the demon Huitzilopochtli'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 51, 418–19.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n447/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 418",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n447/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-042",
+   "TCM-041",
+   "TCM-029",
+   "TCM-025"
+  ],
+  "page_fields": {
+   "ch": 51,
+   "r": "LI",
+   "pp": "418–419",
+   "pc": "418–19",
+   "leaf": 447,
+   "more": "",
+   "sec": 4,
+   "n": "Spelling as printed in the 1878 edition: “Hutzilopochtli”."
+  },
+  "edition_note": "Spelling as printed in the 1878 edition: “Hutzilopochtli”."
+ },
+ {
+  "id": "TCM-044",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Axayacatl (caps. XLII–LV)",
+  "book": null,
+  "chapter": "cap. LII",
+  "folio": null,
+  "page": "pp. 422–424",
+  "locator": "cap. LII (Axayacatl (caps. XLII–LV)), pp. 422–424",
+  "title": "Defeat in Michoacan",
+  "tags": [
+   "war",
+   "epit",
+   "migr"
+  ],
+  "themes": [
+   "War, tribute & empire",
+   "Tetzahuitl / abusión epithets",
+   "Migration & foundation"
+  ],
+  "episode": [
+   "War, conquest and empire"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "[…] ea, valerosos mexicanos, aquí es menester vuestro ardimiento y esfuerzo para ganar honra, ó morir valerosamente en justa batalla, pues sabeis que nos aguarda para esto bien el gran Tetzahuitl Huitzilopochtli. […] al que nos trajo de Chicomoztocaztlan, que es el Tetzahuitl Huitzilopochtli, y de hacerle sacrificios á menudo. […] ya lo habeis hecho por el que es el dia, la noche, el aire, el agua, el cielo, el infierno, Huitzilopochtli, que venis tan lastimado, tan cansado, tan flaco, herido, lloroso […]: ya en fin, con estas muertes dais de comer á vuestro dios y señor el Tetzahuitl, aire, abusion Huitzilopochtli.",
+  "summary_en": "Exhortation before battle; Huitzilopochtli is 'the one who brought us from Chicomoztoc'; after the defeat Axayacatl is told his losses 'feed the Tetzahuitl, aire, abusión Huitzilopochtli'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 52, 422–24.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n451/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 422",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n451/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-040",
+   "TCM-048",
+   "TCM-038",
+   "TCM-037"
+  ],
+  "page_fields": {
+   "ch": 52,
+   "r": "LII",
+   "pp": "422–424",
+   "pc": "422–24",
+   "leaf": 451,
+   "more": "421",
+   "sec": 4,
+   "n": ""
+  },
+  "also_named_in_chapter": "p. 421"
+ },
+ {
+  "id": "TCM-045",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Axayacatl (caps. XLII–LV)",
+  "book": null,
+  "chapter": "cap. LIV",
+  "folio": null,
+  "page": "pp. 429–430",
+  "locator": "cap. LIV (Axayacatl (caps. XLII–LV)), pp. 429–430",
+  "title": "Tliliuhquitepec and the temple",
+  "tags": [
+   "temple",
+   "war"
+  ],
+  "themes": [
+   "Temple building",
+   "War, tribute & empire"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "De cómo viene á conclusion que se determine Axayaca para ir contra los de Tliliuhquitepec para con ellos, ó con los que de ellos se cautivasen, celebrar el Cuauhxicalli, brasero de templo de Huitzilopochtli. […] y para acabar de todo punto esta casa y templo de Tetzahuitl Hutzilopochtli conviene ir á esta conquista, dejando aparte las riquezas que nos promete la empresa […]. […] como es el Cuauhtemalacatl y el Cuauhxicalli, para la adoracion del templo de Huitzilopochtli […]",
+  "summary_en": "War on Tliliuhquitepec to obtain captives and finish 'the house and temple of Tetzahuitl Hutzilopochtli'; stone works made for the cult of his temple.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 54, 429–30.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n458/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 429",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n458/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-018",
+   "TCM-031",
+   "TCM-032",
+   "TCM-033",
+   "TCM-034"
+  ],
+  "page_fields": {
+   "ch": 54,
+   "r": "LIV",
+   "pp": "429–430",
+   "pc": "429–30",
+   "leaf": 458,
+   "more": "",
+   "sec": 4,
+   "n": "Spelling as printed in the 1878 edition: “Hutzilopochtli”."
+  },
+  "edition_note": "Spelling as printed in the 1878 edition: “Hutzilopochtli”."
+ },
+ {
+  "id": "TCM-046",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Axayacatl (caps. XLII–LV)",
+  "book": null,
+  "chapter": "cap. LV",
+  "folio": null,
+  "page": "pp. 434–436",
+  "locator": "cap. LV (Axayacatl (caps. XLII–LV)), pp. 434–436",
+  "title": "Axayacatl's funeral",
+  "tags": [
+   "funer"
+  ],
+  "themes": [
+   "Funerary rites"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] quechiloni con la propria figura del Huitzilopochtli, con cuatro géneros de mantas como á los reyes pertenece […]. […] tomaron en brazos al bulto vestido de la persona de Axayaca, y lo pusieron en el fuego y lo quemaron junto á los piés del Huitzilopochtli […]. […] la sangre la echaron en una batea ó gran jicara, con la cual rociaban al Huitzilopochtli, á quien le presentaron los corazones de todos los muertos […]",
+  "summary_en": "Funerary rites for Axayacatl: insignia with Huitzilopochtli's figure, the effigy burnt at his feet, blood sprinkled on him.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 55, 434–36.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n463/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 434",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n463/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-022",
+   "TCM-051",
+   "TCM-078",
+   "TCM-070"
+  ],
+  "page_fields": {
+   "ch": 55,
+   "r": "LV",
+   "pp": "434–436",
+   "pc": "434–36",
+   "leaf": 463,
+   "more": "",
+   "sec": 4,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-047",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Tizoc (caps. LVI–LX)",
+  "book": null,
+  "chapter": "cap. LVI",
+  "folio": null,
+  "page": "pp. 437–439",
+  "locator": "cap. LVI (Tizoc (caps. LVI–LX)), pp. 437–439",
+  "title": "Tizoc elected",
+  "tags": [
+   "rule"
+  ],
+  "themes": [
+   "Kingship & coronation"
+  ],
+  "episode": [
+   "Rulers: election, coronation and the god"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "[…] es menester que elijamos un rey que rija, gobierne y acreciente el templo del Tetzahuitl Huitzilopochtli […]. […] Volvió luego al nuevo rey, y despues de haberle saludado, le hizo una muy larga oracion en loor y alabanza de Huitzilopochtli, y á la gran carga que tomaba y llevaba en sus hombros […]. […] ya desde hoy señor, quedais en el trono, silla que primero pusieron Zenacatl y nacxitl quetzalcoatl, la caña sola no alcanzada de la culebra de preciada plumería, y en su nombre vino Huitzilopochtli y le acabó de asentar en su silla y trono que hoy es, y en su nombre lo fué el primer rey Acamapichtli […]",
+  "summary_en": "A ruler is needed to increase his temple; the new ruler is praised; the throne set up by Quetzalcoatl was confirmed in his name by Huitzilopochtli.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 56, 437–39.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n466/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 437",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n466/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-010",
+   "TCM-011",
+   "TCM-052",
+   "TCM-071"
+  ],
+  "page_fields": {
+   "ch": 56,
+   "r": "LVI",
+   "pp": "437–439",
+   "pc": "437–39",
+   "leaf": 466,
+   "more": "",
+   "sec": 5,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-048",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Tizoc (caps. LVI–LX)",
+  "book": null,
+  "chapter": "cap. LVII",
+  "folio": null,
+  "page": "pp. 440–442",
+  "locator": "cap. LVII (Tizoc (caps. LVI–LX)), pp. 440–442",
+  "title": "Tizoc's first war",
+  "tags": [
+   "war",
+   "rule",
+   "epit"
+  ],
+  "themes": [
+   "War, tribute & empire",
+   "Kingship & coronation",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [
+   "Rulers: election, coronation and the god"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "[…] pues ya, señores, tenemos rey y está hecha cabeza otra vez de este imperio, conviene que se haga una solemne conquista, pues es la primera empresa que hace el rey para el acrecentamiento de la honra del Tetzahuitl Huitzilopochtli, con los cautivos que de ella resultaren […]. […] y ahora venimos á pagar nuestra obligacion del señorío mexicano, que es prestado, y es del Tetzahuitl Huitzilopochtli, lo que gozamos, comemos, bebemos, vestimos, calzamos, las rosas y perfumaderos […]",
+  "summary_en": "The first campaign is for the honour of the Tetzahuitl Huitzilopochtli; lordship is 'lent' and belongs to him.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 57, 440–42.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n469/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 440",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n469/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-044",
+   "TCM-053",
+   "TCM-040",
+   "TCM-038"
+  ],
+  "page_fields": {
+   "ch": 57,
+   "r": "LVII",
+   "pp": "440–442",
+   "pc": "440–42",
+   "leaf": 469,
+   "more": "443",
+   "sec": 5,
+   "n": ""
+  },
+  "also_named_in_chapter": "p. 443"
+ },
+ {
+  "id": "TCM-049",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Tizoc (caps. LVI–LX)",
+  "book": null,
+  "chapter": "cap. LVIII",
+  "folio": null,
+  "page": "pp. 445–446",
+  "locator": "cap. LVIII (Tizoc (caps. LVI–LX)), pp. 445–446",
+  "title": "Tizoc's foot-washing",
+  "tags": [
+   "rule",
+   "sacr"
+  ],
+  "themes": [
+   "Kingship & coronation",
+   "Sacrifice & ritual"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] somos chichimecas, y venimos á morir delante del Tetzahuitl Huitzilopochtli. […] y así es menester que á nuestro rey mancebo honremos, y él honre al Tetzahuitl Huitzilopochtli, que se lave los piés y haga sacrificio á nuestro dios […]",
+  "summary_en": "Captives come 'to die before the Tetzahuitl Huitzilopochtli'; the young ruler must honour him with sacrifice.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 58, 445–46.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n474/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 445",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n474/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-050",
+   "TCM-047",
+   "TCM-052",
+   "TCM-054"
+  ],
+  "page_fields": {
+   "ch": 58,
+   "r": "LVIII",
+   "pp": "445–446",
+   "pc": "445–46",
+   "leaf": 474,
+   "more": "447, 448",
+   "sec": 5,
+   "n": ""
+  },
+  "also_named_in_chapter": "pp. 447, 448"
+ },
+ {
+  "id": "TCM-050",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Tizoc (caps. LVI–LX)",
+  "book": null,
+  "chapter": "cap. LIX",
+  "folio": null,
+  "page": "pp. 449–451",
+  "locator": "cap. LIX (Tizoc (caps. LVI–LX)), pp. 449–451",
+  "title": "Tizoc's death",
+  "tags": [
+   "rule",
+   "polem"
+  ],
+  "themes": [
+   "Kingship & coronation",
+   "Christian polemic"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] salieron bailando hasta las gradas de la torre y casa de Huitzilopochtli, llevándole el un rey el brasero del sahumerio y copal, y el otro rey cuatro ó cinco codornices […]. […] y permitió la magestad inmensa y divina, que antes que este mozo rey usase de tantas crueldades, murió, y allá fué con Huitzilopochtli.",
+  "summary_en": "Tizoc dances to the steps of his temple; he dies before carrying out his cruelties 'and went with Huitzilopochtli'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 59, 449–51.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n480/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 449",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n480/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-049",
+   "TCM-052",
+   "TCM-047",
+   "TCM-054"
+  ],
+  "page_fields": {
+   "ch": 59,
+   "r": "LIX",
+   "pp": "449–451",
+   "pc": "449–51",
+   "leaf": 480,
+   "more": "",
+   "sec": 5,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-051",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Tizoc (caps. LVI–LX)",
+  "book": null,
+  "chapter": "cap. LX",
+  "folio": null,
+  "page": "pp. 455–456",
+  "locator": "cap. LX (Tizoc (caps. LVI–LX)), pp. 455–456",
+  "title": "Tizoc's funeral",
+  "tags": [
+   "funer"
+  ],
+  "themes": [
+   "Funerary rites"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] despues lo tomaron en brazos, y lo pusieron junto á los piés de Huitzilopochtli […]. […] y al cabo llevaron la ceniza y polvos del rey y los enterraron muy á los piés del rey y dios de ellos Huitzilopochtli.",
+  "summary_en": "The body is laid at the feet of Huitzilopochtli and the ashes buried there.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 60, 455–56.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n486/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 455",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n486/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-022",
+   "TCM-046",
+   "TCM-078",
+   "TCM-070"
+  ],
+  "page_fields": {
+   "ch": 60,
+   "r": "LX",
+   "pp": "455–456",
+   "pc": "455–56",
+   "leaf": 486,
+   "more": "",
+   "sec": 5,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-052",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Ahuitzotl (caps. LXI–LXXXI)",
+  "book": null,
+  "chapter": "cap. LXI",
+  "folio": null,
+  "page": "pp. 459–460",
+  "locator": "cap. LXI (Ahuitzotl (caps. LXI–LXXXI)), pp. 459–460",
+  "title": "Ahuitzotl elected",
+  "tags": [
+   "rule",
+   "epit"
+  ],
+  "themes": [
+   "Kingship & coronation",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [
+   "Rulers: election, coronation and the god"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "[…] el cofre cerrado de la esmeralda preciosa de este valeroso imperio, que le habeis de traer á cuestas, y trabajar con el cuerpo y con el ánima, que ahora os lo entregan abierto los mexicanos, y le habeis de guardar, defender y acrecentar en mayor estado y señorío, que es Coatepetl Tetzahuitl Huitzilopochtli, que le habeis de barrer su casa y templo […]. […] vestido y adornado le llevaron á los piés de Huitzilopochtli á presentarse y hacerle el homenaje que al rey pertenecia hacer.",
+  "summary_en": "The empire is handed over as 'the closed chest of the precious emerald … which is Coatepetl Tetzahuitl Huitzilopochtli'; the new ruler is presented at the god's feet.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 61, 459–60.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n490/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 459",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n490/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-010",
+   "TCM-011",
+   "TCM-047",
+   "TCM-071"
+  ],
+  "page_fields": {
+   "ch": 61,
+   "r": "LXI",
+   "pp": "459–460",
+   "pc": "459–60",
+   "leaf": 490,
+   "more": "",
+   "sec": 6,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-053",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Ahuitzotl (caps. LXI–LXXXI)",
+  "book": null,
+  "chapter": "cap. LXII",
+  "folio": null,
+  "page": "pp. 469–470",
+  "locator": "cap. LXII (Ahuitzotl (caps. LXI–LXXXI)), pp. 469–470",
+  "title": "Ahuitzotl's first war",
+  "tags": [
+   "war",
+   "polem"
+  ],
+  "themes": [
+   "War, tribute & empire",
+   "Christian polemic"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "Un dia antes que llegasen enviaron mensajeros á Cihuacoatl Tlacaeleltzin dándole noticia de la buena empresa que hizo el campo mexicano, mediante la voluntad del Tetzahuitl Huitzilopochtli, de sugetar á cinco pueblos grandes […]. […] y de allí fueron á hacer reverencia á Cihuacoatl, cabeza y maestro del diablo de Huitzilopochtli, á quien le hablaron y ofrecieron á los que como malos ingratos habian ido contra Huitzilopochtli y el imperio mexicano […]",
+  "summary_en": "News of victory 'through the will of the Tetzahuitl Huitzilopochtli'; Cihuacoatl is called 'head and master of the devil Huitzilopochtli'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 62, 469–70.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n500/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 469",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n500/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-048",
+   "TCM-044",
+   "TCM-062",
+   "TCM-064"
+  ],
+  "page_fields": {
+   "ch": 62,
+   "r": "LXII",
+   "pp": "469–470",
+   "pc": "469–70",
+   "leaf": 500,
+   "more": "",
+   "sec": 6,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-054",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Ahuitzotl (caps. LXI–LXXXI)",
+  "book": null,
+  "chapter": "cap. LXIII",
+  "folio": null,
+  "page": "p. 472",
+  "locator": "cap. LXIII (Ahuitzotl (caps. LXI–LXXXI)), p. 472",
+  "title": "Preparing the coronation",
+  "tags": [
+   "rule",
+   "temple"
+  ],
+  "themes": [
+   "Kingship & coronation",
+   "Temple building"
+  ],
+  "episode": [
+   "Rulers: election, coronation and the god"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "[…] mirad, hermanos y señores, que esté el templo de Huitzilopochtli muy adornado, limpio y aderezado de todo punto ha de estar, y hareis un altar que llaman Acxoyatl, que por otro nombre llamaban Oyametl […]. […] Ahora, mancebo, niño preciado, nuestro caro y amado hijo Tlamacazque, mayoral de el templo de Huitzilopochtli, es necesario que convidemos á los pueblos de Yupitzinco, Meztitlan, y á los de Mechoacan para que vengan á ver esta solemne fiesta y celebracion de nuestro templo é ídolo Huitzilopochtli […]",
+  "summary_en": "His temple is to be adorned; enemy lords are invited to see the feast of 'our temple and idol Huitzilopochtli'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 63, 472.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n503/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 472",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n503/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-055",
+   "TCM-052",
+   "TCM-056",
+   "TCM-050"
+  ],
+  "page_fields": {
+   "ch": 63,
+   "r": "LXIII",
+   "pp": "472",
+   "pc": "472",
+   "leaf": 503,
+   "more": "473",
+   "sec": 6,
+   "n": ""
+  },
+  "also_named_in_chapter": "p. 473"
+ },
+ {
+  "id": "TCM-055",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Ahuitzotl (caps. LXI–LXXXI)",
+  "book": null,
+  "chapter": "cap. LXIV",
+  "folio": null,
+  "page": "p. 477",
+  "locator": "cap. LXIV (Ahuitzotl (caps. LXI–LXXXI)), p. 477",
+  "title": "The coronation feast is near",
+  "tags": [
+   "rule",
+   "sacr"
+  ],
+  "themes": [
+   "Kingship & coronation",
+   "Sacrifice & ritual"
+  ],
+  "episode": [
+   "Rulers: election, coronation and the god"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "[…] ya veis que es llegado el tiempo de la gran fiesta y coronacion de nuestro caro y amado nieto el rey Ahuitzotl Teuctli, y la solemne honra del Tetzahuitl Huitzilopochtli para que la vean los que son nuestros convidados, de la muerte cruda y sangre de nuestros enemigos.",
+  "summary_en": "The feast is both the coronation of Ahuitzotl and the 'solemn honour of the Tetzahuitl Huitzilopochtli' with the deaths of enemies.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 64, 477.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n508/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 477",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n508/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-054",
+   "TCM-056",
+   "TCM-052",
+   "TCM-058"
+  ],
+  "page_fields": {
+   "ch": 64,
+   "r": "LXIV",
+   "pp": "477",
+   "pc": "477",
+   "leaf": 508,
+   "more": "",
+   "sec": 6,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-056",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Ahuitzotl (caps. LXI–LXXXI)",
+  "book": null,
+  "chapter": "cap. LXV",
+  "folio": null,
+  "page": "p. 479",
+  "locator": "cap. LXV (Ahuitzotl (caps. LXI–LXXXI)), p. 479",
+  "title": "Coronation 'in the presence of Huitzilopochtli'",
+  "tags": [
+   "rule",
+   "sacr"
+  ],
+  "themes": [
+   "Kingship & coronation",
+   "Sacrifice & ritual"
+  ],
+  "episode": [
+   "Rulers: election, coronation and the god"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "Despedidos los extranjeros enemigos contentos, enviaron á llamar á los comarcanos para la celebracion de la coronacion del rey Ahuitzotl en presencia de Huitzilopochtli, con muertes crudas de los cautivos habidos en guerras, como era uso y costumbre.",
+  "summary_en": "Chapter heading: the coronation is celebrated in his presence with the deaths of captives.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 65, 479.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n510/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 479",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n510/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-055",
+   "TCM-054",
+   "TCM-058",
+   "TCM-059"
+  ],
+  "page_fields": {
+   "ch": 65,
+   "r": "LXV",
+   "pp": "479",
+   "pc": "479",
+   "leaf": 510,
+   "more": "",
+   "sec": 6,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-057",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Ahuitzotl (caps. LXI–LXXXI)",
+  "book": null,
+  "chapter": "cap. LXVI",
+  "folio": null,
+  "page": "pp. 484–486",
+  "locator": "cap. LXVI (Ahuitzotl (caps. LXI–LXXXI)), pp. 484–486",
+  "title": "The temple completed",
+  "tags": [
+   "temple",
+   "bund",
+   "myth",
+   "polem"
+  ],
+  "themes": [
+   "Temple building",
+   "God-bearers, idol & sacred objects",
+   "Malinalxoch & Coyolxauh",
+   "Christian polemic"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "Luego que llegó Ahuitzotl se fué derecho á los piés de Huitzilopochtli, acompañado de todos los principales mexicanos […]. […] paréceme, señor, que ya es tiempo que se fenezca y acabe el templo de Huitzilopochtli, pues todo lo necesario á ello está ya acabado […]. […] y subiesen los dioses, signos y planetas al templo alto que llamaban Tzitzimime, y asentáronlos al rededor de el Huitzilopochtli, y le pusieron al dicho Huitzilopochtli en la frente un espejo relumbrante; tambien añadieron una diosa más, á imitacion de la hermana de Huitzilopochtli, que se llamaba Coyolxauh, pobladora de los de Mechoacan, como al principio dijimos de esta relacion […]. […] ya vamos á dar nuestras vidas y á fenecer á Tenuchtitlan, en el templo de Huitzilopochtli, á morir con cruda y desastrada muerte en servicio del gran diablo Huitzilopochtli […]",
+  "summary_en": "Ahuitzotl goes to his feet; the temple is finished, gods are set round him, a mirror placed on his forehead, and a goddess added 'in imitation of his sister Coyolxauh'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 66, 484–86.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n515/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 484",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n515/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-003",
+   "TCM-004",
+   "TCM-006",
+   "TCM-018",
+   "TCM-031"
+  ],
+  "page_fields": {
+   "ch": 66,
+   "r": "LXVI",
+   "pp": "484–486",
+   "pc": "484–86",
+   "leaf": 515,
+   "more": "",
+   "sec": 6,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-058",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Ahuitzotl (caps. LXI–LXXXI)",
+  "book": null,
+  "chapter": "cap. LXVII",
+  "folio": null,
+  "page": "p. 488",
+  "locator": "cap. LXVII (Ahuitzotl (caps. LXI–LXXXI)), p. 488",
+  "title": "Orations in his praise",
+  "tags": [
+   "rule",
+   "epit"
+  ],
+  "themes": [
+   "Kingship & coronation",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] comenzó el uno á hacer una muy larga y prolija oracion, de las personas, estados, de sobrino y tio, y de la república y grandeza del imperio mexicano, y alabanza del Tetzahuitl Huitzilopochtli: acabado el rey Netzahualpilli, comenzó luego el rey segundo de Tecpanecas Totoquihuaztli, el cual hizo otra prolija y larga oracion, en las mismas alabanzas de los señores tio y sobrino, del imperio mexicano y de el ídolo Huitzilopochtli […]",
+  "summary_en": "Netzahualpilli and Totoquihuaztli praise the Tetzahuitl Huitzilopochtli and his idol.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 67, 488.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n519/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 488",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n519/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-059",
+   "TCM-056",
+   "TCM-055",
+   "TCM-054"
+  ],
+  "page_fields": {
+   "ch": 67,
+   "r": "LXVII",
+   "pp": "488",
+   "pc": "488",
+   "leaf": 519,
+   "more": "",
+   "sec": 6,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-059",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Ahuitzotl (caps. LXI–LXXXI)",
+  "book": null,
+  "chapter": "cap. LXVIII",
+  "folio": null,
+  "page": "p. 493",
+  "locator": "cap. LXVIII (Ahuitzotl (caps. LXI–LXXXI)), p. 493",
+  "title": "Messengers to the enemies",
+  "tags": [
+   "rule",
+   "war"
+  ],
+  "themes": [
+   "Kingship & coronation",
+   "War, tribute & empire"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] que aquello era obligacion obligatoria en cuanto al obedecimiento de la cabeza del imperio mexicano, y principalmente Huitzilopochtli y su rey y señor Ahuitzotl […]. […] para la celebracion de esta honra y fiesta del Tetzahuitl Huitzilopochtli, coronacion y lavatorio vuestro, tanta suma de cautivos de diversos pueblos […]",
+  "summary_en": "Obedience is owed 'principally to Huitzilopochtli' and to the ruler; captives gathered for his feast.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 68, 493.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n524/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 493",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n524/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-058",
+   "TCM-056",
+   "TCM-055",
+   "TCM-054"
+  ],
+  "page_fields": {
+   "ch": 68,
+   "r": "LXVIII",
+   "pp": "493",
+   "pc": "493",
+   "leaf": 524,
+   "more": "",
+   "sec": 6,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-060",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Ahuitzotl (caps. LXI–LXXXI)",
+  "book": null,
+  "chapter": "cap. LXIX",
+  "folio": null,
+  "page": "pp. 500–504",
+  "locator": "cap. LXIX (Ahuitzotl (caps. LXI–LXXXI)), pp. 500–504",
+  "title": "Dedication preparations",
+  "tags": [
+   "temple",
+   "rule",
+   "epit"
+  ],
+  "themes": [
+   "Temple building",
+   "Kingship & coronation",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "Dijo el viejo á los reyes: señores, ya estais aquí todos ayuntados, y ha placido al bueno de nuestro dios Huitzilopochtli, que se cumpliese el deseo grande que tenian los reyes pasados vuestros hermanos, que fueron con este dolor al otro mundo, que nunca en su tiempo se pudo acabar este templo […]. […] Resta ahora esta solemne y alegre fiesta, coronacion y adoracion á nuestro señor el Tetzahuitl Huitzilopochtli […]. […] Luego desde aquel dia se comenzaron á apercibir los sacerdotes del templo, y el mayoral de los sacerdotes tornó el hábito y divisa de Huitzilopochtli […]",
+  "summary_en": "An elder: it pleased 'our god Huitzilopochtli' that the temple be finished; the feast is the 'coronation and adoration' of the Tetzahuitl; the chief priest takes his attire.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 69, 500–504.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n531/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 500",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n531/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-018",
+   "TCM-031",
+   "TCM-032",
+   "TCM-033",
+   "TCM-034"
+  ],
+  "page_fields": {
+   "ch": 69,
+   "r": "LXIX",
+   "pp": "500–504",
+   "pc": "500–504",
+   "leaf": 531,
+   "more": "",
+   "sec": 6,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-061",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Ahuitzotl (caps. LXI–LXXXI)",
+  "book": null,
+  "chapter": "cap. LXX",
+  "folio": null,
+  "page": "pp. 514–518",
+  "locator": "cap. LXX (Ahuitzotl (caps. LXI–LXXXI)), pp. 514–518",
+  "title": "The dedication sacrifices",
+  "tags": [
+   "sacr",
+   "temple",
+   "bund"
+  ],
+  "themes": [
+   "Sacrifice & ritual",
+   "Temple building",
+   "God-bearers, idol & sacred objects"
+  ],
+  "episode": [
+   "Templo Mayor: building and dedication"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "De las grandes crueldades de tanta gente que mataron los reyes y los sacerdotes del templo, presente el Huitzilopochtli, ídolo de piedra. […] Levantados muy de mañana hallaron que estaba el cerro todo de arriba abajo enramado y lleno de muchas rosas y flores de todo género, y lo mismo estaban los trecientos y sesenta escalones por donde subian á lo alto del templo de Huitzilopochtli. […] el que tomó la figura de Huitzilopochtli, se subió […]. […] Dijo Cihuacoatl al rey Ahuitzotl: ya, hijo y señor, han visto nuestros convidados esta honra de Huitzilopochtli, y es menester que como enemigos nuestros que son, se vayan, para que cuenten en sus tierras lo que han visto […]",
+  "summary_en": "Chapter heading on the cruelties 'in the presence of Huitzilopochtli, idol of stone'; the 360 steps decked with flowers; the one who took his figure; enemies sent home to report.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 70, 514–18.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n545/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 514",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n545/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-018",
+   "TCM-031",
+   "TCM-032",
+   "TCM-033",
+   "TCM-034"
+  ],
+  "page_fields": {
+   "ch": 70,
+   "r": "LXX",
+   "pp": "514–518",
+   "pc": "514–18",
+   "leaf": 545,
+   "more": "520",
+   "sec": 6,
+   "n": ""
+  },
+  "also_named_in_chapter": "p. 520"
+ },
+ {
+  "id": "TCM-062",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Ahuitzotl (caps. LXI–LXXXI)",
+  "book": null,
+  "chapter": "cap. LXXII",
+  "folio": null,
+  "page": "p. 527",
+  "locator": "cap. LXXII (Ahuitzotl (caps. LXI–LXXXI)), p. 527",
+  "title": "Teloloapan submits",
+  "tags": [
+   "war",
+   "epit"
+  ],
+  "themes": [
+   "War, tribute & empire",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] los mancebos y mozas irán á México de por sí para la honra del Tetzahuitl Huitzilopochtli […]",
+  "summary_en": "Youths and maidens will go to Mexico for the honour of the Tetzahuitl Huitzilopochtli.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 72, 527.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n558/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 527",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n558/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-064",
+   "TCM-066",
+   "TCM-068",
+   "TCM-053"
+  ],
+  "page_fields": {
+   "ch": 72,
+   "r": "LXXII",
+   "pp": "527",
+   "pc": "527",
+   "leaf": 558,
+   "more": "",
+   "sec": 6,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-063",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Ahuitzotl (caps. LXI–LXXXI)",
+  "book": null,
+  "chapter": "cap. LXXIII",
+  "folio": null,
+  "page": "pp. 530–531",
+  "locator": "cap. LXXIII (Ahuitzotl (caps. LXI–LXXXI)), pp. 530–531",
+  "title": "Captives from Oztoman",
+  "tags": [
+   "sacr",
+   "polem"
+  ],
+  "themes": [
+   "Sacrifice & ritual",
+   "Christian polemic"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] llegados á México Tenuchtitlan se fué derecho al templo de Huitzilopochtli, é hincado de rodillas á sus piés besó la tierra, y despues tras él todos los principales […]. […] Los cautivos venian bailando y cantando y con harto temor, y subidos á la casa y templo del Gran Diablo Huitzilopochtli rodearon su casa, y la gran piedra de el Cuauhxicalli, pozo ó brasero infernal […]. […] y andando dias fueron los de los tres pueblos repartidos, que fueron sacrificados en tres partes, encima del templo de Huitzilopochtli […]",
+  "summary_en": "Ahuitzotl kneels at his feet; captives circle 'the house and temple of the Great Devil Huitzilopochtli' and are sacrificed on his temple.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 73, 530–31.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n563/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 530",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n563/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-061",
+   "TCM-065",
+   "TCM-067",
+   "TCM-069"
+  ],
+  "page_fields": {
+   "ch": 73,
+   "r": "LXXIII",
+   "pp": "530–531",
+   "pc": "530–31",
+   "leaf": 563,
+   "more": "",
+   "sec": 6,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-064",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Ahuitzotl (caps. LXI–LXXXI)",
+  "book": null,
+  "chapter": "cap. LXXIV",
+  "folio": null,
+  "page": "p. 535",
+  "locator": "cap. LXXIV (Ahuitzotl (caps. LXI–LXXXI)), p. 535",
+  "title": "Colonists for Oztoman",
+  "tags": [
+   "war"
+  ],
+  "themes": [
+   "War, tribute & empire"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] al pasar por el templo se arrodillaron todos, humillándose al Huitzilopochtli, y pasaron por la puerta del gran palacio, guiando á cada ciento un mayoral que llamaban Tecnenenque Achcacauhtin, Tequihuaques, y esto con un resonido de gemidos, lloros, sollozos […]",
+  "summary_en": "The colonists bow to Huitzilopochtli on passing the temple.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 74, 535.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n568/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 535",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n568/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-062",
+   "TCM-066",
+   "TCM-068",
+   "TCM-073"
+  ],
+  "page_fields": {
+   "ch": 74,
+   "r": "LXXIV",
+   "pp": "535",
+   "pc": "535",
+   "leaf": 568,
+   "more": "",
+   "sec": 6,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-065",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Ahuitzotl (caps. LXI–LXXXI)",
+  "book": null,
+  "chapter": "cap. LXXV",
+  "folio": null,
+  "page": "p. 539",
+  "locator": "cap. LXXV (Ahuitzotl (caps. LXI–LXXXI)), p. 539",
+  "title": "Penance before war",
+  "tags": [
+   "sacr"
+  ],
+  "themes": [
+   "Sacrifice & ritual"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] y los sacerdotes vendedores de fuego y perfumadores á hacer sacrificios cada cuatro dias delante de el Huitzilopochtli, sacándose sangre de las puntas de las lenguas, de las orejas y pulpejos de los brazos y muslos […]",
+  "summary_en": "Priests offer blood before Huitzilopochtli every four days.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 75, 539.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n572/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 539",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n572/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-063",
+   "TCM-067",
+   "TCM-061",
+   "TCM-069"
+  ],
+  "page_fields": {
+   "ch": 75,
+   "r": "LXXV",
+   "pp": "539",
+   "pc": "539",
+   "leaf": 572,
+   "more": "",
+   "sec": 6,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-066",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Ahuitzotl (caps. LXI–LXXXI)",
+  "book": null,
+  "chapter": "cap. LXXVI",
+  "folio": null,
+  "page": "p. 544",
+  "locator": "cap. LXXVI (Ahuitzotl (caps. LXI–LXXXI)), p. 544",
+  "title": "Spoils of the coast",
+  "tags": [
+   "war",
+   "epit"
+  ],
+  "themes": [
+   "War, tribute & empire",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] y de los réditos y rentas como de despojo, hizo repartir el rey Ahuitzotl lo primero y principal lo que era dedicado al Tetzahuitl Huitzilopochtli […]",
+  "summary_en": "Ahuitzotl first sets aside what is dedicated to the Tetzahuitl Huitzilopochtli.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 76, 544.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n577/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 544",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n577/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-064",
+   "TCM-068",
+   "TCM-062",
+   "TCM-073"
+  ],
+  "page_fields": {
+   "ch": 76,
+   "r": "LXXVI",
+   "pp": "544",
+   "pc": "544",
+   "leaf": 577,
+   "more": "",
+   "sec": 6,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-067",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Ahuitzotl (caps. LXI–LXXXI)",
+  "book": null,
+  "chapter": "cap. LXXVII",
+  "folio": null,
+  "page": "pp. 547–548",
+  "locator": "cap. LXXVII (Ahuitzotl (caps. LXI–LXXXI)), pp. 547–548",
+  "title": "Ahuitzotl's return",
+  "tags": [
+   "sacr"
+  ],
+  "themes": [
+   "Sacrifice & ritual"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] despues se fué al pueblo de Iztapalapan, y junto al cerro estaba el templo de Huitzilopochtli; hizo la misma oracion, y comenzó á hacer sacrificio de su propria persona punzándose las orejas, brazos y piernas […], y llegado á Mexicatzinco se subió al templo de la misma figura de el dios Huitzilopochtli é hizo el sacrificio de su propria persona […]. […] En llegando á las gradas del templo de Huitzilopochtli, tocaron luego los que estaban encima de las azoteas de los templos, las bozinas, caracoles y atabales, y le hicieron una muy larga oracion: habia llegado á la casa y templo de el dios Huitzilopochtli, adonde hicieron penitencia y sacrificios sus antepasados abuelos y padres […]: llegado á los piés de el Huitzilopochtli besó la tierra con el dedo de su mano, y luego le dieron cuatro codornices y con la sangre de ellas roció el ídolo y sus paredes […]",
+  "summary_en": "Ahuitzotl offers his own blood at the temples of Huitzilopochtli in Iztapalapan and Mexicatzinco and at the great temple, and sprinkles the idol with quail blood.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 77, 547–48.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n580/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 547",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n580/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-065",
+   "TCM-069",
+   "TCM-063",
+   "TCM-061"
+  ],
+  "page_fields": {
+   "ch": 77,
+   "r": "LXXVII",
+   "pp": "547–548",
+   "pc": "547–48",
+   "leaf": 580,
+   "more": "",
+   "sec": 6,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-068",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Ahuitzotl (caps. LXI–LXXXI)",
+  "book": null,
+  "chapter": "cap. LXXIX",
+  "folio": null,
+  "page": "pp. 556–558",
+  "locator": "cap. LXXIX (Ahuitzotl (caps. LXI–LXXXI)), pp. 556–558",
+  "title": "Xoconochco and Ahuitzotl's penance",
+  "tags": [
+   "war",
+   "sacr"
+  ],
+  "themes": [
+   "War, tribute & empire",
+   "Sacrifice & ritual"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "Dijo Ahuitzotl que tuviesen especial cuidado de guardar sus tierras y haciendas, para el cuidado, servicio y tributo de el Tetzahuitl Huitzilopochtli, y que mediante él habia de entrar en aquellas tierras, y sujetarlas á servidumbre […]. […] luego que llegó el rey Ahuitzotl se subió á lo alto del templo de Huitzilopochtli á hacerle sacrificio de su propia persona, para esto tomó un ancho y agudo hueso de tigre, y comenzó ante el Huitzilopochtli á sacarse sangre de las orejas, brazos, espinillas […]",
+  "summary_en": "Lands must serve the Tetzahuitl Huitzilopochtli; Ahuitzotl draws his own blood before him.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 79, 556–58.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n589/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 556",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n589/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-066",
+   "TCM-064",
+   "TCM-073",
+   "TCM-062"
+  ],
+  "page_fields": {
+   "ch": 79,
+   "r": "LXXIX",
+   "pp": "556–558",
+   "pc": "556–58",
+   "leaf": 589,
+   "more": "",
+   "sec": 6,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-069",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Ahuitzotl (caps. LXI–LXXXI)",
+  "book": null,
+  "chapter": "cap. LXXX",
+  "folio": null,
+  "page": "p. 563",
+  "locator": "cap. LXXX (Ahuitzotl (caps. LXI–LXXXI)), p. 563",
+  "title": "Welcoming the water",
+  "tags": [
+   "sacr",
+   "epit"
+  ],
+  "themes": [
+   "Sacrifice & ritual",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "Señora, seais muy bien venida á vuestra casa y asiento del Tetzahuitl Huitzilopochtli, seais Señora Diosa llamada del agua Chalchiuhtlicué que aquí amparareis, favorecereis y traereis acuestas á estas pobres gentes de vuestros hijos y vasallos […]. […] y allí arrojó tambien á los enanos y corcobados, á todos estos los echaron vivos, entendiendo que con aquel sacrificio inhumano amansaban al Tetzahuitl Huitzilopochtli, siendo esta la voluntad de el muy alto y soberano Dios […]",
+  "summary_en": "Chalchiuhtlicue is welcomed 'to the house and seat of the Tetzahuitl Huitzilopochtli'; people are thrown into the water to placate him.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 80, 563.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n598/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 563",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n598/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-067",
+   "TCM-065",
+   "TCM-063",
+   "TCM-075"
+  ],
+  "page_fields": {
+   "ch": 80,
+   "r": "LXXX",
+   "pp": "563",
+   "pc": "563",
+   "leaf": 598,
+   "more": "",
+   "sec": 6,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-070",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Ahuitzotl (caps. LXI–LXXXI)",
+  "book": null,
+  "chapter": "cap. LXXXI",
+  "folio": null,
+  "page": "pp. 567–569",
+  "locator": "cap. LXXXI (Ahuitzotl (caps. LXI–LXXXI)), pp. 567–569",
+  "title": "Flood and Ahuitzotl's death",
+  "tags": [
+   "funer",
+   "epit"
+  ],
+  "themes": [
+   "Funerary rites",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "Volviendo á nuestro propósito, viendo los mexicanos el daño tan grande, porque hasta las reales casas se cayeron, que fué necesario acogerse en el templo de Huitzilopochtli, se vieron precisados al reparo […]. […] Señor y rey mancebo, principal señor, descansad, pues habeis dejado el cargo del imperio mexicano y principales Tenuchcas, donde aguardábais y recibíades en compañía y por mandato de el Tetzahuitl Huitzilopochtli, y dejásteis vuestra patria y nacion mexicana […]",
+  "summary_en": "In the flood people take refuge in his temple; the dead Ahuitzotl is addressed as having ruled by command of the Tetzahuitl Huitzilopochtli.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 81, 567–69.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n602/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 567",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n602/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-022",
+   "TCM-046",
+   "TCM-051",
+   "TCM-078"
+  ],
+  "page_fields": {
+   "ch": 81,
+   "r": "LXXXI",
+   "pp": "567–569",
+   "pc": "567–69",
+   "leaf": 602,
+   "more": "570",
+   "sec": 6,
+   "n": ""
+  },
+  "also_named_in_chapter": "p. 570"
+ },
+ {
+  "id": "TCM-071",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma II (caps. LXXXII–CX)",
+  "book": null,
+  "chapter": "cap. LXXXII",
+  "folio": null,
+  "page": "p. 575",
+  "locator": "cap. LXXXII (Moctezuma II (caps. LXXXII–CX)), p. 575",
+  "title": "Moctezuma II elected",
+  "tags": [
+   "rule",
+   "war"
+  ],
+  "themes": [
+   "Kingship & coronation",
+   "War, tribute & empire"
+  ],
+  "episode": [
+   "Rulers: election, coronation and the god"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "[…] tambien, hijo nuestro, entendereis, que detrás de estas sierras y montes están nuestros enemigos, y enemigos de el Tetzahuitl Huitzilopochtli; los de Tlaxcalan, Huexotzinco, Cholula, Tliliuhquitepec, Yopitzinco, Mechoacan, Chichimecas, Mextitlan, Cuextlan, y los otros costeanos Anahuac, todos estos habeis de conquistar, ganar, adquirir y sugetar al templo de Huitzilopochtli […]",
+  "summary_en": "The new ruler must conquer the enemies of the Tetzahuitl Huitzilopochtli and subject them to his temple.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 82, 575.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n610/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 575",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n610/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-010",
+   "TCM-011",
+   "TCM-047",
+   "TCM-052"
+  ],
+  "page_fields": {
+   "ch": 82,
+   "r": "LXXXII",
+   "pp": "575",
+   "pc": "575",
+   "leaf": 610,
+   "more": "573",
+   "sec": 7,
+   "n": ""
+  },
+  "also_named_in_chapter": "p. 573"
+ },
+ {
+  "id": "TCM-072",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma II (caps. LXXXII–CX)",
+  "book": null,
+  "chapter": "cap. LXXXIII",
+  "folio": null,
+  "page": "pp. 577–578",
+  "locator": "cap. LXXXIII (Moctezuma II (caps. LXXXII–CX)), pp. 577–578",
+  "title": "Moctezuma II at the temple",
+  "tags": [
+   "rule"
+  ],
+  "themes": [
+   "Kingship & coronation"
+  ],
+  "episode": [
+   "Rulers: election, coronation and the god"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "[…] luego fué y se subió al templo de Huitzilopochtli, habiendo besado la tierra con el dedo de su mano […]. […] despues tomó el incensario y sahumó al ídolo Huitzilopochtli, luego á todas cuatro partes del templo […]. […] hizo á los muchachos una retórica elocuente, de la manera que habian de hacer el servicio personal cada dia al Huitzilopochtli, y al rey, haciendo ellos la oracion primero de noche, y antes de amanecer para enseñarse á la penitencia de sacrificio, luego barrer el templo […]",
+  "summary_en": "He climbs the temple and censes the idol; the pages are taught their daily service to Huitzilopochtli and the ruler.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 83, 577–78.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n612/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 577",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n612/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-071",
+   "TCM-074",
+   "TCM-059",
+   "TCM-058"
+  ],
+  "page_fields": {
+   "ch": 83,
+   "r": "LXXXIII",
+   "pp": "577–578",
+   "pc": "577–78",
+   "leaf": 612,
+   "more": "",
+   "sec": 7,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-073",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma II (caps. LXXXII–CX)",
+  "book": null,
+  "chapter": "cap. LXXXV",
+  "folio": null,
+  "page": "p. 587",
+  "locator": "cap. LXXXV (Moctezuma II (caps. LXXXII–CX)), p. 587",
+  "title": "Moctezuma II returns from war",
+  "tags": [
+   "war",
+   "sacr"
+  ],
+  "themes": [
+   "War, tribute & empire",
+   "Sacrifice & ritual"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] seais muy bien venidos, hijos del sol; ya habeis llegado al sitio, lugar y casa de el gran señor Huitzilopochtli México Tenuchtitlan […]. […] subido Moctezuma á lo alto del templo de Huitzilopochtli, hizo luego sacrificio punzándose con un hueso delgado de tigre en las puntas de las orejas, molledos y espinillas […]",
+  "summary_en": "Welcome 'to the house of the great lord Huitzilopochtli'; Moctezuma draws blood atop his temple.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 85, 587.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n622/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 587",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n622/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-077",
+   "TCM-068",
+   "TCM-066",
+   "TCM-080"
+  ],
+  "page_fields": {
+   "ch": 85,
+   "r": "LXXXV",
+   "pp": "587",
+   "pc": "587",
+   "leaf": 622,
+   "more": "",
+   "sec": 7,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-074",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma II (caps. LXXXII–CX)",
+  "book": null,
+  "chapter": "cap. LXXXVII",
+  "folio": null,
+  "page": "pp. 593–595",
+  "locator": "cap. LXXXVII (Moctezuma II (caps. LXXXII–CX)), pp. 593–595",
+  "title": "Coronation sacrifice of Moctezuma II",
+  "tags": [
+   "rule",
+   "sacr"
+  ],
+  "themes": [
+   "Kingship & coronation",
+   "Sacrifice & ritual"
+  ],
+  "episode": [
+   "Rulers: election, coronation and the god"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "De cómo se hizo el gran sacrificio, celebrando al Huitzilopochtli á honor y honra de la coronacion del emperador Moctezuma y senado mexicano […]. […] y que en el inter se holgasen y cantasen y bailasen en el gran palacio de Huitzilopochtli, y así salieron todos de palacio, fueron al patio muy bien adornados y entraron todos á la danza […]",
+  "summary_en": "Chapter heading: the great sacrifice celebrating Huitzilopochtli for the coronation; dancing in his great palace.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 87, 593–95.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n628/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 593",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n628/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-072",
+   "TCM-071",
+   "TCM-086",
+   "TCM-059"
+  ],
+  "page_fields": {
+   "ch": 87,
+   "r": "LXXXVII",
+   "pp": "593–595",
+   "pc": "593–95",
+   "leaf": 628,
+   "more": "",
+   "sec": 7,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-075",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma II (caps. LXXXII–CX)",
+  "book": null,
+  "chapter": "cap. LXXXVIII",
+  "folio": null,
+  "page": "p. 597",
+  "locator": "cap. LXXXVIII (Moctezuma II (caps. LXXXII–CX)), p. 597",
+  "title": "His temple 'stinking of blood'",
+  "tags": [
+   "sacr"
+  ],
+  "themes": [
+   "Sacrifice & ritual"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] y como en tal regocijo y contento no era justo estar hediendo el templo de Huitzilopochtli de la sangre de ellos, y decian que era mejor el estilo y órden este.",
+  "summary_en": "It was not right in such rejoicing for his temple to stink of the blood of the victims.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 88, 597.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n632/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 597",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n632/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-076",
+   "TCM-079",
+   "TCM-069",
+   "TCM-081"
+  ],
+  "page_fields": {
+   "ch": 88,
+   "r": "LXXXVIII",
+   "pp": "597",
+   "pc": "597",
+   "leaf": 632,
+   "more": "",
+   "sec": 7,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-076",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma II (caps. LXXXII–CX)",
+  "book": null,
+  "chapter": "cap. LXXXIX",
+  "folio": null,
+  "page": "p. 601",
+  "locator": "cap. LXXXIX (Moctezuma II (caps. LXXXII–CX)), p. 601",
+  "title": "Tribute from Tehuantepec",
+  "tags": [
+   "sacr"
+  ],
+  "themes": [
+   "Sacrifice & ritual"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] é hiciesen gran sonido de atabales encima de el Templo de Huitzilopochtli con muchas cornetas de los caracoles, é hiciesen de noche muchas luminarias […]. […] y habiendo hecho reverencia al Huitzilopochtli hizo sacrificio de su propia persona […]",
+  "summary_en": "Drums on his temple; Moctezuma bows and offers his own blood.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 89, 601.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n636/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 601",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n636/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-075",
+   "TCM-079",
+   "TCM-081",
+   "TCM-069"
+  ],
+  "page_fields": {
+   "ch": 89,
+   "r": "LXXXIX",
+   "pp": "601",
+   "pc": "601",
+   "leaf": 636,
+   "more": "",
+   "sec": 7,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-077",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma II (caps. LXXXII–CX)",
+  "book": null,
+  "chapter": "cap. XCI",
+  "folio": null,
+  "page": "pp. 609–610",
+  "locator": "cap. XCI (Moctezuma II (caps. LXXXII–CX)), pp. 609–610",
+  "title": "Tututepec and Quetzaltepec",
+  "tags": [
+   "war",
+   "sacr",
+   "epit"
+  ],
+  "themes": [
+   "War, tribute & empire",
+   "Sacrifice & ritual",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "Dijo el rey Netzahualpilli á Moctezuma, señor, no carece esto que es vuestro sudor y trabajo, cansancio de vuestro claro, alto pecho y cabeza, que venimos encaminados por la guía y claridad de el Tetzahuitl Huitzilopochtli […]. […] comenzó luego á sacrificar y sacarse sangre de las orejas, molledos y espinillas, hincado de rodillas delante de el gran ídolo Huitzilopochtli […]",
+  "summary_en": "'Guided by the light of the Tetzahuitl Huitzilopochtli'; Moctezuma draws blood before the great idol.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 91, 609–10.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n644/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 609",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n644/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-080",
+   "TCM-073",
+   "TCM-082",
+   "TCM-068"
+  ],
+  "page_fields": {
+   "ch": 91,
+   "r": "XCI",
+   "pp": "609–610",
+   "pc": "609–10",
+   "leaf": 644,
+   "more": "",
+   "sec": 7,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-078",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma II (caps. LXXXII–CX)",
+  "book": null,
+  "chapter": "cap. XCII",
+  "folio": null,
+  "page": "pp. 614–615",
+  "locator": "cap. XCII (Moctezuma II (caps. LXXXII–CX)), pp. 614–615",
+  "title": "Funeral of the Huexotzinco war dead",
+  "tags": [
+   "funer",
+   "sacr"
+  ],
+  "themes": [
+   "Funerary rites",
+   "Sacrifice & ritual"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] Acabados los bultos, los pusieron en el Tlacochcalli, aposento ó tumba, frontero de el templo de Huitzilopochtli, y mandaron traer mucha leña […]. […] Acabados de quemar, todos los sacerdotes tomaron la ceniza, y lleváronla á enterrar en la parte que llamaban Tzompantitlan […]. […] que un cautivo de los que fueren presos ha de pelear con cuatro mexicanos, uno á uno encima de la gran piedra temalacatl ó Cuauhxicalli, vencido y caido, luego de improviso le abrian el pecho y sacado el corazon, se habia de ofrecer al Huitzilopochtli.",
+  "summary_en": "Effigies placed opposite his temple and burnt; a captive must fight four Mexica on the temalacatl and be offered to him.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 92, 614–15.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n649/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 614",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n649/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-022",
+   "TCM-046",
+   "TCM-051",
+   "TCM-070"
+  ],
+  "page_fields": {
+   "ch": 92,
+   "r": "XCII",
+   "pp": "614–615",
+   "pc": "614–15",
+   "leaf": 649,
+   "more": "613",
+   "sec": 7,
+   "n": ""
+  },
+  "also_named_in_chapter": "p. 613"
+ },
+ {
+  "id": "TCM-079",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma II (caps. LXXXII–CX)",
+  "book": null,
+  "chapter": "cap. XCIII",
+  "folio": null,
+  "page": "p. 622",
+  "locator": "cap. XCIII (Moctezuma II (caps. LXXXII–CX)), p. 622",
+  "title": "Feast after the sacrifices",
+  "tags": [
+   "sacr",
+   "polem"
+  ],
+  "themes": [
+   "Sacrifice & ritual",
+   "Christian polemic"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "Acabados de sacrificar, otros dos dias hubo de gran fiesta y mitote en la real plaza del gran diablo Huitzilopochtli.",
+  "summary_en": "Two days of dance in the plaza of 'the great devil Huitzilopochtli'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 93, 622.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n657/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 622",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n657/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-081",
+   "TCM-076",
+   "TCM-075",
+   "TCM-083"
+  ],
+  "page_fields": {
+   "ch": 93,
+   "r": "XCIII",
+   "pp": "622",
+   "pc": "622",
+   "leaf": 657,
+   "more": "620",
+   "sec": 7,
+   "n": ""
+  },
+  "also_named_in_chapter": "p. 620"
+ },
+ {
+  "id": "TCM-080",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma II (caps. LXXXII–CX)",
+  "book": null,
+  "chapter": "cap. XCIV",
+  "folio": null,
+  "page": "p. 624",
+  "locator": "cap. XCIV (Moctezuma II (caps. LXXXII–CX)), p. 624",
+  "title": "Envoys from Huaquechula",
+  "tags": [
+   "war"
+  ],
+  "themes": [
+   "War, tribute & empire"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] con esto fuéronse derechos al templo de Huitzilopochtli, é hicieron oracion comiendo la tierra con el dedo en medio de la mano […]",
+  "summary_en": "The envoys go to his temple and eat earth.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 94, 624.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n659/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 624",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n659/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-082",
+   "TCM-077",
+   "TCM-073",
+   "TCM-068"
+  ],
+  "page_fields": {
+   "ch": 94,
+   "r": "XCIV",
+   "pp": "624",
+   "pc": "624",
+   "leaf": 659,
+   "more": "626",
+   "sec": 7,
+   "n": ""
+  },
+  "also_named_in_chapter": "p. 626"
+ },
+ {
+  "id": "TCM-081",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma II (caps. LXXXII–CX)",
+  "book": null,
+  "chapter": "cap. XCV",
+  "folio": null,
+  "page": "p. 629",
+  "locator": "cap. XCV (Moctezuma II (caps. LXXXII–CX)), p. 629",
+  "title": "Enemy guests watch the sacrifice",
+  "tags": [
+   "sacr"
+  ],
+  "themes": [
+   "Sacrifice & ritual"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] y los pusiesen en la parte que llamaban Ehuacal tlapanco, frontero del Huitzilopochtli; y mirad que os mando que ninguna persona suba adonde estuviesen, só pena de muerte […]",
+  "summary_en": "Enemy lords are placed at Ehuacal tlapanco opposite Huitzilopochtli, hidden from view.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 95, 629.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n664/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 629",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n664/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-079",
+   "TCM-083",
+   "TCM-084",
+   "TCM-076"
+  ],
+  "page_fields": {
+   "ch": 95,
+   "r": "XCV",
+   "pp": "629",
+   "pc": "629",
+   "leaf": 664,
+   "more": "",
+   "sec": 7,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-082",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma II (caps. LXXXII–CX)",
+  "book": null,
+  "chapter": "cap. XCVI",
+  "folio": null,
+  "page": "pp. 633–634",
+  "locator": "cap. XCVI (Moctezuma II (caps. LXXXII–CX)), pp. 633–634",
+  "title": "Mourning and a new decree",
+  "tags": [
+   "war",
+   "sacr"
+  ],
+  "themes": [
+   "War, tribute & empire",
+   "Sacrifice & ritual"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] y unos bordones en las manos los cuales estaban á los piés de el Huitzilopochtli arriba de el templo […]. […] pues ahora digo yo como rey Moctezuma que soy de México Tenuchtitlan, que vayan cuando fueren los mexicanos á las guerras, y tributen y pongan sus vasallos que en las guerras prendieren para el sacrificio de Huitzilopochtli como todos los demas hacen […]",
+  "summary_en": "Mourning staffs at his feet; captives must be given for his sacrifice.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 96, 633–34.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n668/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 633",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n668/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-080",
+   "TCM-077",
+   "TCM-073",
+   "TCM-068"
+  ],
+  "page_fields": {
+   "ch": 96,
+   "r": "XCVI",
+   "pp": "633–634",
+   "pc": "633–34",
+   "leaf": 668,
+   "more": "",
+   "sec": 7,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-083",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma II (caps. LXXXII–CX)",
+  "book": null,
+  "chapter": "cap. XCVII",
+  "folio": null,
+  "page": "pp. 637–638",
+  "locator": "cap. XCVII (Moctezuma II (caps. LXXXII–CX)), pp. 637–638",
+  "title": "New Fire and alliance",
+  "tags": [
+   "sacr",
+   "polem",
+   "war"
+  ],
+  "themes": [
+   "Sacrifice & ritual",
+   "Christian polemic",
+   "War, tribute & empire"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] como si dijeran: es ofrecido al gran Dios ó gran diablo de Huitzilopochtli […]. […] y así, valeroso señor, recíbenos en vuestra gracia y amor verdadero, y adorar y reverenciar al dios Huitzilopochtli.",
+  "summary_en": "Hearts offered 'to the great god or great devil Huitzilopochtli'; new allies pledge to adore him.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 97, 637–38.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n672/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 637",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n672/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-084",
+   "TCM-081",
+   "TCM-079",
+   "TCM-076"
+  ],
+  "page_fields": {
+   "ch": 97,
+   "r": "XCVII",
+   "pp": "637–638",
+   "pc": "637–38",
+   "leaf": 672,
+   "more": "636",
+   "sec": 7,
+   "n": ""
+  },
+  "also_named_in_chapter": "p. 636"
+ },
+ {
+  "id": "TCM-084",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma II (caps. LXXXII–CX)",
+  "book": null,
+  "chapter": "cap. XCVIII",
+  "folio": null,
+  "page": "pp. 644–647",
+  "locator": "cap. XCVIII (Moctezuma II (caps. LXXXII–CX)), pp. 644–647",
+  "title": "Tlahuicole",
+  "tags": [
+   "sacr",
+   "war",
+   "epit"
+  ],
+  "themes": [
+   "Sacrifice & ritual",
+   "War, tribute & empire",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] y á otro dia vinieron doce principales con el Tlalhuicole, y luego le subieron al templo de Huitzilopochtli, y comenzó á rodear el templo, y la gran piedra ó degolladero […]. […] Dijeron los de Huexotzinco: señor nuestro, como ya tenemos dicho, el Tetzahuitl Huitzilopochtli es nuestro padre, madre y amparo […]",
+  "summary_en": "The captive Tlahuicole is taken up his temple; Huexotzinco calls the Tetzahuitl Huitzilopochtli 'our father, mother and protection'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 98, 644–47.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n681/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 644",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n681/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-083",
+   "TCM-081",
+   "TCM-079",
+   "TCM-076"
+  ],
+  "page_fields": {
+   "ch": 98,
+   "r": "XCVIII",
+   "pp": "644–647",
+   "pc": "644–47",
+   "leaf": 681,
+   "more": "",
+   "sec": 7,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-085",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma II (caps. LXXXII–CX)",
+  "book": null,
+  "chapter": "cap. C",
+  "folio": null,
+  "page": "p. 653",
+  "locator": "cap. C (Moctezuma II (caps. LXXXII–CX)), p. 653",
+  "title": "Cruelty 'invented by the great devil'",
+  "tags": [
+   "polem",
+   "epit"
+  ],
+  "themes": [
+   "Christian polemic",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "Acabada esta gran crueldad y tiranía, inventada del gran diablo Huitzilopochtli, por tener más almas que llevar, llamó el rey Moctezuma á Cihuacoatl […]. […] Respondieron los de Tlatelulco, que besaban las manos al rey, tan amado, querido y temido en el mundo, Tlacatecatl Moctezuma, y daban muchas gracias al Tetzahuitl Huitzilopochtli, y acabado esto se fueron.",
+  "summary_en": "The narrator calls the punishment of Tlatelolco an invention of the 'great devil Huitzilopochtli'; Tlatelolco thanks the Tetzahuitl.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 100, 653.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n690/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 653",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n690/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-088"
+  ],
+  "page_fields": {
+   "ch": 100,
+   "r": "C",
+   "pp": "653",
+   "pc": "653",
+   "leaf": 690,
+   "more": "",
+   "sec": 7,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-086",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma II (caps. LXXXII–CX)",
+  "book": null,
+  "chapter": "cap. CI",
+  "folio": null,
+  "page": "pp. 659–661",
+  "locator": "cap. CI (Moctezuma II (caps. LXXXII–CX)), pp. 659–661",
+  "title": "A new ruler for Acolhuacan",
+  "tags": [
+   "rule",
+   "epit"
+  ],
+  "themes": [
+   "Kingship & coronation",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] Pues ahora, Quetzalaxoyatl, os lo da y os pone en este trono, el valeroso rey Moctezuma Tlacateccatl, que por revelacion de el Huitzilopochtli le fué mandado os lo diese […]. […] señores, pecamos contra nuestro padre, madre, rey y señor, y contra el Tetzuhuitl Huitzilopochtli […]",
+  "summary_en": "Moctezuma installs Quetzalacxoyatl 'by revelation of Huitzilopochtli'; offenders confess sin against the Tetzuhuitl (so printed).",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 101, 659–61.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n694/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 659",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n694/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-074",
+   "TCM-072",
+   "TCM-071",
+   "TCM-059"
+  ],
+  "page_fields": {
+   "ch": 101,
+   "r": "CI",
+   "pp": "659–661",
+   "pc": "659–61",
+   "leaf": 694,
+   "more": "",
+   "sec": 7,
+   "n": "Spelling as printed in the 1878 edition: “Tetzuhuitl”."
+  },
+  "edition_note": "Spelling as printed in the 1878 edition: “Tetzuhuitl”."
+ },
+ {
+  "id": "TCM-087",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma II (caps. LXXXII–CX)",
+  "book": null,
+  "chapter": "cap. CII",
+  "folio": null,
+  "page": "p. 662",
+  "locator": "cap. CII (Moctezuma II (caps. LXXXII–CX)), p. 662",
+  "title": "The speaking stone",
+  "tags": [
+   "temple",
+   "omen"
+  ],
+  "themes": [
+   "Temple building",
+   "Omens & the Spaniards"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "De cómo el rey Moctezuma mandó labrar una piedra grande de labores, para ponerla encima del gran Cú de Huitzilopochtli, y trayéndola labrada habló la piedra, y lo que dijo. […] Llamó á Cihuacoatl para que la mandase labrar para el templo de Huitzilopochtli; que fuese mayor y dos codos más alta que la que allí estaba […]",
+  "summary_en": "Chapter heading: Moctezuma orders a larger stone for the great Cú of Huitzilopochtli, and the stone speaks.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 102, 662.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n697/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 662",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n697/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-026",
+   "TCM-029",
+   "TCM-039",
+   "TCM-060"
+  ],
+  "page_fields": {
+   "ch": 102,
+   "r": "CII",
+   "pp": "662",
+   "pc": "662",
+   "leaf": 697,
+   "more": "",
+   "sec": 7,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-088",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma II (caps. LXXXII–CX)",
+  "book": null,
+  "chapter": "cap. CIII",
+  "folio": null,
+  "page": "p. 671",
+  "locator": "cap. CIII (Moctezuma II (caps. LXXXII–CX)), p. 671",
+  "title": "Cincalco",
+  "tags": [
+   "polem",
+   "sacr",
+   "omen"
+  ],
+  "themes": [
+   "Christian polemic",
+   "Sacrifice & ritual",
+   "Omens & the Spaniards"
+  ],
+  "episode": [],
+  "text_nahuatl": null,
+  "text_spanish": "[…] los corcobados estaban muy contentos y alegres, y le rogaban que el gran dios Huitzilopochtli se lo pagase, por la gran voluntad y alegría con que los queria llevar á Cincalco, ó por mejor decir, al infierno derechos. […] hizo luego que á cuatro de los cautivos sacrificasen al ídolo Huitzilopochtli […]",
+  "summary_en": "The hunchbacks pray that 'the great god Huitzilopochtli' repay Moctezuma; four captives are sacrificed to his idol.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 103, 671.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n706/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 671",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n706/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-085"
+  ],
+  "page_fields": {
+   "ch": 103,
+   "r": "CIII",
+   "pp": "671",
+   "pc": "671",
+   "leaf": 706,
+   "more": "",
+   "sec": 7,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-089",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma II (caps. LXXXII–CX)",
+  "book": null,
+  "chapter": "cap. CVI",
+  "folio": null,
+  "page": "p. 683",
+  "locator": "cap. CVI (Moctezuma II (caps. LXXXII–CX)), p. 683",
+  "title": "Dream of the burning temple",
+  "tags": [
+   "omen"
+  ],
+  "themes": [
+   "Omens & the Spaniards"
+  ],
+  "episode": [
+   "Conquest of 1519–1521",
+   "Omens before the conquest"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "[…] que todo el templo de Huitzilopochtli, poco á poco se iba quemando, y lo iban desbaratando, y esto es, señor, lo que soñé.",
+  "summary_en": "A dream: the whole temple of Huitzilopochtli was slowly burning and falling apart.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 106, 683.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n718/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 683",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n718/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-090"
+  ],
+  "page_fields": {
+   "ch": 106,
+   "r": "CVI",
+   "pp": "683",
+   "pc": "683",
+   "leaf": 718,
+   "more": "",
+   "sec": 7,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-090",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma II (caps. LXXXII–CX)",
+  "book": null,
+  "chapter": "cap. CVIII",
+  "folio": null,
+  "page": "p. 691",
+  "locator": "cap. CVIII (Moctezuma II (caps. LXXXII–CX)), p. 691",
+  "title": "Food of the strangers",
+  "tags": [
+   "omen",
+   "epit"
+  ],
+  "themes": [
+   "Omens & the Spaniards",
+   "Tetzahuitl / abusión epithets"
+  ],
+  "episode": [
+   "Omens before the conquest"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "[…] esta comida no es del infierno que parece ahumado, bien será, que pues esto es el premio de la venida de Tula, que se lo presentemos al Tetzahuitl Huitzilopochtli […]",
+  "summary_en": "Food brought back from the Spaniards is to be presented to the Tetzahuitl Huitzilopochtli.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 108, 691.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n726/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 691",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n726/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-089"
+  ],
+  "page_fields": {
+   "ch": 108,
+   "r": "CVIII",
+   "pp": "691",
+   "pc": "691",
+   "leaf": 726,
+   "more": "",
+   "sec": 7,
+   "n": ""
+  }
+ },
+ {
+  "id": "TCM-091",
+  "source": "cronica_mexicana",
+  "work": "Crónica mexicana",
+  "part": "Moctezuma II (caps. LXXXII–CX)",
+  "book": null,
+  "chapter": "cap. CIX",
+  "folio": null,
+  "page": "p. 695",
+  "locator": "cap. CIX (Moctezuma II (caps. LXXXII–CX)), p. 695",
+  "title": "Quilaztli and the bearers' prophecy",
+  "tags": [
+   "bund",
+   "omen"
+  ],
+  "themes": [
+   "God-bearers, idol & sacred objects",
+   "Omens & the Spaniards"
+  ],
+  "episode": [
+   "Teomamaque, bundle and carried god",
+   "Omens before the conquest"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "Dijo Tlilancalqui: tambien creo, si es vivo, que en Xochimilco hay un Quilaztli gran sábio, ya envío por él porque le dejó dicho su dios, y á estos que trajeron cargado á su dios, que son llamados Teomamaque lo cual estos dejaron profetizado […]. […] Respondió Quilaztli y dijo: hijo y señor nuestro, no tengo de decir sino la verdad de lo que dejaron dicho y escrito los antiguos viejos cargadores de nuestro Dios, y por esta pintura lo verás que han de venir unas gentes que serán llamadas Coayxeequee, caras de culebras y caras de pescado grandes […]",
+  "summary_en": "Quilaztli of Xochimilco answers Moctezuma from what 'the old bearers of our god' left said and written: strangers will come. The god is not named; the bearers (teomamaque) are those of cap. III.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Hernando Alvarado Tezozómoc, Crónica mexicana, ed. Manuel Orozco y Berra (Mexico City: Imprenta y Litografía de Ireneo Paz, 1878), chap. 109, 695.",
+  "source_link": "https://archive.org/details/cronicamexicana00alvaiala/page/n730/mode/1up",
+  "source_links": [
+   {
+    "label": "Page scan, 1878 edition, p. 695",
+    "url": "https://archive.org/details/cronicamexicana00alvaiala/page/n730/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "TCM-007",
+   "TCM-008",
+   "TCM-003"
+  ],
+  "page_fields": {
+   "ch": 109,
+   "r": "CIX",
+   "pp": "695",
+   "pc": "695",
+   "leaf": 730,
+   "more": "",
+   "sec": 7,
+   "n": ""
+  }
+ }
+]

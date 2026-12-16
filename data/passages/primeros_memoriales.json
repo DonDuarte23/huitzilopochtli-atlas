@@ -1,0 +1,1083 @@
+[
+ {
+  "id": "PM-01",
+  "source": "primeros_memoriales",
+  "work": "Primeros Memoriales",
+  "part": "Ch. I §2 · The eighteen feasts",
+  "book": null,
+  "chapter": null,
+  "folio": "Real Palacio, fol. 250v",
+  "page": "facsimile 1905, lám. 2",
+  "locator": "Ch. I §2 · The eighteen feasts; Real Palacio, fol. 250v; facsimile 1905, lám. 2",
+  "title": "Toxcatl: singing in Huitzilopochtli's house",
+  "tags": [
+   "fest",
+   "temple"
+  ],
+  "themes": [
+   "Festivals & calendar",
+   "Temple, priests & specialists"
+  ],
+  "episode": [
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": "Toxcatl moteneva, / iquac tlacatia yn tezcatlipuca / ioan yyacatecutli, / Auh inipan ilhuitl. y. / amo tlacamictiloya, / çan tlamanaloya, / tlacutonaloya. […] Auh in ichan vitzilopuchtli / cuicoyanoloya, / mitoa, necololo: / auh in çiva tlanavaya, mitotiaya / ipan ynmumuchicozqui.",
+  "text_spanish": null,
+  "summary_en": "The fifth feast, Toxcatl, when Tezcatlipoca and Iyacatecuhtli were 'born'. No people were sacrificed, only offerings and quail. After a night of dancing by priests and young warriors, there was singing in the house of Huitzilopochtli, and the women danced with necklaces of popped maize.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Primeros Memoriales, Madrid, Real Biblioteca, II/3280, fol. 250v; Eduard Seler, trans., “Die achtzehn Jahresfeste der Mexikaner (Erste Hälfte),” in Altmexikanische Studien II, Veröffentlichungen aus dem Königlichen Museum für Völkerkunde 6, no. 2–4 (Berlin: W. Spemann, 1899), 115.",
+  "source_link": "https://archive.org/details/altmexikanisches00sele",
+  "source_links": [
+   {
+    "label": "Seler 1899 (archive.org)",
+    "url": "https://archive.org/details/altmexikanisches00sele"
+   },
+   {
+    "label": "Facsimile 1905 (archive.org)",
+    "url": "https://archive.org/details/historiadelascos62saha"
+   }
+  ],
+  "images": [
+   "PM-rp250v"
+  ],
+  "related": [
+   "PM-03",
+   "PM-02"
+  ],
+  "page_fields": {
+   "sec": "c1s2",
+   "ms": "RP",
+   "fol": "250v",
+   "lam": "2",
+   "nl": "Nahuatl (ed. Seler)",
+   "nc": "Seler 1899, p. 115",
+   "tl": "German translation (Seler)",
+   "tc": "Seler 1899, p. 115"
+  },
+  "text_german": "Das (Fest), das man Toxcatl nannte, / das ist die Zeit, wo Tezcatlipoca geboren wurde / und Iyacatecutli. / Und an diesem Feste / wurden keine Menschen geopfert, / nur Opfgaben [sic] brachte man / und riss (Wachteln) den Kopf ab. […] Und im Hause Uitzipolochtli's [sic] / wurde gesungen. / Das nennt man: man geht in Windungen hin und her. / Und die Weiber hielten (die Tänzer, die Mittänzer) umarmt und tanzten / mit Halsbändern aus gerösteten Maiskörnern."
+ },
+ {
+  "id": "PM-02",
+  "source": "primeros_memoriales",
+  "work": "Primeros Memoriales",
+  "part": "Ch. I §2 · The eighteen feasts",
+  "book": null,
+  "chapter": null,
+  "folio": "Real Palacio, fol. 251v",
+  "page": "facsimile 1905, lám. 4",
+  "locator": "Ch. I §2 · The eighteen feasts; Real Palacio, fol. 251v; facsimile 1905, lám. 4",
+  "title": "Ochpaniztli: to Huitzilopochtli's courtyard",
+  "tags": [
+   "fest",
+   "temple",
+   "sacr"
+  ],
+  "themes": [
+   "Festivals & calendar",
+   "Temple, priests & specialists",
+   "Sacrifice & offerings"
+  ],
+  "episode": [
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": "Ochpaniztli, iquac miquia in teteuinan, moteneva tecomapiloloya, […] Auh in iquac otaçiq^ ilhuiuh y ye valyova miquiz moteneva itianquiz quicça, Auh in omic, in oquixipeuhq^, ce tlacatl conmaquiaya yn iyevayo, yc motenevaya çacapa^ valmoquetzaya, mitoaya, quinanavaya, yn vmpa iteupan : nima^ ye ic yauh yn itoalco vitzilopochtli, yc motenevaya yveveuh quicça, auh in iteutlacyoc motenevaya macuexyecoaya : auh in yovaltica mitoaya moçacaicalia necalivaya, auh in otlatvic : yn ithvalco, vitzilopuchtli, netotiloya : ipan in ixq'ch tlaviztlj, yautlatquitl, ioa^ maquauhtica netotiloya. Auh y ye teutlac mitoaya payna, achto yauh in imexayac : auh nima ye oneva inic quitlalizq^ quauhticpac, necalivaya, inic contlaliaya quauhticpac inic motenevaya yauçivatl.",
+  "text_spanish": null,
+  "summary_en": "The eleventh feast, Ochpaniztli, 'when Teteo innan died'. After the death and flaying, a man puts on her skin and then goes to the courtyard of Huitzilopochtli. The next morning there is dancing in Huitzilopochtli's courtyard with all the insignia and war gear, and with clubs.",
+  "named_or_inferred": "named",
+  "check_note": "No translation of this passage was accessible online. The summary rests on our own reading of the Nahuatl; compare it with Sullivan's translation (Primeros Memoriales, 1997) before relying on it.",
+  "citation": "Primeros Memoriales, Madrid, Real Biblioteca, II/3280, fol. 251v; Temoa, “Primeros versión 1,” section 02, Universidad Nacional Autónoma de México, Instituto de Investigaciones Bibliográficas, https://temoa.iib.unam.mx/primeros-version-1/02 (Internet Archive capture of October 22, 2021).",
+  "source_link": "https://web.archive.org/web/20211022074304/https://temoa.iib.unam.mx/primeros-version-1/02",
+  "source_links": [
+   {
+    "label": "Temoa section 02 (archived)",
+    "url": "https://web.archive.org/web/20211022074304/https://temoa.iib.unam.mx/primeros-version-1/02"
+   },
+   {
+    "label": "Facsimile 1905 (archive.org)",
+    "url": "https://archive.org/details/historiadelascos62saha"
+   }
+  ],
+  "images": [
+   "PM-rp251v"
+  ],
+  "related": [
+   "PM-03",
+   "PM-01"
+  ],
+  "page_fields": {
+   "sec": "c1s2",
+   "ms": "RP",
+   "fol": "251v",
+   "lam": "4",
+   "nl": "Nahuatl (Temoa transcription)",
+   "nc": "Temoa, section 02, fol. 251v",
+   "tl": "",
+   "tc": ""
+  },
+  "text_german": null
+ },
+ {
+  "id": "PM-03",
+  "source": "primeros_memoriales",
+  "work": "Primeros Memoriales",
+  "part": "Ch. I §2 · The eighteen feasts",
+  "book": null,
+  "chapter": null,
+  "folio": "Real Palacio, fol. 252v",
+  "page": "facsimile 1905, lám. 6",
+  "locator": "Ch. I §2 · The eighteen feasts; Real Palacio, fol. 252v; facsimile 1905, lám. 6",
+  "title": "Panquetzaliztli: when Huitzilopochtli was born",
+  "tags": [
+   "fest",
+   "birth",
+   "image",
+   "sacr",
+   "painal"
+  ],
+  "themes": [
+   "Festivals & calendar",
+   "Birth & Coatepec",
+   "Images, attire & ixiptla",
+   "Sacrifice & offerings",
+   "Painal"
+  ],
+  "episode": [
+   "Birth of the god (feast or hymn)",
+   "Panquetzaliztli",
+   "Festivals and calendar",
+   "Paynal"
+  ],
+  "text_nahuatl": "Panquetzaliztlj, iquac tlacatia in vitzilopuchtli, yn ipan nenapoalçavaloya, yeçe amo tlaqualizcavaloya, çan tlaqualoya, ça ye ayac mamoviaya, ano ac motemaya, ayac çiuapan cochia. Auh in iquac tlamacuilti muchi tlacatl tlacatlaquaya ioa^ in pipiltotonti. Auh no iquac muchivaya in ixquich tlacpac omitto, in ipa^ tlacaxipeoaliztlj no micoaya in iuh mochivaya ipa^ paynal : ioan cuicoyanoloya napoalilhuitl valcuicatequitia in ixquich altepemaitl y^ vnca^ yyolloco altepetl. Auh in ixquich valmitotiaya in ichpochtlj, in telpochtlj i napoalilhuitl. Auh in ventlj ynic quitlamanjliaya yehvatl y^ veyac tlacuelpachollj. Auh in iuhqui omito tlacpac : in iquac oxiti in ixiptla vitzilopuchtlj : oc ceppa tlecoaya, yn teucalticpac vmpa vnjvaya in moteneva matlalloctlj : ioa^ macuiloctlj, nima^ ye caltemo yn itoca chunchayotl yxiptla in vitzilopuchtli, in iuh muchichiuhtiuh vitzilopuchtli, no iuh muchichiuhtihvia in chvnchayutl : ic mitoaya chunchayocacalioaya : yehica ca necalioaya : auh inic muchioaya y^ aqui^, otlica ipan oquiçato, nima^ canaya, ixpan quihoalhvicaya in vitzilopuchtli : vnca^ quinacaztecpamiviaya, ioan quitzoncuj. Yn ilhvitl quiçaya ipan in metztli noviembre ic matlactli omey.",
+  "text_spanish": null,
+  "summary_en": "The fifteenth feast, Panquetzaliztli, 'when Huitzilopochtli was born'. An eighty-day fast without bathing or sleeping with women; the rites described earlier are repeated and people die, the text says, as was done 'ipan paynal'; eighty days of singing and dancing. Then Chonchayotl, an ixiptla of Huitzilopochtli attired exactly like him, comes down from the temple; those he catches on the road are brought before Huitzilopochtli. The feast fell on 13 November.",
+  "named_or_inferred": "named",
+  "check_note": "No translation of this passage was accessible online. The summary rests on our own reading of the Nahuatl; compare it with Sullivan's translation (Primeros Memoriales, 1997) before relying on it.",
+  "citation": "Primeros Memoriales, Madrid, Real Biblioteca, II/3280, fol. 252v; Temoa, “Primeros versión 1,” section 02, Universidad Nacional Autónoma de México, Instituto de Investigaciones Bibliográficas, https://temoa.iib.unam.mx/primeros-version-1/02 (Internet Archive capture of October 22, 2021).",
+  "source_link": "https://web.archive.org/web/20211022074304/https://temoa.iib.unam.mx/primeros-version-1/02",
+  "source_links": [
+   {
+    "label": "Temoa section 02 (archived)",
+    "url": "https://web.archive.org/web/20211022074304/https://temoa.iib.unam.mx/primeros-version-1/02"
+   },
+   {
+    "label": "Facsimile 1905 (archive.org)",
+    "url": "https://archive.org/details/historiadelascos62saha"
+   }
+  ],
+  "images": [
+   "PM-rp252v"
+  ],
+  "related": [
+   "PM-04",
+   "PM-05",
+   "PM-06",
+   "PM-07",
+   "PM-14",
+   "PM-09"
+  ],
+  "page_fields": {
+   "sec": "c1s2",
+   "ms": "RP",
+   "fol": "252v",
+   "lam": "6",
+   "nl": "Nahuatl (Temoa transcription)",
+   "nc": "Temoa, section 02, fol. 252v",
+   "tl": "",
+   "tc": ""
+  },
+  "text_german": null
+ },
+ {
+  "id": "PM-04",
+  "source": "primeros_memoriales",
+  "work": "Primeros Memoriales",
+  "part": "Ch. I §3 · Services to the gods",
+  "book": null,
+  "chapter": null,
+  "folio": "Real Palacio, fol. 256r",
+  "page": "facsimile 1905, lám. 13",
+  "locator": "Ch. I §3 · Services to the gods; Real Palacio, fol. 256r; facsimile 1905, lám. 13",
+  "title": "Ritual fasting and the Panquetzaliztli exception",
+  "tags": [
+   "fest"
+  ],
+  "themes": [
+   "Festivals & calendar"
+  ],
+  "episode": [
+   "Panquetzaliztli",
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": "19.—Nezavaliztli. Inic nezavaloya: amo tlacatlaqualoya, zan ye, aiac mamoviaya, aiac motemaia amo no ac civacochia. Zaniyo icoac in Panquetzaliztli tlacatlaqualoyia chicomilhuitl.",
+  "text_spanish": "19.—Abstinencia penitencial. Así se abstenían: no se comía durante el día, más aún, nadie se lavaba con jabón nadie se bañaba en el temazcal, ni tampoco dormía con mujer. Solamente al celebrarse la fiesta del Panquetzaliztli (levantamiento de banderas), podían comer mientras estaba el sol, por siete días.",
+  "summary_en": "Rules of penitential abstinence: no eating by day, no washing with soap, no sweat bath, no sleeping with a woman. Only at Panquetzaliztli, Huitzilopochtli's feast (see PM-03), might people eat by day, for seven days. Included because of the feast; the god is not named.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Primeros Memoriales, Madrid, Real Biblioteca, II/3280, fol. 256r; Miguel León-Portilla, ed. and trans., Ritos, sacerdotes y atavíos de los dioses, Fuentes indígenas de la cultura náhuatl, Textos de los informantes de Sahagún 1 (México: UNAM, Instituto de Historia, Seminario de Cultura Náhuatl, 1958; repr. Guadalajara: Edmundo Aviña Levy, 1968), 60–61.",
+  "source_link": "https://archive.org/details/ritossacerdotesy00saha",
+  "source_links": [
+   {
+    "label": "León-Portilla 1958 (archive.org)",
+    "url": "https://archive.org/details/ritossacerdotesy00saha"
+   },
+   {
+    "label": "Facsimile 1905 (archive.org)",
+    "url": "https://archive.org/details/historiadelascos62saha"
+   }
+  ],
+  "images": [],
+  "related": [
+   "PM-03"
+  ],
+  "page_fields": {
+   "sec": "c1s3",
+   "ms": "RP",
+   "fol": "256r",
+   "lam": "13",
+   "nl": "Nahuatl (ed. León-Portilla)",
+   "nc": "León-Portilla 1958, p. 60",
+   "tl": "Spanish translation (León-Portilla)",
+   "tc": "León-Portilla 1958, p. 61"
+  },
+  "text_german": null
+ },
+ {
+  "id": "PM-05",
+  "source": "primeros_memoriales",
+  "work": "Primeros Memoriales",
+  "part": "Ch. I §3 · Services to the gods",
+  "book": null,
+  "chapter": null,
+  "folio": "Real Palacio, fol. 256r",
+  "page": "facsimile 1905, lám. 13",
+  "locator": "Ch. I §3 · Services to the gods; Real Palacio, fol. 256r; facsimile 1905, lám. 13",
+  "title": "Women's song at the birth of the god",
+  "tags": [
+   "fest",
+   "birth"
+  ],
+  "themes": [
+   "Festivals & calendar",
+   "Birth & Coatepec"
+  ],
+  "episode": [
+   "Birth of the god (feast or hymn)"
+  ],
+  "text_nahuatl": "24.—Cyuapancuiquiztli. Auh in civapancui[qui]ztli ic muchivaia: iquac in azo tlacatia diablo, in tlein icuac muchintin mitotiaya yn civa novian yoan oquichti, iquac in ilhuiuh Tlaloc.",
+  "text_spanish": "24.—Canto a modo de mujer. (de falsete). Y el canto de mujer así se hacía: cuando por ejemplo era el nacimiento del dios o cuando todos bailaban, mujeres por todas partes y hombres, también en la fiesta de Tláloc.",
+  "summary_en": "The cihuapan cuicatl, a song sung 'in the manner of women' (falsetto), was performed for instance at the birth of the god, when everyone danced, and also at the feast of Tlaloc. León-Portilla relates 'the birth of the god' to the feast celebrating Huitzilopochtli's birth.",
+  "named_or_inferred": "inferred",
+  "check_note": "The text says only 'when the god was born' (the manuscript has 'diablo'; León-Portilla's note 56 gives the variant 'In azo tlacatia teotl'). The link to Huitzilopochtli is León-Portilla's (note 52), not the text's.",
+  "citation": "Primeros Memoriales, Madrid, Real Biblioteca, II/3280, fol. 256r; Miguel León-Portilla, ed. and trans., Ritos, sacerdotes y atavíos de los dioses, Fuentes indígenas de la cultura náhuatl, Textos de los informantes de Sahagún 1 (México: UNAM, Instituto de Historia, Seminario de Cultura Náhuatl, 1958; repr. Guadalajara: Edmundo Aviña Levy, 1968), 62–63 and nn. 52, 56.",
+  "source_link": "https://archive.org/details/ritossacerdotesy00saha",
+  "source_links": [
+   {
+    "label": "León-Portilla 1958 (archive.org)",
+    "url": "https://archive.org/details/ritossacerdotesy00saha"
+   },
+   {
+    "label": "Facsimile 1905 (archive.org)",
+    "url": "https://archive.org/details/historiadelascos62saha"
+   }
+  ],
+  "images": [],
+  "related": [
+   "PM-03"
+  ],
+  "page_fields": {
+   "sec": "c1s3",
+   "ms": "RP",
+   "fol": "256r",
+   "lam": "13",
+   "nl": "Nahuatl (ed. León-Portilla)",
+   "nc": "León-Portilla 1958, p. 62",
+   "tl": "Spanish translation (León-Portilla)",
+   "tc": "León-Portilla 1958, p. 63"
+  },
+  "text_german": null
+ },
+ {
+  "id": "PM-06",
+  "source": "primeros_memoriales",
+  "work": "Primeros Memoriales",
+  "part": "Ch. I §4 · Ministers of the gods",
+  "book": null,
+  "chapter": null,
+  "folio": "Real Palacio, fol. 259r",
+  "page": "facsimile 1905, lám. 19",
+  "locator": "Ch. I §4 · Ministers of the gods; Real Palacio, fol. 259r; facsimile 1905, lám. 19",
+  "title": "Priest of Quatlapanqui at Panquetzaliztli",
+  "tags": [
+   "temple",
+   "fest",
+   "sacr"
+  ],
+  "themes": [
+   "Temple, priests & specialists",
+   "Festivals & calendar",
+   "Sacrifice & offerings"
+  ],
+  "episode": [
+   "Panquetzaliztli"
+  ],
+  "text_nahuatl": "16.—Quatlapanqui Ometochtli. In Quatlapanqui in itequiuh catca: iehoatl ipan tlatoaia in amatl, in copalli, in xicolli, in tzitzilli, in itzcactli, in itech monequia Quatlapanqui in icoac miquia ipan Panquetzaliztli.",
+  "text_spanish": "16.—El sacerdote del dios dos conejo Quatlapanqui. El sacerdote de Quatlapanqui, su oficio consistía en lo siguiente: tenía a su cargo el papel, el copal, el chalequillo, las campanillas, las sandalias de color de obsidiana, que necesitaba el que representaba a Quatlapanqui cuando moría en la fiesta llamada Panquetzaliztli.",
+  "summary_en": "The priest of the pulque god Quatlapanqui kept the paper, copal, sleeveless jacket, bells and obsidian-coloured sandals needed by Quatlapanqui's impersonator when he died at Panquetzaliztli. Included because of the feast.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Primeros Memoriales, Madrid, Real Biblioteca, II/3280, fol. 259r; Miguel León-Portilla, ed. and trans., Ritos, sacerdotes y atavíos de los dioses, Fuentes indígenas de la cultura náhuatl, Textos de los informantes de Sahagún 1 (México: UNAM, Instituto de Historia, Seminario de Cultura Náhuatl, 1958; repr. Guadalajara: Edmundo Aviña Levy, 1968), 94–95.",
+  "source_link": "https://archive.org/details/ritossacerdotesy00saha",
+  "source_links": [
+   {
+    "label": "León-Portilla 1958 (archive.org)",
+    "url": "https://archive.org/details/ritossacerdotesy00saha"
+   },
+   {
+    "label": "Facsimile 1905 (archive.org)",
+    "url": "https://archive.org/details/historiadelascos62saha"
+   }
+  ],
+  "images": [],
+  "related": [
+   "PM-07",
+   "PM-03"
+  ],
+  "page_fields": {
+   "sec": "c1s4",
+   "ms": "RP",
+   "fol": "259r",
+   "lam": "19",
+   "nl": "Nahuatl (ed. León-Portilla)",
+   "nc": "León-Portilla 1958, p. 94",
+   "tl": "Spanish translation (León-Portilla)",
+   "tc": "León-Portilla 1958, p. 95"
+  },
+  "text_german": null
+ },
+ {
+  "id": "PM-07",
+  "source": "primeros_memoriales",
+  "work": "Primeros Memoriales",
+  "part": "Ch. I §4 · Ministers of the gods",
+  "book": null,
+  "chapter": null,
+  "folio": "Real Palacio, fol. 259v",
+  "page": "facsimile 1905, lám. 20",
+  "locator": "Ch. I §4 · Ministers of the gods; Real Palacio, fol. 259v; facsimile 1905, lám. 20",
+  "title": "Priest of Patecatl and the pulque of Panquetzaliztli",
+  "tags": [
+   "temple",
+   "fest"
+  ],
+  "themes": [
+   "Temple, priests & specialists",
+   "Festivals & calendar"
+  ],
+  "episode": [
+   "Panquetzaliztli"
+  ],
+  "text_nahuatl": "18.—Ometochtli Patecatl. In Ometochtli Pantecatl iehoatl quiiollitiaia in macuiloctli imac concaoaia in Toltecatl. Iehoatl quichioaia in tevoctli. Ipan Panquetzaliztli popolivia macuiloctli.",
+  "text_spanish": "18.—El sacerdote del dios dos conejo Patécatl. El sacerdote del dios dos conejo Patécatl era el que ponía corazón al pulque de cinco y lo dejaba en manos del sacerdote del dios dos conejo Toltécatl. Hacía él el pulque sagrado. En la fiesta de la Panquetzaliztli consumía el pulque de cinco.",
+  "summary_en": "The priest of the pulque god Patecatl prepared the 'pulque of five' and the sacred pulque; the pulque of five was used up at Panquetzaliztli. Included because of the feast.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Primeros Memoriales, Madrid, Real Biblioteca, II/3280, fol. 259v; Miguel León-Portilla, ed. and trans., Ritos, sacerdotes y atavíos de los dioses, Fuentes indígenas de la cultura náhuatl, Textos de los informantes de Sahagún 1 (México: UNAM, Instituto de Historia, Seminario de Cultura Náhuatl, 1958; repr. Guadalajara: Edmundo Aviña Levy, 1968), 96–97.",
+  "source_link": "https://archive.org/details/ritossacerdotesy00saha",
+  "source_links": [
+   {
+    "label": "León-Portilla 1958 (archive.org)",
+    "url": "https://archive.org/details/ritossacerdotesy00saha"
+   },
+   {
+    "label": "Facsimile 1905 (archive.org)",
+    "url": "https://archive.org/details/historiadelascos62saha"
+   }
+  ],
+  "images": [],
+  "related": [
+   "PM-06",
+   "PM-03"
+  ],
+  "page_fields": {
+   "sec": "c1s4",
+   "ms": "RP",
+   "fol": "259v",
+   "lam": "20",
+   "nl": "Nahuatl (ed. León-Portilla)",
+   "nc": "León-Portilla 1958, p. 96",
+   "tl": "Spanish translation (León-Portilla)",
+   "tc": "León-Portilla 1958, p. 97"
+  },
+  "text_german": null
+ },
+ {
+  "id": "PM-08",
+  "source": "primeros_memoriales",
+  "work": "Primeros Memoriales",
+  "part": "Ch. I §5 · Attire of the gods",
+  "book": null,
+  "chapter": null,
+  "folio": "Real Palacio, fol. 261r",
+  "page": "facsimile 1905, lám. 23",
+  "locator": "Ch. I §5 · Attire of the gods; Real Palacio, fol. 261r; facsimile 1905, lám. 23",
+  "title": "The attire of Huitzilopochtli",
+  "tags": [
+   "image"
+  ],
+  "themes": [
+   "Images, attire & ixiptla"
+  ],
+  "episode": [
+   "Statue, images and attire"
+  ],
+  "text_nahuatl": "1.—Vitzilopuchtli ynechichiuh: Ytozpulol, quetzaltizoyo icpac mani, yezpitzal ixquac icac, yixtlan tlanticac inipan ixayac, xiuhtototl in inacuch. Yxiuhcoanaval, yyanecuyouh inquimamaticac, yquetzal mapanca inimac. Xiuhtlalpilli inic motzinilpiticac, motexovava in icxic. Tzitzilli, oyoalli in icxic catqui, ytecpilcac. Tevevelli inichimal, tlaoazamalli in ipan temi chimalli, ycoatopil yn imac icac centlapal.",
+  "text_spanish": "1.—Atavíos de Huitzilopochtli: En la cabeza tiene puesto un gorro de plumas amarillas (de guacamaya con su penacho de Quetzal. en la frente su soplo de sangre, en el rostro sobre la faz tiene rayas, sus orejeras de pájaro azul, su doble: una serpiente de turquesa, su anecúyotl lo va cargando en la espalda, en su mano una bandera de plumas de Quetzal. Están atadas sus caderas con mallas azules, sus piernas de color azul claro. Campanillas, cascabeles hay en sus piernas, sus sandalias de príncipe. Su escudo, un Tehuehuelli un haz de flechas de rastrillo sobre el escudo, su bastón de serpientes erguido en una mano.",
+  "summary_en": "Item-by-item description of Huitzilopochtli's attire: yellow feather cap with quetzal crest, 'blood-blowing' ornament on the forehead, striped face, blue-bird ear ornaments, turquoise-serpent disguise, anecuyotl on the back, quetzal-feather banner, blue net at the hips, blue legs, bells, princely sandals, tehuehuelli shield with arrows, serpent staff. León-Portilla notes that this attire section has no counterpart in the Florentine Codex.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Primeros Memoriales, Madrid, Real Biblioteca, II/3280, fol. 261r; Miguel León-Portilla, ed. and trans., Ritos, sacerdotes y atavíos de los dioses, Fuentes indígenas de la cultura náhuatl, Textos de los informantes de Sahagún 1 (México: UNAM, Instituto de Historia, Seminario de Cultura Náhuatl, 1958; repr. Guadalajara: Edmundo Aviña Levy, 1968), 112–15.",
+  "source_link": "https://archive.org/details/ritossacerdotesy00saha",
+  "source_links": [
+   {
+    "label": "León-Portilla 1958 (archive.org)",
+    "url": "https://archive.org/details/ritossacerdotesy00saha"
+   },
+   {
+    "label": "Facsimile 1905 (archive.org)",
+    "url": "https://archive.org/details/historiadelascos62saha"
+   }
+  ],
+  "images": [
+   "PM-rp261r"
+  ],
+  "related": [
+   "PM-09",
+   "PM-17",
+   "PM-03"
+  ],
+  "page_fields": {
+   "sec": "c1s5",
+   "ms": "RP",
+   "fol": "261r",
+   "lam": "23",
+   "nl": "Nahuatl (ed. León-Portilla)",
+   "nc": "León-Portilla 1958, pp. 112, 114",
+   "tl": "Spanish translation (León-Portilla)",
+   "tc": "León-Portilla 1958, pp. 113, 115"
+  },
+  "text_german": null
+ },
+ {
+  "id": "PM-09",
+  "source": "primeros_memoriales",
+  "work": "Primeros Memoriales",
+  "part": "Ch. I §5 · Attire of the gods",
+  "book": null,
+  "chapter": null,
+  "folio": "Real Palacio, fol. 261r",
+  "page": "facsimile 1905, lám. 23",
+  "locator": "Ch. I §5 · Attire of the gods; Real Palacio, fol. 261r; facsimile 1905, lám. 23",
+  "title": "The attire of Paynal",
+  "tags": [
+   "image",
+   "painal"
+  ],
+  "themes": [
+   "Images, attire & ixiptla",
+   "Painal"
+  ],
+  "episode": [
+   "Statue, images and attire",
+   "Paynal"
+  ],
+  "text_nahuatl": "2.—Paynal inechichiuh: Ytozpolol icpac mani, mixquauhcalichiuhticac in ipan ixayac, mix citlalhviticac, moteneva tlayoalli. Yxiuhyacamiuh yyacac icac, yezpitzal, contlalitica. Yvitzitzilnaval, yeltezcatl, yteucuitlaanaoauh yelpan mani. Yxiuhchimal: xiuhticatlatzaqualli chimalli imacmani, xiuhtlalpilli, yniquimiliuhticac, mamallitli, teucuitlapanitl yn imac icac",
+  "text_spanish": "2.—Atavíos de Paynal: Sobre su cabeza su gorro de plumas de papagayo amarillo, en su rostro una pintura facial como un huacal, su rostro con estrellas, se llama la noche. La flecha de su nariguera de turquesa puesta en la nariz, le han colocado su soplo de sangre. Su doble de plumas de colibrí, su espejo en el pecho, sobre su pecho un anillo de oro. Su escudo de turquesas: en su brazo sostiene un escudo de (mosaico de turquesas, su vestido de malla color turquesa, con él está vestido, en una mano tiene su bandera de oro, que es un perforador (del fuego.",
+  "summary_en": "Description of the attire of Paynal, on the same page as Huitzilopochtli's: yellow parrot-feather cap, face paint 'like a crate' and starred, called 'night', turquoise nose arrow, hummingbird disguise, mirror and gold ring on the chest, turquoise shield, blue net garment, gold banner. León-Portilla's note calls Paynal Huitzilopochtli's substitute.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Primeros Memoriales, Madrid, Real Biblioteca, II/3280, fol. 261r; Miguel León-Portilla, ed. and trans., Ritos, sacerdotes y atavíos de los dioses, Fuentes indígenas de la cultura náhuatl, Textos de los informantes de Sahagún 1 (México: UNAM, Instituto de Historia, Seminario de Cultura Náhuatl, 1958; repr. Guadalajara: Edmundo Aviña Levy, 1968), 114–15 and n. 5.",
+  "source_link": "https://archive.org/details/ritossacerdotesy00saha",
+  "source_links": [
+   {
+    "label": "León-Portilla 1958 (archive.org)",
+    "url": "https://archive.org/details/ritossacerdotesy00saha"
+   },
+   {
+    "label": "Facsimile 1905 (archive.org)",
+    "url": "https://archive.org/details/historiadelascos62saha"
+   }
+  ],
+  "images": [
+   "PM-rp261r"
+  ],
+  "related": [
+   "PM-08",
+   "PM-11",
+   "PM-03"
+  ],
+  "page_fields": {
+   "sec": "c1s5",
+   "ms": "RP",
+   "fol": "261r",
+   "lam": "23",
+   "nl": "Nahuatl (ed. León-Portilla)",
+   "nc": "León-Portilla 1958, p. 114",
+   "tl": "Spanish translation (León-Portilla)",
+   "tc": "León-Portilla 1958, p. 115"
+  },
+  "text_german": null
+ },
+ {
+  "id": "PM-10",
+  "source": "primeros_memoriales",
+  "work": "Primeros Memoriales",
+  "part": "Ch. I §10 · Functions of the gods",
+  "book": null,
+  "chapter": null,
+  "folio": "Real Palacio, fol. 270v",
+  "page": "facsimile 1905, lám. 42",
+  "locator": "Ch. I §10 · Functions of the gods; Real Palacio, fol. 270v; facsimile 1905, lám. 42",
+  "title": "What Huitzilopochtli was thought to do",
+  "tags": [
+   "power"
+  ],
+  "themes": [
+   "Rulers & power"
+  ],
+  "episode": [],
+  "text_nahuatl": "39.—In ic X parrapho ipan moteneua in tlein intech tlamiloya teteo. Tenemitia. Huitzilopochtli: tetlamachtia, tecuiltonoa, tetlatocatilia, tetlauelia, temictia.",
+  "text_spanish": "39.—Párrafo X donde se narra lo que pensaban de los dioses. Hace vivir los hombres, Huitzilopochtli: los hace felices, los enriquece, los hace reinar, se irrita con ellos, les da muerte.",
+  "summary_en": "In the paragraph on what was believed of each god, Huitzilopochtli is said to give life, make people prosperous and rich, make them rule, be angered with them and kill them. León-Portilla notes that this group of texts is not in the Florentine Codex or the Historia general.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Primeros Memoriales, Madrid, Real Biblioteca, II/3280, fol. 270v; Miguel León-Portilla, ed. and trans., Ritos, sacerdotes y atavíos de los dioses, Fuentes indígenas de la cultura náhuatl, Textos de los informantes de Sahagún 1 (México: UNAM, Instituto de Historia, Seminario de Cultura Náhuatl, 1958; repr. Guadalajara: Edmundo Aviña Levy, 1968), 154–55.",
+  "source_link": "https://archive.org/details/ritossacerdotesy00saha",
+  "source_links": [
+   {
+    "label": "León-Portilla 1958 (archive.org)",
+    "url": "https://archive.org/details/ritossacerdotesy00saha"
+   },
+   {
+    "label": "Facsimile 1905 (archive.org)",
+    "url": "https://archive.org/details/historiadelascos62saha"
+   }
+  ],
+  "images": [],
+  "related": [
+   "PM-11"
+  ],
+  "page_fields": {
+   "sec": "c1s10",
+   "ms": "RP",
+   "fol": "270v",
+   "lam": "42",
+   "nl": "Nahuatl (ed. León-Portilla)",
+   "nc": "León-Portilla 1958, p. 154",
+   "tl": "Spanish translation (León-Portilla)",
+   "tc": "León-Portilla 1958, p. 155"
+  },
+  "text_german": null
+ },
+ {
+  "id": "PM-11",
+  "source": "primeros_memoriales",
+  "work": "Primeros Memoriales",
+  "part": "Ch. I §10 · Functions of the gods",
+  "book": null,
+  "chapter": null,
+  "folio": "Real Palacio, fol. 271r",
+  "page": "facsimile 1905, lám. 43",
+  "locator": "Ch. I §10 · Functions of the gods; Real Palacio, fol. 271r; facsimile 1905, lám. 43",
+  "title": "Painal, guide of Huitzilopochtli",
+  "tags": [
+   "painal"
+  ],
+  "themes": [
+   "Painal"
+  ],
+  "episode": [
+   "Paynal"
+  ],
+  "text_nahuatl": "Painaltzin: iteyacancauh Vitzilpuchtli.",
+  "text_spanish": "Painal guía de Huitzilopochtli.",
+  "summary_en": "In the list of gods and their functions, Painal is called Huitzilopochtli's guide, the one who goes ahead of him.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Primeros Memoriales, Madrid, Real Biblioteca, II/3280, fol. 271r; Miguel León-Portilla, ed. and trans., Ritos, sacerdotes y atavíos de los dioses, Fuentes indígenas de la cultura náhuatl, Textos de los informantes de Sahagún 1 (México: UNAM, Instituto de Historia, Seminario de Cultura Náhuatl, 1958; repr. Guadalajara: Edmundo Aviña Levy, 1968), 156–57.",
+  "source_link": "https://archive.org/details/ritossacerdotesy00saha",
+  "source_links": [
+   {
+    "label": "León-Portilla 1958 (archive.org)",
+    "url": "https://archive.org/details/ritossacerdotesy00saha"
+   },
+   {
+    "label": "Facsimile 1905 (archive.org)",
+    "url": "https://archive.org/details/historiadelascos62saha"
+   }
+  ],
+  "images": [],
+  "related": [
+   "PM-09",
+   "PM-10"
+  ],
+  "page_fields": {
+   "sec": "c1s10",
+   "ms": "RP",
+   "fol": "271r",
+   "lam": "43",
+   "nl": "Nahuatl (ed. León-Portilla)",
+   "nc": "León-Portilla 1958, p. 156",
+   "tl": "Spanish translation (León-Portilla)",
+   "tc": "León-Portilla 1958, p. 157"
+  },
+  "text_german": null
+ },
+ {
+  "id": "PM-12",
+  "source": "primeros_memoriales",
+  "work": "Primeros Memoriales",
+  "part": "Ch. I §14 · Hymns to the gods",
+  "book": null,
+  "chapter": null,
+  "folio": "Real Palacio, fol. 273v",
+  "page": "facsimile 1905, lám. 48",
+  "locator": "Ch. I §14 · Hymns to the gods; Real Palacio, fol. 273v; facsimile 1905, lám. 48",
+  "title": "Hymn I: the song of Huitzilopochtli",
+  "tags": [
+   "hymn",
+   "birth"
+  ],
+  "themes": [
+   "Hymns",
+   "Birth & Coatepec"
+  ],
+  "episode": [
+   "Birth of the god (feast or hymn)",
+   "Hymn of Huitzilopochtli"
+  ],
+  "text_nahuatl": "—Vitzilopuchtli yaquetl / aco in ai in ohvihvihvia. / —Anen niccuic tozquemitl / quen ya noca o ya tonac […] Marginal note: —Ini Vitzilopochtli ayac novivi i(d est): ayac nechnenevilia, ayac iuhqui in iuhqui.",
+  "text_spanish": "—Huitzilopochtli, el joven guerrero, / el que obra arriba, va andando su camino! / —\"No en vano tomé el ropaje de plumas amarillas: / porque yo soy el que ha hecho salir al sol.\" […] Nota marginal: —Yo Huitzilopochtli \"ayac novivi\" esto es: \"nadie se me parece, nadie es como soy yo\".",
+  "summary_en": "The first of the sacred hymns, introduced in the manuscript as the song of Huitzilopochtli. The god speaks: he took the yellow feather garment and made the sun rise. The marginal gloss explains: 'I, Huitzilopochtli, no one is like me.'",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Primeros Memoriales, Madrid, Real Biblioteca, II/3280, fol. 273v; Ángel María Garibay K., ed. and trans., Veinte himnos sacros de los nahuas, 2nd ed., Serie Cultura Náhuatl, Fuentes 2 (México: UNAM, Instituto de Investigaciones Históricas, 1995), 29–31.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/veinte_himnos/sacros.html",
+  "source_links": [
+   {
+    "label": "Garibay, Veinte himnos sacros (UNAM IIH)",
+    "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/veinte_himnos/sacros.html"
+   },
+   {
+    "label": "Facsimile 1905 (archive.org)",
+    "url": "https://archive.org/details/historiadelascos62saha"
+   }
+  ],
+  "images": [],
+  "related": [
+   "PM-13",
+   "PM-14"
+  ],
+  "page_fields": {
+   "sec": "c1s14",
+   "ms": "RP",
+   "fol": "273v",
+   "lam": "48",
+   "nl": "Nahuatl (ed. Garibay)",
+   "nc": "Garibay 1995, p. 29",
+   "tl": "Spanish translation (Garibay)",
+   "tc": "Garibay 1995, p. 31"
+  },
+  "text_german": null
+ },
+ {
+  "id": "PM-13",
+  "source": "primeros_memoriales",
+  "work": "Primeros Memoriales",
+  "part": "Ch. I §14 · Hymns to the gods",
+  "book": null,
+  "chapter": null,
+  "folio": "Real Palacio, fol. 274r",
+  "page": "facsimile 1905, lám. 49",
+  "locator": "Ch. I §14 · Hymns to the gods; Real Palacio, fol. 274r; facsimile 1905, lám. 49",
+  "title": "Hymn II: song of the warrior of Huitznahuac",
+  "tags": [
+   "hymn",
+   "birth"
+  ],
+  "themes": [
+   "Hymns",
+   "Birth & Coatepec"
+  ],
+  "episode": [
+   "Hymn of Huitzilopochtli"
+  ],
+  "text_nahuatl": "Vitznavac teuaqui / machiyotlan tetemoya / Ahvia! O ya tonac huia, o ya tonac Aya",
+  "text_spanish": "Se mete el dios en Huitznahuac / al lugar de portentos bajaba. / Ahay! Ya salió el sol, ahay! ya salió el sol",
+  "summary_en": "A dramatic hymn spoken in part by a god: the armoury, the young warriors of Oholpan, Huitznahuac and Tzicotlan, and the god entering Huitznahuac 'to the place of portents'. Huitzilopochtli is not named; Garibay suggests the hymn may be a fragment of the long song celebrating Huitzilopochtli's victory over the Four Hundred Southerners.",
+  "named_or_inferred": "inferred",
+  "check_note": "Garibay's link to Huitzilopochtli is a conjecture ('No es improbable que el poema … haya sido un fragmento del canto largo que acompañaba la celebración de la victoria de Huitzilopochtli', p. 43).",
+  "citation": "Primeros Memoriales, Madrid, Real Biblioteca, II/3280, fol. 274r; Ángel María Garibay K., ed. and trans., Veinte himnos sacros de los nahuas, 2nd ed., Serie Cultura Náhuatl, Fuentes 2 (México: UNAM, Instituto de Investigaciones Históricas, 1995), 40–43.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/veinte_himnos/sacros.html",
+  "source_links": [
+   {
+    "label": "Garibay, Veinte himnos sacros (UNAM IIH)",
+    "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/veinte_himnos/sacros.html"
+   },
+   {
+    "label": "Facsimile 1905 (archive.org)",
+    "url": "https://archive.org/details/historiadelascos62saha"
+   }
+  ],
+  "images": [],
+  "related": [
+   "PM-12",
+   "PM-14"
+  ],
+  "page_fields": {
+   "sec": "c1s14",
+   "ms": "RP",
+   "fol": "274r",
+   "lam": "49",
+   "nl": "Nahuatl (ed. Garibay), lines 24–26",
+   "nc": "Garibay 1995, p. 40",
+   "tl": "Spanish translation (Garibay), lines 24–26",
+   "tc": "Garibay 1995, p. 41"
+  },
+  "text_german": null
+ },
+ {
+  "id": "PM-14",
+  "source": "primeros_memoriales",
+  "work": "Primeros Memoriales",
+  "part": "Ch. I §14 · Hymns to the gods",
+  "book": null,
+  "chapter": null,
+  "folio": "Real Palacio, fol. 275v–276r",
+  "page": "facsimile 1905, lám. 52–53",
+  "locator": "Ch. I §14 · Hymns to the gods; Real Palacio, fol. 275v–276r; facsimile 1905, lám. 52–53",
+  "title": "Hymn V: born on the shield, Coatepec",
+  "tags": [
+   "hymn",
+   "birth"
+  ],
+  "themes": [
+   "Hymns",
+   "Birth & Coatepec"
+  ],
+  "episode": [
+   "Birth at Coatepec (Coatepec myth)"
+  ],
+  "text_nahuatl": "Ichimal ipan chipuchica / huey a mixihuiloc yautlato Aya / Ichimal ipan chipuchica / huey a mixihuiloc yautlato Aya / 5.—Coatepec tequiva tepetitlan / moxayavaltevevel ayac in nelli / moquichtivi ivi in. / Tlalli cuecuechivia / Ac in moxayaltevevel? Aya. Marginal notes: — Q.n. (quitoz nequi) yaotlatolli ipan omixiuh in nanotl chimalipan in omixiuh id est ipan oquitlacatili in nanotl in Vitzilopuchtli in yauyutl. — q.n. Coatepec otepeuh tepetitlan ic moxauh ivan itevevel id est ichimal ic otepeuh aoc ac omoquichquetz in icuac pevaloque coatepeca in icuac opopoliuhque.",
+  "text_spanish": "Sobre su escudo, de vientre pleno / fue dado a luz el Gran Guerrero. / Sobre su escudo, de vientre pleno / fue dado a luz el Gran Guerrero. / 5.—En la Montaña de la Serpiente es capitán, / junto a la montaña se pone su rodela como máscara. / ¡Nadie a la verdad se muestra tan viril como él! / La tierra va estremeciéndose traviesa. / ¿Quién se pone rodela como máscara? Notas marginales: — \"Quiere decir en lengua de guerra: \"partió la Maternidad sobre un escudo\". Esto es: \"Sobre él hizo nacer la Maternidad a Huitzilopochtli, la guerra.\" — \"Quiere decir: \"En el Monte de la Serpiente conquistó, entre montes.\" Con esto se hizo su pintura facial y (tomó) su escudo, el pequeño escudo, con el cual hizo conquistas. \"Nadie se paró tan viril ante él\" cuando fueron derrotados los habitantes del Monte de la Serpiente, cuando la tierra se puso a hacer cabriolas, es decir, cuando ellos fueron derrotados.",
+  "summary_en": "Hymn of the one born 'upon the shield' and of the earth-mother. The god is born as war leader and conquers at Coatepec. Huitzilopochtli is named in the Nahuatl marginal gloss: 'the Mother gave birth to Huitzilopochtli, war'.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Primeros Memoriales, Madrid, Real Biblioteca, II/3280, fol. 275v–276r; Ángel María Garibay K., ed. and trans., Veinte himnos sacros de los nahuas, 2nd ed., Serie Cultura Náhuatl, Fuentes 2 (México: UNAM, Instituto de Investigaciones Históricas, 1995), 77–79.",
+  "source_link": "https://historicas.unam.mx/publicaciones/publicadigital/libros/veinte_himnos/sacros.html",
+  "source_links": [
+   {
+    "label": "Garibay, Veinte himnos sacros (UNAM IIH)",
+    "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/veinte_himnos/sacros.html"
+   },
+   {
+    "label": "Facsimile 1905 (archive.org)",
+    "url": "https://archive.org/details/historiadelascos62saha"
+   }
+  ],
+  "images": [],
+  "related": [
+   "PM-12",
+   "PM-13",
+   "PM-03"
+  ],
+  "page_fields": {
+   "sec": "c1s14",
+   "ms": "RP",
+   "fol": "275v–276r",
+   "lam": "52–53",
+   "nl": "Nahuatl (ed. Garibay)",
+   "nc": "Garibay 1995, p. 77",
+   "tl": "Spanish translation (Garibay)",
+   "tc": "Garibay 1995, p. 78"
+  },
+  "text_german": null
+ },
+ {
+  "id": "PM-15",
+  "source": "primeros_memoriales",
+  "work": "Primeros Memoriales",
+  "part": "Ch. II §7 · Funeral rites",
+  "book": null,
+  "chapter": null,
+  "folio": "Real Academia de la Historia, fol. 84v",
+  "page": "facsimile 1905, lám. 112",
+  "locator": "Ch. II §7 · Funeral rites; Real Academia de la Historia, fol. 84v; facsimile 1905, lám. 112",
+  "title": "A ruler's funeral: effigies burnt before Huitzilopochtli",
+  "tags": [
+   "sacr",
+   "power",
+   "image"
+  ],
+  "themes": [
+   "Sacrifice & offerings",
+   "Rulers & power",
+   "Images, attire & ixiptla"
+  ],
+  "episode": [],
+  "text_nahuatl": "Jn iquac omic in tlatoani nima^ tlatiloya yn inacayo. Auh navilhuitl tlamanililoya in mictlantecutli yn oncan otlatiloc miqui co^manaya in tlaqualli, xochitl, yietl, tilmatli cactli. Auh inic macuililhuitl icuac tetech pachivia no contlamaniliaya icuac tlacualoya oc cepa quichichiva in ixiptla ocotzontectli oc ceppa vmpa contlatiaya in ompa tlatlac in ixpa^ vitzilopuchtli tlacualoya netlauhtiloya. Auh cempovalilhuitl in chocovaya yoan pialoya in tlatoani mitoaya ocempoalti. Auh in icuac. y. oc ceppa mochichivaya in ixiptla oc no ceppa vmpa ontlatlaya in ixpa^ vitzilopuchtli.",
+  "text_spanish": null,
+  "summary_en": "When a ruler died, his body was burnt and offerings were made to Mictlantecuhtli. On the fifth day an image (ixiptla) of him was made again and burnt where he had been burnt, before Huitzilopochtli; this was repeated after twenty days and at yearly intervals.",
+  "named_or_inferred": "named",
+  "check_note": "No translation of this passage was accessible online. The summary rests on our own reading of the Nahuatl; compare it with Sullivan's translation (Primeros Memoriales, 1997) before relying on it.",
+  "citation": "Primeros Memoriales, Madrid, Real Academia de la Historia, 9/5524, fol. 84v; Temoa, “Primeros versión 1,” section 02, Universidad Nacional Autónoma de México, Instituto de Investigaciones Bibliográficas, https://temoa.iib.unam.mx/primeros-version-1/02 (Internet Archive capture of October 22, 2021).",
+  "source_link": "https://web.archive.org/web/20211022074304/https://temoa.iib.unam.mx/primeros-version-1/02",
+  "source_links": [
+   {
+    "label": "Temoa section 02 (archived)",
+    "url": "https://web.archive.org/web/20211022074304/https://temoa.iib.unam.mx/primeros-version-1/02"
+   },
+   {
+    "label": "Facsimile 1905 (archive.org)",
+    "url": "https://archive.org/details/historiadelascos62saha"
+   }
+  ],
+  "images": [],
+  "related": [
+   "PM-16"
+  ],
+  "page_fields": {
+   "sec": "c2s7",
+   "ms": "RAH",
+   "fol": "84v",
+   "lam": "112",
+   "nl": "Nahuatl (Temoa transcription)",
+   "nc": "Temoa, section 02, RAH fol. 84v col. a",
+   "tl": "",
+   "tc": ""
+  },
+  "text_german": null
+ },
+ {
+  "id": "PM-16",
+  "source": "primeros_memoriales",
+  "work": "Primeros Memoriales",
+  "part": "Ch. III · Lordship",
+  "book": null,
+  "chapter": null,
+  "folio": "Real Academia de la Historia, fol. 54r",
+  "page": "facsimile 1905, lám. 119",
+  "locator": "Ch. III · Lordship; Real Academia de la Historia, fol. 54r; facsimile 1905, lám. 119",
+  "title": "The lords and Huitzilopochtli's ixiptla",
+  "tags": [
+   "power",
+   "image"
+  ],
+  "themes": [
+   "Rulers & power",
+   "Images, attire & ixiptla"
+  ],
+  "episode": [
+   "Rulers: election, coronation and the god"
+  ],
+  "text_nahuatl": "Nica cate in vel iehoanti tlatoque in mochi quicaquia in ixquich mochioaya. Jn ixiptla mochiuhticatca in vitzilopuchtli Tlacatecutzintli. tlacochcalcatzintli. çioacoatzintli vitznaoac tlacatecutzintli. vitznaoa tlailotlacatzintli.",
+  "text_spanish": null,
+  "summary_en": "In the section on the matters handled by the lords: 'Here are the true rulers who heard everything that was done.' The list opens with the phrase 'Jn ixiptla mochiuhticatca in vitzilopuchtli' (the one who had become Huitzilopochtli's ixiptla), followed by the titles Tlacatecuhtzintli, Tlacochcalcatzintli, Cihuacoatzintli and two Huitznahuac titles.",
+  "named_or_inferred": "named",
+  "check_note": "No translation of this passage was accessible online. The summary rests on our own reading of the Nahuatl; compare it with Sullivan's translation (Primeros Memoriales, 1997) before relying on it. The syntax leaves open whether the ixiptla phrase goes with the first title only or with the whole list.",
+  "citation": "Primeros Memoriales, Madrid, Real Academia de la Historia, 9/5524, fol. 54r; Temoa, “Primeros versión 1,” section 01, Universidad Nacional Autónoma de México, Instituto de Investigaciones Bibliográficas, https://temoa.iib.unam.mx/primeros-version-1/01 (Internet Archive capture of September 17, 2021).",
+  "source_link": "https://web.archive.org/web/20210917183453/https://temoa.iib.unam.mx/primeros-version-1/01",
+  "source_links": [
+   {
+    "label": "Temoa section 01 (archived)",
+    "url": "https://web.archive.org/web/20210917183453/https://temoa.iib.unam.mx/primeros-version-1/01"
+   },
+   {
+    "label": "Facsimile 1905 (archive.org)",
+    "url": "https://archive.org/details/historiadelascos62saha"
+   }
+  ],
+  "images": [
+   "PM-rah54r"
+  ],
+  "related": [
+   "PM-03",
+   "PM-15"
+  ],
+  "page_fields": {
+   "sec": "c3",
+   "ms": "RAH",
+   "fol": "54r",
+   "lam": "119",
+   "nl": "Nahuatl (Temoa transcription)",
+   "nc": "Temoa, section 01, RAH fol. 54r col. a",
+   "tl": "",
+   "tc": ""
+  },
+  "text_german": null
+ },
+ {
+  "id": "PM-17",
+  "source": "primeros_memoriales",
+  "work": "Primeros Memoriales",
+  "part": "Ch. III · Lordship",
+  "book": null,
+  "chapter": null,
+  "folio": "Real Academia de la Historia, fol. 58v",
+  "page": "facsimile 1905, lám. 128",
+  "locator": "Ch. III · Lordship; Real Academia de la Historia, fol. 58v; facsimile 1905, lám. 128",
+  "title": "Appearing in the form of a god, such as Huitzilopochtli",
+  "tags": [
+   "image",
+   "temple"
+  ],
+  "themes": [
+   "Images, attire & ixiptla",
+   "Temple, priests & specialists"
+  ],
+  "episode": [
+   "Statue, images and attire"
+  ],
+  "text_nahuatl": "in teutlipan moquetza mitoa / in ac iehoatl in ipan quiça in aço vitzilopuchtli / in iuhqui in inechichiuh in vitzilopuchtli / çanno iuhqui inic mochichiuaya / motexovavanaya / in ixquich in inechichiuh / no iuh mochichiuaya / auh vel quitlacayttaya quitlacanotzaya / auh quimacaia in quiquaia / in anoço quimololoz in quemman / auh aoctle quimauhcaittaya / in atlauhtli in tepetl / anoço quiauitl anoço yeecatl / in quita quiacatiuh / in campa quivicaz mouicatinemi / cequinti ipan miquia / cequinti patiz",
+  "text_spanish": null,
+  "summary_en": "In the list of practitioners, the one 'who appears in the form of a god': for instance, he dresses with all the attire of Huitzilopochtli and paints himself with blue stripes. People treat him as a man and feed and clothe him, and follow him without fear into ravines and mountains; some die, some recover.",
+  "named_or_inferred": "named",
+  "check_note": "Seler cites this passage under an older folio number (fol. 56). The folio given here follows Temoa and the caption of the 1905 facsimile (fol. 58v).",
+  "citation": "Primeros Memoriales, Madrid, Real Academia de la Historia, 9/5524, fol. 58v; Eduard Seler, trans., “Zauberei und Zauberer im alten Mexico,” in Altmexikanische Studien II, Veröffentlichungen aus dem Königlichen Museum für Völkerkunde 6, no. 2–4 (Berlin: W. Spemann, 1899), 45.",
+  "source_link": "https://archive.org/details/altmexikanisches00sele",
+  "source_links": [
+   {
+    "label": "Seler 1899 (archive.org)",
+    "url": "https://archive.org/details/altmexikanisches00sele"
+   },
+   {
+    "label": "Facsimile 1905 (archive.org)",
+    "url": "https://archive.org/details/historiadelascos62saha"
+   }
+  ],
+  "images": [],
+  "related": [
+   "PM-08"
+  ],
+  "page_fields": {
+   "sec": "c3",
+   "ms": "RAH",
+   "fol": "58v",
+   "lam": "128",
+   "nl": "Nahuatl (ed. Seler)",
+   "nc": "Seler 1899, p. 45",
+   "tl": "German translation (Seler)",
+   "tc": "Seler 1899, p. 45"
+  },
+  "text_german": "»Der in der Gestalt eines Gottes auftritt«, wird genannt, / wer z. B. die Gestalt Uitzilopochtli's annimmt. / Wie der Putz Uitzilopochtli's ist, / ebenso putzt er sich, / bemalt sich mit blauen Längsstreifen, / mit seinem gesammten Putz / putzt er sich. / Aber sie betrachteten ihn als Mensch und sprachen zu ihm als Mensch, / und sie gaben ihm zu essen / oder auch von Zeit zu Zeit, worin er sich kleiden konnte. / Und nicht fürchteten sie mehr / die Schluchten, die Berge, / den Regen, den Wind, / wenn sie sahen, dass er ihnen voranging, / wo er sie hinführen mochte, dahin gingen sie. / Einige starben dabei, / einige werden gesund."
+ },
+ {
+  "id": "PM-18",
+  "source": "primeros_memoriales",
+  "work": "Primeros Memoriales",
+  "part": "Ch. III · Lordship",
+  "book": null,
+  "chapter": null,
+  "folio": "Real Academia de la Historia, fol. 60r",
+  "page": "facsimile 1905, lám. 131",
+  "locator": "Ch. III · Lordship; Real Academia de la Historia, fol. 60r; facsimile 1905, lám. 131",
+  "title": "The Mexica Chichimeca brought Huitzilopochtli",
+  "tags": [
+   "migr"
+  ],
+  "themes": [
+   "Migration & origins"
+  ],
+  "episode": [
+   "Aztlan and the departure",
+   "Migration"
+  ],
+  "text_nahuatl": "Jnic xiiij parrapho ipan mitoa inic chicomuztoc valquizqz in chichimeca Jzcatqui in quimatia in totava in toculhua. in quitoaya itech quitlamiaya : chicomuztoc valquizque inic quitoaia vncan quizque, vncan yolque : chico^tlamanti, quiyacatia quitoaya tecpilchichimeca ioan aculvaca chichimeca, auh inic vntlamanti yehoanti in cvlhoaca chichimeca, auh maço ivi in chichimeca, quivalvicaqz : in inteuh quitoaya tona, quillaztli, Auh inic etlamantli mitoa, chichimeca iehoanti in vtontlaca, auh no quivalvicaque in inteuh iehoatl in otontecutli. mitoaya, Auh inic nauhtlama^tin, chichimeca iehoantin in mitoa, mexica chichimeca, maço iui in chichimeca : quivalhuicaque yn inteuh in mitoa : vitzilopuchtli,",
+  "text_spanish": null,
+  "summary_en": "Paragraph 14, on the Chichimeca who came out of Chicomoztoc in seven groups, each bringing its god. The fourth group, the Mexica Chichimeca, brought the god called Huitzilopochtli.",
+  "named_or_inferred": "named",
+  "check_note": "No translation of this passage was accessible online. The summary rests on our own reading of the Nahuatl; compare it with Sullivan's translation (Primeros Memoriales, 1997) before relying on it.",
+  "citation": "Primeros Memoriales, Madrid, Real Academia de la Historia, 9/5524, fol. 60r; Temoa, “Primeros versión 1,” section 01, Universidad Nacional Autónoma de México, Instituto de Investigaciones Bibliográficas, https://temoa.iib.unam.mx/primeros-version-1/01 (Internet Archive capture of September 17, 2021).",
+  "source_link": "https://web.archive.org/web/20210917183453/https://temoa.iib.unam.mx/primeros-version-1/01",
+  "source_links": [
+   {
+    "label": "Temoa section 01 (archived)",
+    "url": "https://web.archive.org/web/20210917183453/https://temoa.iib.unam.mx/primeros-version-1/01"
+   },
+   {
+    "label": "Facsimile 1905 (archive.org)",
+    "url": "https://archive.org/details/historiadelascos62saha"
+   }
+  ],
+  "images": [],
+  "related": [
+   "PM-19"
+  ],
+  "page_fields": {
+   "sec": "c3",
+   "ms": "RAH",
+   "fol": "60r",
+   "lam": "131",
+   "nl": "Nahuatl (Temoa transcription)",
+   "nc": "Temoa, section 01, RAH fol. 60r col. a",
+   "tl": "",
+   "tc": ""
+  },
+  "text_german": null
+ },
+ {
+  "id": "PM-19",
+  "source": "primeros_memoriales",
+  "work": "Primeros Memoriales",
+  "part": "Ch. III · Lordship",
+  "book": null,
+  "chapter": null,
+  "folio": "Real Academia de la Historia, fol. 60r",
+  "page": "facsimile 1905, lám. 131",
+  "locator": "Ch. III · Lordship; Real Academia de la Historia, fol. 60r; facsimile 1905, lám. 131",
+  "title": "Tribute claimed for 'my god, the portent Huitzilopochtli'",
+  "tags": [
+   "power",
+   "conq"
+  ],
+  "themes": [
+   "Rulers & power",
+   "Conquest & tribute"
+  ],
+  "episode": [
+   "War, conquest and empire"
+  ],
+  "text_nahuatl": "ca ça iehoatl, in vquitemutinenca yn aquin aquitlacamatiz, ca ye y yauh, ca ye compeva, auh yc veya, yn itlacalaquil, in quitoaya in mexicatl : quilhuiaya yn vquipeuh, a ça nen quitac yn iyaxca in itlatqui, yn icocvcauh, in noteuh, in tetzavitl vitzilopuchtli, ychimal, ixco, yeva, y yatlauh, yyacac, yeva ; o ca yvin i in quiteilhuia : açoc ceppa ticnequi aço timuxicoa, ca yuhquin i, yn vquiteilviaya, y nvvian, ynic vquivalcavaya yntlacalaquil çemanavacatl in mexico.",
+  "text_spanish": null,
+  "summary_en": "On how the Mexica, Acolhua and Tepaneca conquered and imposed tribute. The Mexica tells the conquered people what they owe to 'noteuh, in tetzavitl vitzilopuchtli' (my god, the portent Huitzilopochtli) and to his shield, and so the tribute came in to Mexico from everywhere.",
+  "named_or_inferred": "named",
+  "check_note": "No translation of this passage was accessible online. The summary rests on our own reading of the Nahuatl; compare it with Sullivan's translation (Primeros Memoriales, 1997) before relying on it.",
+  "citation": "Primeros Memoriales, Madrid, Real Academia de la Historia, 9/5524, fol. 60r; Temoa, “Primeros versión 1,” section 02, Universidad Nacional Autónoma de México, Instituto de Investigaciones Bibliográficas, https://temoa.iib.unam.mx/primeros-version-1/02 (Internet Archive capture of October 22, 2021).",
+  "source_link": "https://web.archive.org/web/20211022074304/https://temoa.iib.unam.mx/primeros-version-1/02",
+  "source_links": [
+   {
+    "label": "Temoa section 02 (archived)",
+    "url": "https://web.archive.org/web/20211022074304/https://temoa.iib.unam.mx/primeros-version-1/02"
+   },
+   {
+    "label": "Facsimile 1905 (archive.org)",
+    "url": "https://archive.org/details/historiadelascos62saha"
+   }
+  ],
+  "images": [],
+  "related": [
+   "PM-18"
+  ],
+  "page_fields": {
+   "sec": "c3",
+   "ms": "RAH",
+   "fol": "60r",
+   "lam": "131",
+   "nl": "Nahuatl (Temoa transcription)",
+   "nc": "Temoa, section 02, RAH fol. 60r col. b",
+   "tl": "",
+   "tc": ""
+  },
+  "text_german": null
+ }
+]

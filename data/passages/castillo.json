@@ -1,0 +1,2434 @@
+[
+ {
+  "id": "CAS-01",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 1: Origin and names",
+  "book": null,
+  "chapter": "cap. 1",
+  "folio": "Temoa, fol. 2r",
+  "page": "Paso y Troncoso 1908, p. [81]",
+  "locator": "Part I, ch. 1 (Origin and names), cap. 1; Paso y Troncoso 1908, p. [81]",
+  "title": "Chapter title: guided by “Tetzauhteotl Huitzilopochtli”",
+  "tags": [
+   "tetz",
+   "migr"
+  ],
+  "themes": [
+   "Tetzauhteotl & tlacatecolotl",
+   "Migration & Aztlan"
+  ],
+  "episode": [
+   "Migration"
+  ],
+  "text_nahuatl": "Capit Ca nican mitoa inquenin in campa huallaque in axcan motenehua Mexicâ Tenochca ihuan in aquin oquinhualyacantia in huel nelli huei tlacatecolotl motocayotia tetzauhteotl Huitzilopochtli",
+  "text_spanish": "Capítulo I: Cierto aquí se dice cómo, de dónde vinieron los que ahora se llaman mexicanos tenustitecos; y quien los venia guiando haciacá (era) verdaderamente gran hombre-buho (q. d. mágico), que se llamaba el dios agorero (ú espantoso), Uitçilopoxtli.",
+  "summary_en": "Heading of Part I, ch. 1. The guide of the Mexica Tenochca is introduced as a “true great tlacatecolotl” named Tetzauhteotl Huitzilopochtli. Paso translates tlacatecolotl as “hombre-buho (q. d. mágico)” and Tetzauhteotl as “dios agorero (ú espantoso)”.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 1 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 57 (Nahuatl), [81] (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2r, para. 96.",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2r",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2r",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2r"
+   },
+   {
+    "label": "Paso p. 57",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n21/mode/1up"
+   },
+   {
+    "label": "Paso p. [81]",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n45/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-04",
+   "CAS-29"
+  ],
+  "page_fields": {
+   "sec": "I-1",
+   "tf": "2r",
+   "tp": "96",
+   "pn": "57",
+   "spp": "[81]",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capítulo I",
+   "chap": "cap. 1",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    57,
+    81
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  },
+  "edition_note": "The page with the Spanish chapter heading has no printed page number; [81] follows from the sequence (the next page is numbered 82)."
+ },
+ {
+  "id": "CAS-02",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 1: Origin and names",
+  "book": null,
+  "chapter": "cap. 1",
+  "folio": "Temoa, fol. 2r–2v",
+  "page": "Paso y Troncoso 1908, p. 82",
+  "locator": "Part I, ch. 1 (Origin and names), cap. 1; Paso y Troncoso 1908, p. 82",
+  "title": "Why they are called Mecitin",
+  "tags": [
+   "tetz",
+   "migr"
+  ],
+  "themes": [
+   "Tetzauhteotl & tlacatecolotl",
+   "Migration & Aztlan"
+  ],
+  "episode": [
+   "Migration",
+   "The god's name and the name Mexica"
+  ],
+  "text_nahuatl": "za Mexica Mexitin ihuan Mecitin yeica in tlacatelotl in quitocayotia Tetzauhteotl quimilhui ca in yehuatl in Metztli ca ici inic nomotocayotique Mecitin … yeica incampa acachto ohuallaque in oncan quinhualquixti in huei tlacatecolotl in tetzauhteotl ca ompa catca in itocayocan Aztlan Chicomoztoc",
+  "text_spanish": "… no más mexicanos (ó) mexitin (por su dios) y mecicanos, porque aquel mágico que llamaban el dios agorero (Tetçauhtéotl) les dijo que él era la Luna (Metçtli); así es que, también por esto, se llamaron mecicanos … porque de donde primero vinieron y los sacó haciacá el gran mágico, dios agorero; allá de veras era el nombre de lugár Áçtlan Xikomóçtok.",
+  "summary_en": "The names of the migrants: Azteca Chicomoztoca, Colhuaque Chichimeca, Tenochca, Mexica, Mexitin and Mecitin. The name Mecitin comes from Tetzauhteotl, who told them he was the Moon (Metztli). It was this “great tlacatecolotl” who brought them out of Aztlan Chicomoztoc.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 1 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 57–58 (Nahuatl), 82 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2r–2v, para. 98–99.",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2r",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2r",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2r"
+   },
+   {
+    "label": "Temoa fol. 2v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v"
+   },
+   {
+    "label": "Paso p. 57",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n21/mode/1up"
+   },
+   {
+    "label": "Paso p. 58",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n22/mode/1up"
+   },
+   {
+    "label": "Paso p. 82",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n46/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-03",
+   "CAS-12"
+  ],
+  "page_fields": {
+   "sec": "I-1",
+   "tf": "2r–2v",
+   "tp": "98–99",
+   "pn": "57–58",
+   "spp": "82",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capítulo I",
+   "chap": "cap. 1",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    57,
+    58,
+    82
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  },
+  "why_included": "Huitzilopochtli is not named. Included because Tetzauhteotl, the god whose ixiptla he becomes, names the people and leads them out of Aztlan."
+ },
+ {
+  "id": "CAS-03",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 2: The pact in Aztlan",
+  "book": null,
+  "chapter": "cap. 2",
+  "folio": "Temoa, fol. 2v",
+  "page": "Paso y Troncoso 1908, p. 82",
+  "locator": "Part I, ch. 2 (The pact in Aztlan), cap. 2; Paso y Troncoso 1908, p. 82",
+  "title": "Chapter 2 title: Tetzauhteotl leads them out",
+  "tags": [
+   "tetz",
+   "migr"
+  ],
+  "themes": [
+   "Tetzauhteotl & tlacatecolotl",
+   "Migration & Aztlan"
+  ],
+  "episode": [
+   "Aztlan and the departure",
+   "Migration"
+  ],
+  "text_nahuatl": "Capit Ca nican mitoa in quenin oquinhualhuicatia in huei tlacatecolotl in quitocayotia tetzauhteotl inic oquihualquixti in oncan Aztlan Chicomoztoc in Azteca in Mecitin",
+  "text_spanish": "Capit. 2: Cierto aquí se dice como venia trayendo á los astecos mecicanos el gran mágico llamado Tetçauhtéotl (dios agorero) cuando los sacó haciacá de allí, de Áçtlan Xikomóçtok (el país de blancura, lugar de siete cuevas).",
+  "summary_en": "Heading of ch. 2: how the great tlacatecolotl Tetzauhteotl brought the Azteca Mecitin out of Aztlan Chicomoztoc. The chapter that follows is the account of Huitzilopoch and his pact with the god.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 2 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 58 (Nahuatl), 82 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2v, para. 101.",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v"
+   },
+   {
+    "label": "Paso p. 58",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n22/mode/1up"
+   },
+   {
+    "label": "Paso p. 82",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n46/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-04",
+   "CAS-07"
+  ],
+  "page_fields": {
+   "sec": "I-2",
+   "tf": "2v",
+   "tp": "101",
+   "pn": "58",
+   "spp": "82",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capit. 2",
+   "chap": "cap. 2",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    58,
+    82
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  },
+  "why_included": "The heading names only Tetzauhteotl. The chapter it opens is about Huitzilopoch."
+ },
+ {
+  "id": "CAS-04",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 2: The pact in Aztlan",
+  "book": null,
+  "chapter": "cap. 2",
+  "folio": "Temoa, fol. 2v",
+  "page": "Paso y Troncoso 1908, p. 83",
+  "locator": "Part I, ch. 2 (The pact in Aztlan), cap. 2; Paso y Troncoso 1908, p. 83",
+  "title": "Keeper of the god, later his ixiptla",
+  "tags": [
+   "euhem",
+   "tetz"
+  ],
+  "themes": [
+   "Man made god & colonial framing",
+   "Tetzauhteotl & tlacatecolotl"
+  ],
+  "episode": [
+   "Euhemerism and colonial polemic"
+  ],
+  "text_nahuatl": "Auh in inteyacancauh ocatca tiacauh itoca catca Huitzilopochtli huei Tlacatecolopixqui intlayecolticauh in huei Tlacatecolotl tetzauhteotl cenca quitlacanotzaya quimottitiaya in Huitzilopochtli inic zatepan oquimixiptlati in Tlacatecolotl tetzauhteotl inic za itoca omochiuh Huitzilopochtli",
+  "text_spanish": "Pues (bien) su gobernador era hombre valiente; su nombre era Uitçilopoxtli, guardián del gran mágico, su servidor del mismo gran nigromante Tetçauhtéotl (dios agorero): le hablaba muy recatadamente, se le aparecia á Uitçilopoxtli, hasta que después tomó la semejanza del mágico Tetçauhtéotl; de modo que su nombre llegó á ser no más Uitçilopoxtli.",
+  "summary_en": "Their leader was a warrior (tiacauh) named Huitzilopochtli, a great tlacatecolopixqui (keeper of the tlacatecolotl) and servant of Tetzauhteotl. The god spoke to him as to a person and appeared to him. Afterwards the god made him his ixiptla (oquimixiptlati), and so the name Huitzilopochtli stayed with him. Paso translates: “tomó la semejanza”.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 2 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 58–59 (Nahuatl), 83 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2v, para. 102 (second paragraph so numbered).",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v"
+   },
+   {
+    "label": "Paso p. 58",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n22/mode/1up"
+   },
+   {
+    "label": "Paso p. 59",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n23/mode/1up"
+   },
+   {
+    "label": "Paso p. 83",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n47/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-05",
+   "CAS-25",
+   "CAS-29"
+  ],
+  "page_fields": {
+   "sec": "I-2",
+   "tf": "2v",
+   "tp": "102 (second paragraph so numbered)",
+   "pn": "58–59",
+   "spp": "83",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capit. 2",
+   "chap": "cap. 2",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    58,
+    59,
+    83
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  }
+ },
+ {
+  "id": "CAS-05",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 2: The pact in Aztlan",
+  "book": null,
+  "chapter": "cap. 2",
+  "folio": "Temoa, fol. 2v",
+  "page": "Paso y Troncoso 1908, p. 83",
+  "locator": "Part I, ch. 2 (The pact in Aztlan), cap. 2; Paso y Troncoso 1908, p. 83",
+  "title": "Huitzilin, the left-handed warrior",
+  "tags": [
+   "euhem",
+   "tetz"
+  ],
+  "themes": [
+   "Man made god & colonial framing",
+   "Tetzauhteotl & tlacatecolotl"
+  ],
+  "episode": [
+   "The god's name and the name Mexica",
+   "Euhemerism and colonial polemic"
+  ],
+  "text_nahuatl": "Auh ca in yehuatl Huitzilopoch huitzillin itoca auh yecê opochmaye huei tiacauh inic za contlamelauhcatocayotique Huitzilopochtli ixiptla in Tlacatecolotl tetzauhteotl",
+  "text_spanish": "Y de verdad, su nombre del mismo Uitçilopoxtli (era) Uitçitl, y en fin (era) zurdo, gran guerrero; con esto, lo llamaron rectamente, no más, Uitçilopoxtli, su semejanza del nigromante, dios agorero (Tetçauhtéotl).",
+  "summary_en": "Where the name comes from: Huitzilopoch was called huitzilin (hummingbird) and was left-handed (opochmaye), a great warrior. So he was called Huitzilopochtli, ixiptla of the tlacatecolotl Tetzauhteotl.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 2 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 59 (Nahuatl), 83 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2v, para. 102 (first paragraph so numbered).",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v"
+   },
+   {
+    "label": "Paso p. 59",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n23/mode/1up"
+   },
+   {
+    "label": "Paso p. 83",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n47/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-04",
+   "CAS-25"
+  ],
+  "page_fields": {
+   "sec": "I-2",
+   "tf": "2v",
+   "tp": "102 (first paragraph so numbered)",
+   "pn": "59",
+   "spp": "83",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capit. 2",
+   "chap": "cap. 2",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    59,
+    83
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  },
+  "edition_note": "Temoa prints this paragraph before CAS-04 and gives both the number 102. Paso prints it after that passage, in his Nahuatl (p. 59) and in his Spanish (p. 83)."
+ },
+ {
+  "id": "CAS-06",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 2: The pact in Aztlan",
+  "book": null,
+  "chapter": "cap. 2",
+  "folio": "Temoa, fol. 2v",
+  "page": "Paso y Troncoso 1908, p. 83",
+  "locator": "Part I, ch. 2 (The pact in Aztlan), cap. 2; Paso y Troncoso 1908, p. 83",
+  "title": "He weeps and prays for his people",
+  "tags": [
+   "tetz",
+   "migr"
+  ],
+  "themes": [
+   "Tetzauhteotl & tlacatecolotl",
+   "Migration & Aztlan"
+  ],
+  "episode": [
+   "Aztlan and the departure"
+  ],
+  "text_nahuatl": "Auh in yehuatl in itetlayecolticauh in ihueyo in Tlacatecolotl Huizilopoch cenca mochipa ixpan chocaya inic quitlatlauhtiaya in Tlacatecolotl tetzauhteotl in ma quimpalehui ma quimmanahui in imacehualhuan ca nel quimoteotia ca amo no quimmoteotia in inteohuan in Azteca in Chicomoztoca",
+  "text_spanish": "Y el mismo Uitçilópox, su servidor, su viejo (ú allegado) del nigromante, lloraba mucho constantemente delante de él; de modo que rogaba al nigromante Dios agorero (Tetçauhtéotl) que favoreciese, que defendiese á sus vasallos, pues ya que ellos lo adoran por Dios, que no adoren también á sus dioses de los astecos chicomostoques, ciertamente, á todos juntos.",
+  "summary_en": "The Azteca lords oppress the Mecitin and demand fish, water creatures, waterfowl and feathers as tribute. Huitzilopoch, servant of the tlacatecolotl, weeps before him constantly and begs Tetzauhteotl to protect his vassals, who worship him alone, and to lead them to a good land.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 2 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 59 (Nahuatl), 83 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2v, para. 103.",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v"
+   },
+   {
+    "label": "Paso p. 59",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n23/mode/1up"
+   },
+   {
+    "label": "Paso p. 83",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n47/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-07"
+  ],
+  "page_fields": {
+   "sec": "I-2",
+   "tf": "2v",
+   "tp": "103",
+   "pn": "59",
+   "spp": "83",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capit. 2",
+   "chap": "cap. 2",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    59,
+    83
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  }
+ },
+ {
+  "id": "CAS-07",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 2: The pact in Aztlan",
+  "book": null,
+  "chapter": "cap. 2",
+  "folio": "Temoa, fol. 2v",
+  "page": "Paso y Troncoso 1908, pp. 83–84",
+  "locator": "Part I, ch. 2 (The pact in Aztlan), cap. 2; Paso y Troncoso 1908, pp. 83–84",
+  "title": "Tetzauhteotl appears: “Nomacehuale Huitzitlé”",
+  "tags": [
+   "tetz",
+   "pact",
+   "migr"
+  ],
+  "themes": [
+   "Tetzauhteotl & tlacatecolotl",
+   "Pact & commands",
+   "Migration & Aztlan"
+  ],
+  "episode": [
+   "Aztlan and the departure",
+   "Pact and commands of the god"
+  ],
+  "text_nahuatl": "Auh in yehuatl in huei tlacatecolotl tetzauhteotl niman quimottiti inic oquitlacanotz in Huitzilopoch tlacatecolopixquí tlaciuhqui itetlayecolticauh in tlacatecolotl quilhui! Nomacehuale Huitzitlé ca huel nelli ca cenca tinechtlaocoltia cenca ammochintin in annomacehualhuan Atenca Meciti Auh in axcan ca ye onihuia ca ye onitlachiato in canin qualcan yeccan",
+  "text_spanish": "Y el mismo gran mágico, Dios agorero (Tetçauhtéotl) luego se hizo ver, de modo que le habló recatadamente á Uitçilópox, guardián del mágico, astrólogo, su servidor del mágico; le dijo: « Oh mi vasallo, oh Uitçitl; de verdad (es) muy cierto que me causas mucha compasión, y mucha todos vosotros, oh vosotros mis vasallos, mecicanos ribereños: cierto, ya vine; de veras, ya fuí á mirar adonde (hay) sitio bueno, plácido …",
+  "summary_en": "Tetzauhteotl shows himself and speaks to Huitzilopoch, “keeper of the tlacatecolotl, astrologer (tlaciuhqui)”. He has found a good land with a great lake. First Huitzilopoch must vow to carry out every command. If he does, those who reach the new land will rule there.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 2 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 59–60 (Nahuatl), 83–84 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2v, para. 104 (first paragraph so numbered).",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v"
+   },
+   {
+    "label": "Paso p. 59",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n23/mode/1up"
+   },
+   {
+    "label": "Paso p. 60",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n24/mode/1up"
+   },
+   {
+    "label": "Paso p. 83",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n47/mode/1up"
+   },
+   {
+    "label": "Paso p. 84",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n48/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-08",
+   "CAS-09"
+  ],
+  "page_fields": {
+   "sec": "I-2",
+   "tf": "2v",
+   "tp": "104 (first paragraph so numbered)",
+   "pn": "59–60",
+   "spp": "83–84",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capit. 2",
+   "chap": "cap. 2",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    59,
+    60,
+    83,
+    84
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  }
+ },
+ {
+  "id": "CAS-08",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 2: The pact in Aztlan",
+  "book": null,
+  "chapter": "cap. 2",
+  "folio": "Temoa, fol. 2v",
+  "page": "Paso y Troncoso 1908, p. 84",
+  "locator": "Part I, ch. 2 (The pact in Aztlan), cap. 2; Paso y Troncoso 1908, p. 84",
+  "title": "The vow of Huitzilopoch",
+  "tags": [
+   "pact",
+   "sacr"
+  ],
+  "themes": [
+   "Pact & commands",
+   "Sacrifice & offerings"
+  ],
+  "episode": [
+   "Pact and commands of the god"
+  ],
+  "text_nahuatl": "Auh niman oquinanquili in itetlaye colticauh in Huitzilopoch quilhui Notecuiyo Noteouhé Notlacocauhé auh ca tlehuatl ipampa in amo nicchihuaz in amo noyollo copa ic mixpan ninohuenchihuaz … Auh ca zan mocel in timitztlayecoltia in timitzteteotia",
+  "text_spanish": "« Mi Señor, oh Dios mío, oh mi rey: ¿ pues qué cosa con este motivo no haré yo; de qué (cosa) no haré ofrenda con todo mi corazón en presencia tuya? … siempre, cierto, en tu presencia hemos de ofrecer nuestra sangre, y su sangre de todos los animales que poblados en el agua están, y también (de) los que andan volando … Pues, de verdad, no más á ti solo servimos (y) adoramos.",
+  "summary_en": "Huitzilopoch answers “my lord, my god, my ruler”, humbles himself and eats earth before the god, and vows for himself and all his vassals to carry out every command. They already offer the god their own blood and that of water creatures and birds, and serve him alone.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 2 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 60 (Nahuatl), 84 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2v, para. 104–105.",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v"
+   },
+   {
+    "label": "Paso p. 60",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n24/mode/1up"
+   },
+   {
+    "label": "Paso p. 84",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n48/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-07",
+   "CAS-09"
+  ],
+  "page_fields": {
+   "sec": "I-2",
+   "tf": "2v",
+   "tp": "104–105",
+   "pn": "60",
+   "spp": "84",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capit. 2",
+   "chap": "cap. 2",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    60,
+    84
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  }
+ },
+ {
+  "id": "CAS-09",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 2: The pact in Aztlan",
+  "book": null,
+  "chapter": "cap. 2",
+  "folio": "Temoa, fol. 2v",
+  "page": "Paso y Troncoso 1908, pp. 84–85",
+  "locator": "Part I, ch. 2 (The pact in Aztlan), cap. 2; Paso y Troncoso 1908, pp. 84–85",
+  "title": "First command: war, and the hearts of captives",
+  "tags": [
+   "pact",
+   "sacr",
+   "war"
+  ],
+  "themes": [
+   "Pact & commands",
+   "Sacrifice & offerings",
+   "War & rulership"
+  ],
+  "episode": [
+   "Pact and commands of the god",
+   "War, conquest and empire"
+  ],
+  "text_nahuatl": "Auh in iquac iuhqui oquito in in Huitzilopoch niman quinanquili in Tlacatecolotl quilhui ca ye qualli Nomacehualê … Inic centlamantli huel yehuatl ic anquimoyollotitiazque in quauhyotl in Oceloyotl in teoatl tlachinolli mitl chimalli … Auh in amomalhuan in anquimacizque têchcâtl ipan anquimelietequizque itzmâ itecpatica auh inin iyollo ihuicpa anquihuanchihuazque in ollin",
+  "text_spanish": "Y así, cuando esto dijo Uitçilópox, luego le contestó el nigromántico (Tetçauhtéotl); le dijo: « Así (está) bueno, oh mi siervo … La 1.ª cosa con la cual os ireis adornando ó inspirando (será) la cualidad del Tigre, del Águila (q. d. el arrojo, la valentía), el agua divina hirviente (q. d. el ardimiento), la flecha, la rodela … Y á vuestros cautivos que vosotros alcanzaréis, sobre la piedra de sacrificios (téxkatl) les cortareis el pecho con el filo de un pedernal, y su corazón de ellos lo ofreceréis hacia el movimiento (del Sol) …",
+  "summary_en": "Tetzauhteotl accepts the vow and gives his commands. The first: eagle and jaguar valour, teoatl tlachinolli, arrow and shield, and the conquest of every people on the way. Captives are to be cut open with flint on the techcatl and their hearts offered to the Sun (ollin) towards the south, then to Tlaloc and the other gods. Their flesh is to be eaten without salt.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 2 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 60–61 (Nahuatl), 84–85 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2v, para. 106–107.",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v"
+   },
+   {
+    "label": "Paso p. 60",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n24/mode/1up"
+   },
+   {
+    "label": "Paso p. 61",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n25/mode/1up"
+   },
+   {
+    "label": "Paso p. 84",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n48/mode/1up"
+   },
+   {
+    "label": "Paso p. 85",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n49/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-10",
+   "CAS-11",
+   "CAS-16"
+  ],
+  "page_fields": {
+   "sec": "I-2",
+   "tf": "2v",
+   "tp": "106–107",
+   "pn": "60–61",
+   "spp": "84–85",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capit. 2",
+   "chap": "cap. 2",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    60,
+    61,
+    84,
+    85
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  }
+ },
+ {
+  "id": "CAS-10",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 2: The pact in Aztlan",
+  "book": null,
+  "chapter": "cap. 2",
+  "folio": "Temoa, fol. 2v",
+  "page": "Paso y Troncoso 1908, pp. 85–86",
+  "locator": "Part I, ch. 2 (The pact in Aztlan), cap. 2; Paso y Troncoso 1908, pp. 85–86",
+  "title": "Commands two to five: captors, captives, rulers",
+  "tags": [
+   "pact",
+   "sacr",
+   "war"
+  ],
+  "themes": [
+   "Pact & commands",
+   "Sacrifice & offerings",
+   "War & rulership"
+  ],
+  "episode": [
+   "Pact and commands of the god"
+  ],
+  "text_nahuatl": "Auh inic ontlamantli in aquique tiacahuan in oquichtin in tequihuaque in quachiquequê ca yehuatl in inintoca yezquê in tlamanimê inic namechnahuatia … Auh inic etlamantli in aquíque mamaltin yezque quintizaozazque quimihuípotonizque quimpatizque tomahuac mecatl ic quinxillaxilpizque quimaztapilotizque cenca quintlaqualtizque quintomahuazquê … Auh inic macuillamantli huei teticpac quinhuahuanazque in huehuein tiacahuan in mamaltin",
+  "text_spanish": "Y la 2.ª cosa: quienes sean hombres valientes (Tiakáuan), los varones (Okixtin), los guerreros (Tekiuake), los muy esforzados (Kuaxikeke), cierto, (de) estos mismos serán sus nombres los cautivadores, como yo os lo mando. … Y la 3.ª cosa: á quienes sean cautivos los enjalbegarán, les pondrán emplasto de plumas, los confortarán; con cuerda gruesa los atarán por el vientre; les colgarán plumas de garza; harán que coman mucho: los engordarán … Y la 5.ª cosa: rayarán los viejos principales á los cautivos, arriba de una piedra grande.",
+  "summary_en": "Second: brave men who take captives are to be called tlamanime and receive rich mantles and insignia. Third: captives are whitened, feathered, fattened and killed every twenty days at the feasts. Fourth: only proven captors and war captains are to rule. Fifth: the gladiatorial sacrifice on the round stone, against eagle and jaguar warriors.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 2 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 61–62 (Nahuatl), 85–86 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2v, para. 108–110.",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v"
+   },
+   {
+    "label": "Paso p. 61",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n25/mode/1up"
+   },
+   {
+    "label": "Paso p. 62",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n26/mode/1up"
+   },
+   {
+    "label": "Paso p. 85",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n49/mode/1up"
+   },
+   {
+    "label": "Paso p. 86",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n50/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-09",
+   "CAS-11"
+  ],
+  "page_fields": {
+   "sec": "I-2",
+   "tf": "2v",
+   "tp": "108–110",
+   "pn": "61–62",
+   "spp": "85–86",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capit. 2",
+   "chap": "cap. 2",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    61,
+    62,
+    85,
+    86
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  },
+  "why_included": "Huitzilopoch is not named in these paragraphs. They are part of Tetzauhteotl's command speech to him (CAS-09, CAS-11)."
+ },
+ {
+  "id": "CAS-11",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 2: The pact in Aztlan",
+  "book": null,
+  "chapter": "cap. 2",
+  "folio": "Temoa, fol. 2v",
+  "page": "Paso y Troncoso 1908, p. 86",
+  "locator": "Part I, ch. 2 (The pact in Aztlan), cap. 2; Paso y Troncoso 1908, p. 86",
+  "title": "Sixth command: the high temple",
+  "tags": [
+   "pact",
+   "temple",
+   "tetz"
+  ],
+  "themes": [
+   "Pact & commands",
+   "Temple & priests",
+   "Tetzauhteotl & tlacatecolotl"
+  ],
+  "episode": [
+   "Pact and commands of the god"
+  ],
+  "text_nahuatl": "Auh inic chicuacentlamantli huel huecapan imomoztli teocalli temamatlayoticaz in oncanic tlecoaz in tlacpac oncan icaz tlalnepantla in techcatl huei tetl tlaxixintli in oncan quimeltequizque in mamaltin ihuan oc cenca miec in tlacatecolotl ic oquinahuati in Huitzilopoch … cenca mochteizahui temamauhti in tlacatetolonahuatilli in ic oquinahuati in Huitzilopoch in amo moch nican micuiloa iz zan mocotona",
+  "text_spanish": "Y la 6.ª cosa: (que sea) bien alto el adoratorio, el templo: estará levantada una escalera de piedra, por allí se subirá: en lo alto, allí se levantará enmedio del terreno la piedra de sacrificios, gran piedra labrada lisa; les cortarán allí el pecho á los cautivos. — Y también, con este motivo, le ordenó el mágico á Uitçilópox otras muchas cosas, para que las anduvieran poniendo por obra todas, para que las anduvieran haciendo: el precepto del mágico fué todo muy espantoso, (y) horrible cuanto le mandó á Uitçilópox, que no todo se escribe aquí: no más se abrevia.",
+  "summary_en": "Sixth: a very high temple with a stone stair and the sacrificial stone on top. The narrator adds that the tlacatecolotl gave Huitzilopoch many more commands, all “frightening”, and that he leaves them out.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 2 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 62–63 (Nahuatl), 86 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2v, para. 111.",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v"
+   },
+   {
+    "label": "Paso p. 62",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n26/mode/1up"
+   },
+   {
+    "label": "Paso p. 63",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n27/mode/1up"
+   },
+   {
+    "label": "Paso p. 86",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n50/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-10",
+   "CAS-14"
+  ],
+  "page_fields": {
+   "sec": "I-2",
+   "tf": "2v",
+   "tp": "111",
+   "pn": "62–63",
+   "spp": "86",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capit. 2",
+   "chap": "cap. 2",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    62,
+    63,
+    86
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  },
+  "edition_note": "Temoa reads “tlacatetolonahuatilli” here, as printed."
+ },
+ {
+  "id": "CAS-12",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 2: The pact in Aztlan",
+  "book": null,
+  "chapter": "cap. 2",
+  "folio": "Temoa, fol. 2v",
+  "page": "Paso y Troncoso 1908, p. 86",
+  "locator": "Part I, ch. 2 (The pact in Aztlan), cap. 2; Paso y Troncoso 1908, p. 86",
+  "title": "Crossing the parted water from Aztlan",
+  "tags": [
+   "migr",
+   "tetz"
+  ],
+  "themes": [
+   "Migration & Aztlan",
+   "Tetzauhteotl & tlacatecolotl"
+  ],
+  "episode": [
+   "Aztlan and the departure",
+   "Migration"
+  ],
+  "text_nahuatl": "Auh zan oc yehuatl tiquitozque inic oquinhualyacantia in tlacatelotl iniquac oncan oquinhualquixti in Aztlan Atezcapan … ca quitoa huel cenxiquipilli ihuan macuiltzontli in ye mochin toquichtin cihuâ telpopochtin in oncan ohualpanoque in ilhuicaatl ixeliuhyan",
+  "text_spanish": "Así pues no más diremos aun (que) cuando el mágico los vino guiando haciacá; cuando de allí haciacá los sacó á los mecicanos, de allí (de) Áçtlan en la laguna; de verdad, cuando de allí salieron haciacá, cierto dicen (que) bien (eran) ya 8000 + 5 × 400 = 2000 (10.000) todos los varones, mujeres (y) mozos que (de) allí pasaran acá (por) la separación, la división del mar …",
+  "summary_en": "The tlacatecolotl leads the Mecitin out of Aztlan. 8,000 + 2,000 people cross where the water divides, on dry ground, and spend two years on the shore making weapons: shields, clubs, insignia and darts thrown with the spear-thrower.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 2 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 63 (Nahuatl), 86 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2v, para. 111.",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v"
+   },
+   {
+    "label": "Paso p. 63",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n27/mode/1up"
+   },
+   {
+    "label": "Paso p. 86",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n50/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-02",
+   "CAS-13"
+  ],
+  "page_fields": {
+   "sec": "I-2",
+   "tf": "2v",
+   "tp": "111",
+   "pn": "63",
+   "spp": "86",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capit. 2",
+   "chap": "cap. 2",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    63,
+    86
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  },
+  "why_included": "Huitzilopoch is named earlier in the same paragraph (CAS-11), not in this part of it."
+ },
+ {
+  "id": "CAS-13",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 3: Migration and conquests",
+  "book": null,
+  "chapter": "cap. 3",
+  "folio": "Temoa, fol. 2v",
+  "page": "Paso y Troncoso 1908, pp. 86–87",
+  "locator": "Part I, ch. 3 (Migration and conquests), cap. 3; Paso y Troncoso 1908, pp. 86–87",
+  "title": "He leads the march; hearts for the Sun",
+  "tags": [
+   "migr",
+   "sacr",
+   "war"
+  ],
+  "themes": [
+   "Migration & Aztlan",
+   "Sacrifice & offerings",
+   "War & rulership"
+  ],
+  "episode": [
+   "Migration",
+   "War, conquest and empire"
+  ],
+  "text_nahuatl": "Capit Canican mitoa in quenin mieccan ohualtepeuhtiaque in Mecitin ihuan in quenin mieccan omotlalicâ … Auh niman hualolinque quinyacantihuiz in intlatocauh in Huizilopoch in itetlayecolticauh in huei tlacatecolotl … in Mecitin inic oncan quipehualtizque in mamaltin quimeltequizque quinquixtilizque in inyollo inic ixpan tlahuenchiuazque in tonatíuh olin ihuan in ixquichtin tlatlatecolô",
+  "text_spanish": "Capit. 3: Aquí se dice cómo por muchos lugares vinieron conquistando los mecicanos, y cómo en muchos lugares se habian establecido. … Y luego se movieron haciacá, los vino guiando su señor de ellos Uitçilópox, siervo del gran mágico Dios agorero (Tetçauhteotl); los vino consolando, les vino diciendo lo que harán … á los cautivos les cortarán el pecho, les sacarán los corazones para que se haga ofrenda en presencia del movimiento del Sol, y á todos los nigrománticos (q. d. falsos dioses) con su sangre los rocíen …",
+  "summary_en": "Heading of ch. 3: how the Mecitin conquered and settled in many places. Huitzilopoch, servant of Tetzauhteotl, leads them. Where they settle they begin to sacrifice captives and offer their hearts to the Sun and their blood to all the tlatlacatecolo (Paso: “nigrománticos (q. d. falsos dioses)”).",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 3 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 63 (Nahuatl), 86–87 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2v, para. 113–114.",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v"
+   },
+   {
+    "label": "Paso p. 63",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n27/mode/1up"
+   },
+   {
+    "label": "Paso p. 86",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n50/mode/1up"
+   },
+   {
+    "label": "Paso p. 87",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n51/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-14",
+   "CAS-16"
+  ],
+  "page_fields": {
+   "sec": "I-3",
+   "tf": "2v",
+   "tp": "113–114",
+   "pn": "63",
+   "spp": "86–87",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capit. 3",
+   "chap": "cap. 3",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    63,
+    86,
+    87
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  }
+ },
+ {
+  "id": "CAS-14",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 3: Migration and conquests",
+  "book": null,
+  "chapter": "cap. 3",
+  "folio": "Temoa, fol. 2v",
+  "page": "Paso y Troncoso 1908, p. 87",
+  "locator": "Part I, ch. 3 (Migration and conquests), cap. 3; Paso y Troncoso 1908, p. 87",
+  "title": "The god as eagle: “build my temple there”",
+  "tags": [
+   "migr",
+   "temple",
+   "tetz"
+  ],
+  "themes": [
+   "Migration & Aztlan",
+   "Temple & priests",
+   "Tetzauhteotl & tlacatecolotl"
+  ],
+  "episode": [
+   "Migration"
+  ],
+  "text_nahuatl": "acachto conilhuia in itetlayecolticauh in Huitzilopoch inic quincaquiltia in ixquichtin in imacehualhuan … niman oncan mochi tlacatl quinmamaca in inteyacancauh in intlatocauh Huitzilopochtli … yeica ca quinyacantihuitz in tlacatecolotl quauhtli quimonahualtitihuitz impan patlantihuitz quinyacana … inic niman oncan xicchihuacan in nomomoz in nocal in nozacapepech in canin one huaticatca",
+  "text_spanish": "… primero lo dice á su siervo Uitçilópox para que se los notifique á todos sus vasallos … luego allí, á toda la gente, se los reparte su guiador de ellos, su señor Uitçilopoxtli; … en águila, por encanto, se viene transformando, sobre ellos viene volando: los guía; … de modo que luego allí haced mi adoratorio, mi casa, mí cama de hierba, donde yo estuve levantado para volar …",
+  "summary_en": "On the march the god tells Huitzilopoch in advance where they will stop. Food (maize, tamales, chile, salt, squash) appears at the god's altar and Huitzilopochtli shares it out. The god goes ahead of them turned into an eagle (quauhtli quimonahualtitihuitz) and orders: where I alight, build my momoztli, my house and my grass seat.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 3 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 63–64 (Nahuatl), 87 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2v, para. 115.",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v"
+   },
+   {
+    "label": "Paso p. 63",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n27/mode/1up"
+   },
+   {
+    "label": "Paso p. 64",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n28/mode/1up"
+   },
+   {
+    "label": "Paso p. 87",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n51/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-11",
+   "CAS-13",
+   "CAS-15"
+  ],
+  "page_fields": {
+   "sec": "I-3",
+   "tf": "2v",
+   "tp": "115",
+   "pn": "63–64",
+   "spp": "87",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capit. 3",
+   "chap": "cap. 3",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    63,
+    64,
+    87
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  }
+ },
+ {
+  "id": "CAS-15",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 3: Migration and conquests",
+  "book": null,
+  "chapter": "cap. 3",
+  "folio": "Temoa, fol. 2v",
+  "page": "Paso y Troncoso 1908, p. 87",
+  "locator": "Part I, ch. 3 (Migration and conquests), cap. 3; Paso y Troncoso 1908, p. 87",
+  "title": "The round stone beside the cathedral",
+  "tags": [
+   "temple",
+   "war"
+  ],
+  "themes": [
+   "Temple & priests",
+   "War & rulership"
+  ],
+  "episode": [],
+  "text_nahuatl": "Auh ca yeehuatl in itech icuiliuhticâ in temalacatl yahualtic tlahuahuanaliztetl in oncan mani in inahuac in Iglesia mayor Mexico … Auh ca in yehuatl in acachto icac in icpac in itzontitech catica ca yehuatl in nezca in Mecitin",
+  "text_spanish": "Pues de verdad ellos están figurados (ó inscritos) en la muela (ó) piedra redonda la piedra de la rayadura que allí está colocada, junto á la Iglesia mayor de México. — Y en ella, primeramente de verdad está en pié arriba, se digna estar en su parte alta en pié, cierto, el protector mismo de los mecicanos.",
+  "summary_en": "The places they conquered are carved on the round gladiatorial stone (temalacatl) that lies beside the cathedral of Mexico. On top stands the figure the Nahuatl calls “in nezca in Mecitin” (Paso: “el protector mismo de los mecicanos”), above a defeated townsman. Nobody can read the place names any more, because the elders who knew them have died.",
+  "named_or_inferred": "inferred",
+  "check_note": "The text does not say who the figure on the stone is. Do not cite it as a depiction of Huitzilopochtli without further evidence.",
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 3 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 64 (Nahuatl), 87 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2v, para. 115–116.",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v"
+   },
+   {
+    "label": "Paso p. 64",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n28/mode/1up"
+   },
+   {
+    "label": "Paso p. 87",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n51/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-14"
+  ],
+  "page_fields": {
+   "sec": "I-3",
+   "tf": "2v",
+   "tp": "115–116",
+   "pn": "64",
+   "spp": "87",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capit. 3",
+   "chap": "cap. 3",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    64,
+    87
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  },
+  "why_included": "Huitzilopochtli is not named. The passage is included for the figure standing on top, which the text does not identify."
+ },
+ {
+  "id": "CAS-16",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 3: Migration and conquests",
+  "book": null,
+  "chapter": "cap. 3",
+  "folio": "Temoa, fol. 2v",
+  "page": "Paso y Troncoso 1908, pp. 87–88",
+  "locator": "Part I, ch. 3 (Migration and conquests), cap. 3; Paso y Troncoso 1908, pp. 87–88",
+  "title": "He carried out every command: sacrifice and cannibalism",
+  "tags": [
+   "sacr",
+   "tetz",
+   "war"
+  ],
+  "themes": [
+   "Sacrifice & offerings",
+   "Tetzauhteotl & tlacatecolotl",
+   "War & rulership"
+  ],
+  "episode": [],
+  "text_nahuatl": "Auh ca otihualitotiquizque in ixquitlamantli inic oquinahuati in tlacatecolotl in itetlayecolticauh Huitzilopoch ca in ixquich cahuitl in onenca ihuan in quezquican ohualtepeuhtia ca izquican moch oquineltili in itlanahuatil in tlacatecolotl in inyollo in imezzo in mamaltin ixpan quihuenchiuhtihuitza ihuan quiquatihuitze in innacayo in mamaltin inic yehuantin oquiteittitique in Mecitin inic tlacanacaquani itencopa in huei tlacatelotl",
+  "text_spanish": "Así es que acá hemos dicho con premura todas las cosas como las mandó el númen (ó mágico) á su siervo Uitçilópox, que, todo el tiempo que habia morado y por cuantas partes vino conquistando por acá, cierto, cumplió en todas todo el mandato del numen: los corazones y sangre de los cautivos en su presencia vino ofreciéndolos, y vinieron comiendo la carne de los cautivos, de modo que á los mismos mecicanos enseñó el gran mágico para que (fueran) comedores de carne humana por su mandato verbal.",
+  "summary_en": "Wherever he conquered, Huitzilopoch carried out every command of the tlacatecolotl: the hearts and blood of captives were offered and their flesh eaten. Castillo contrasts this with the peoples who came earlier, who offered only animal blood and beheaded quail, and knew neither war nor boundaries.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 3 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 64–65 (Nahuatl), 87–88 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2v, para. 117 (second paragraph so numbered).",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v"
+   },
+   {
+    "label": "Paso p. 64",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n28/mode/1up"
+   },
+   {
+    "label": "Paso p. 65",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n29/mode/1up"
+   },
+   {
+    "label": "Paso p. 87",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n51/mode/1up"
+   },
+   {
+    "label": "Paso p. 88",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n52/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-09",
+   "CAS-17"
+  ],
+  "page_fields": {
+   "sec": "I-3",
+   "tf": "2v",
+   "tp": "117 (second paragraph so numbered)",
+   "pn": "64–65",
+   "spp": "87–88",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capit. 3",
+   "chap": "cap. 3",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    64,
+    65,
+    87,
+    88
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  }
+ },
+ {
+  "id": "CAS-17",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 3: Migration and conquests",
+  "book": null,
+  "chapter": "cap. 3",
+  "folio": "Temoa, fol. 2v",
+  "page": "Paso y Troncoso 1908, p. 88",
+  "locator": "Part I, ch. 3 (Migration and conquests), cap. 3; Paso y Troncoso 1908, p. 88",
+  "title": "The tlacatecolotl taught them all evil",
+  "tags": [
+   "euhem",
+   "tetz",
+   "sacr"
+  ],
+  "themes": [
+   "Man made god & colonial framing",
+   "Tetzauhteotl & tlacatecolotl",
+   "Sacrifice & offerings"
+  ],
+  "episode": [],
+  "text_nahuatl": "Auh ca yehuatl in intlacatecolouh in Mecitin oquiteittiti in ixquich amoqualli amo yectli inic yehuatl oquiteittiti in neyaotlaliztli in necalilixtli in tlacamictiliztli in tlacanacaqualiztli",
+  "text_spanish": "Así es que su numen (ó mágico) de los mecicanos les fué mostrando todo lo perverso, todo lo malo; de modo que se fué dando á conocer en el asiento de la guerra, en la pelea, en las muertes de hombres, en las comidas de carne humana …",
+  "summary_en": "The narrator's verdict: “their tlacatecolotl” taught the Mecitin everything evil, namely war, battle, killing people and eating human flesh. The peoples who had come first did not know these things, and many of them were destroyed.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 3 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 65 (Nahuatl), 88 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2v, para. 117 (first paragraph so numbered).",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v"
+   },
+   {
+    "label": "Paso p. 65",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n29/mode/1up"
+   },
+   {
+    "label": "Paso p. 88",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n52/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-16"
+  ],
+  "page_fields": {
+   "sec": "I-3",
+   "tf": "2v",
+   "tp": "117 (first paragraph so numbered)",
+   "pn": "65",
+   "spp": "88",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capit. 3",
+   "chap": "cap. 3",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    65,
+    88
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  },
+  "why_included": "The subject is the Mecitin's tlacatecolotl (Tetzauhteotl). Huitzilopochtli is not named.",
+  "edition_note": "Temoa prints this paragraph before CAS-16 and gives both the number 117. Paso places it after, in his Nahuatl (p. 65) and in his Spanish (p. 88)."
+ },
+ {
+  "id": "CAS-18",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 4: Death speech at Colhuacan",
+  "book": null,
+  "chapter": "cap. 4",
+  "folio": "Temoa, fol. 2v",
+  "page": "Paso y Troncoso 1908, p. 88",
+  "locator": "Part I, ch. 4 (Death speech at Colhuacan), cap. 4; Paso y Troncoso 1908, p. 88",
+  "title": "His death at 160, at Colhuacan",
+  "tags": [
+   "euhem",
+   "migr",
+   "cal"
+  ],
+  "themes": [
+   "Man made god & colonial framing",
+   "Migration & Aztlan",
+   "Calendar & stars"
+  ],
+  "episode": [
+   "Migration",
+   "Death of the leader Huitzilopochtli; bones and bundle",
+   "Euhemerism and colonial polemic"
+  ],
+  "text_nahuatl": "Capit Ca nican mitoa inquenin omic in intlatocauh in Mecítín in Huitzilopoch ihuan in tlein ye oquinahuati in Mecitin in imiquiztempan … ca ye chicuepohualtia ye huel ohuehuetic in Huitzilopoch aocmo huel molinia huel cenca ohuehuetic za oquihualnapalotihuitzâ in imacehualhuan oncan oipan mochiuh in xihuitl molpia",
+  "text_spanish": "Capit. 4: Cierto aquí se dice cómo murió su señor de los mecicanos, Uitçilópox, y lo que les ordenó á los mecicanos al tiempo ya de su muerte. … contaba 8 × 20 = 160 (años), habia envejecido mucho Uitçilópox, ya no se mueve bien; envejeció muy mucho: no más venian cargándolo haciacá sus vasallos; allí oportunamente cayó el año que se ata cuando ya se completó (el ciclo): 2 × 20 = 40 + 10 + 2 = (52) años …",
+  "summary_en": "Heading of ch. 4: how Huitzilopoch, ruler of the Mecitin, died and what he ordered at his death. He was 160 years old and had to be carried by his vassals. The binding of the years fell 52 years after they left Aztlan, when they reached Colhuacan in the Chichimec land.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 4 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 65–66 (Nahuatl), 88 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2v, para. 120.",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v"
+   },
+   {
+    "label": "Paso p. 65",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n29/mode/1up"
+   },
+   {
+    "label": "Paso p. 66",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n30/mode/1up"
+   },
+   {
+    "label": "Paso p. 88",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n52/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-19",
+   "CAS-23"
+  ],
+  "page_fields": {
+   "sec": "I-4",
+   "tf": "2v",
+   "tp": "120",
+   "pn": "65–66",
+   "spp": "88",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capit. 4",
+   "chap": "cap. 4",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    65,
+    66,
+    88
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  }
+ },
+ {
+  "id": "CAS-19",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 4: Death speech at Colhuacan",
+  "book": null,
+  "chapter": "cap. 4",
+  "folio": "Temoa, fol. 2v",
+  "page": "Paso y Troncoso 1908, pp. 88–89",
+  "locator": "Part I, ch. 4 (Death speech at Colhuacan), cap. 4; Paso y Troncoso 1908, pp. 88–89",
+  "title": "Deathbed speech from the top of the temple",
+  "tags": [
+   "temple",
+   "sacr",
+   "tetz"
+  ],
+  "themes": [
+   "Temple & priests",
+   "Sacrifice & offerings",
+   "Tetzauhteotl & tlacatecolotl"
+  ],
+  "episode": [
+   "Death of the leader Huitzilopochtli; bones and bundle"
+  ],
+  "text_nahuatl": "auh in yehuatl in Huitzilopoch momozticpac teocalticpac omotlali auh oncan oquinnotz in ixquichtin imacehualhuan oquin ilhui Notlazopilhuane in nican amonoquê ma huel xicmoyollotican inquexquich ihuan in quezquitlamantli namechilhuiz namechcaquiltiz in itlatolintoteouh in tetzauhteotl in yaotequihua in tepehuani in yollotli in eztli itlaqual nitonal inemac",
+  "text_spanish": "… así pues, el mismo Uitçilópox se puso en lo alto del adoratorio, en lo alto del templo, y de allí les habló á todos sus vasallos; les dijo: « Oh amados hijos mios que aquí estais asentados, abrid bien vuestros corazones á tantas y á cuantas cosas os diré, os notificaré; á su palabra de nuestro Dios, (Tetçauhtéotl) el Dios agorero, (Yaotekiua) el que tiene trabajo en guerras, el conquistador (Tepeuani); que el corazón y la sangre son su comida, su ración, su regalo …",
+  "summary_en": "Huitzilopoch gathers the fire priests, elders and warriors and his kin (two nephews and two grandnieces), sits on top of the temple and passes on the word of Tetzauhteotl, “the warrior, the conqueror”, whose food is heart and blood. Offerings are also to go to the Sun, addressed as icelteotl, Tloque Nahuaque, Ipalnemoa.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 4 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 66 (Nahuatl), 88–89 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2v, para. 122.",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v"
+   },
+   {
+    "label": "Paso p. 66",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n30/mode/1up"
+   },
+   {
+    "label": "Paso p. 88",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n52/mode/1up"
+   },
+   {
+    "label": "Paso p. 89",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n53/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-18",
+   "CAS-20"
+  ],
+  "page_fields": {
+   "sec": "I-4",
+   "tf": "2v",
+   "tp": "122",
+   "pn": "66",
+   "spp": "88–89",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capit. 4",
+   "chap": "cap. 4",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    66,
+    88,
+    89
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  }
+ },
+ {
+  "id": "CAS-20",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 4: Death speech at Colhuacan",
+  "book": null,
+  "chapter": "cap. 4",
+  "folio": "Temoa, fol. 2v",
+  "page": "Paso y Troncoso 1908, p. 89",
+  "locator": "Part I, ch. 4 (Death speech at Colhuacan), cap. 4; Paso y Troncoso 1908, p. 89",
+  "title": "Tezcatlipoca, god of rulership",
+  "tags": [
+   "gods",
+   "war"
+  ],
+  "themes": [
+   "Other gods",
+   "War & rulership"
+  ],
+  "episode": [],
+  "text_nahuatl": "Auh ihuan in tlatocateotl in Tezcatlipoca in impan icac in iteyacancauh in tlatocayotl in pillotl in teucyotl in petlatl in icpalli … Auh ca yehuatl in in ompa tlapiatiuh in campa techhuicatiuh in toteouh in tetzauhteotl",
+  "text_spanish": "Y también al Dios soberano, á Teçkátlipoka, que sobre ellos está en pie, su gobernador del imperio, de la nobleza, del señorío, de la estera y asiento (q. d. del poder y autoridad). … Y de verdad, adonde nos irá á llevar nuestro dios, el dios agorero (Tetçauhtéotl), allá irá á vigilar éste mismo (Teçkátlipoka), que allí anteriormente fué á ver bien adonde, en medio del mar (estaba) el canal de la Luna.",
+  "summary_en": "In the same speech Huitzilopoch names Tezcatlipoca, the young warrior (telpochtli yaotl), as tlatocateotl: lord of rulership, nobility, “mat and seat”, and source of wisdom. He will keep watch over the place Tetzauhteotl leads them to, in the middle of the lake, Metztli iapan.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 4 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 66 (Nahuatl), 89 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2v, para. 123.",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v"
+   },
+   {
+    "label": "Paso p. 66",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n30/mode/1up"
+   },
+   {
+    "label": "Paso p. 89",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n53/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-19",
+   "CAS-21"
+  ],
+  "page_fields": {
+   "sec": "I-4",
+   "tf": "2v",
+   "tp": "123",
+   "pn": "66",
+   "spp": "89",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capit. 4",
+   "chap": "cap. 4",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    66,
+    89
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  },
+  "why_included": "Part of Huitzilopoch's deathbed speech (he is named as the speaker in CAS-19)."
+ },
+ {
+  "id": "CAS-21",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 4: Death speech at Colhuacan",
+  "book": null,
+  "chapter": "cap. 4",
+  "folio": "Temoa, fol. 2v",
+  "page": "Paso y Troncoso 1908, pp. 89–90",
+  "locator": "Part I, ch. 4 (Death speech at Colhuacan), cap. 4; Paso y Troncoso 1908, pp. 89–90",
+  "title": "Shield and arrow; the promised land far off",
+  "tags": [
+   "tetz",
+   "war",
+   "migr"
+  ],
+  "themes": [
+   "Tetzauhteotl & tlacatecolotl",
+   "War & rulership",
+   "Migration & Aztlan"
+  ],
+  "episode": [],
+  "text_nahuatl": "Auh ca yehuatl in toteouh in totlatocauh in tetzauhteotl in teoatl tlachinolli quimanatiuh in chimaltica in mitica ic quinyacanaz in imacehualhuan inic tepehuazque … ca iuh quitoa ca iuh quitenehua in toteuh in tetzauhteotl ca oc huecauhtica in acitihui in aquique amocotoncahuan amohuampohuan",
+  "text_spanish": "Así es que el mismo Dios nuestro, nuestro señor el Dios agorero (Tetçauhtéotl) vino á asentar el mar hirviente (q. d. la batalla) con escudo y flecha, por esto gobernará á sus vasallos … cierto así lo dice, cierto así lo expresa nuestro dios, el dios agorero (Tetçauhteotl), que hasta (después) de mucho tiempo irán á llegar vuestros parientes, vuestros allegados.",
+  "summary_en": "Tetzauhteotl will set up teoatl tlachinolli with shield and arrow and lead his vassals to conquest, in the service of Tlaloc and all the gods. Only distant descendants will reach the land in the middle of the water: Metztli iapan, Xochitlalpan, Tonacatlalpan. For now they are in Colhuacan, 52 years after Aztlan.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 4 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 66–67 (Nahuatl), 89–90 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2v, para. 124–125.",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v"
+   },
+   {
+    "label": "Paso p. 66",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n30/mode/1up"
+   },
+   {
+    "label": "Paso p. 67",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n31/mode/1up"
+   },
+   {
+    "label": "Paso p. 89",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n53/mode/1up"
+   },
+   {
+    "label": "Paso p. 90",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n54/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-20",
+   "CAS-22"
+  ],
+  "page_fields": {
+   "sec": "I-4",
+   "tf": "2v",
+   "tp": "124–125",
+   "pn": "66–67",
+   "spp": "89–90",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capit. 4",
+   "chap": "cap. 4",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    66,
+    67,
+    89,
+    90
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  },
+  "why_included": "Part of Huitzilopoch's deathbed speech (CAS-19)."
+ },
+ {
+  "id": "CAS-22",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 4: Death speech at Colhuacan",
+  "book": null,
+  "chapter": "cap. 4",
+  "folio": "Temoa, fol. 2v",
+  "page": "Paso y Troncoso 1908, p. 90",
+  "locator": "Part I, ch. 4 (Death speech at Colhuacan), cap. 4; Paso y Troncoso 1908, p. 90",
+  "title": "The unknown one God; consolation",
+  "tags": [
+   "euhem",
+   "tetz"
+  ],
+  "themes": [
+   "Man made god & colonial framing",
+   "Tetzauhteotl & tlacatecolotl"
+  ],
+  "episode": [],
+  "text_nahuatl": "ca ayamo aci in itlapohualpan in aquin icel teotl in ilhuicaz onoc in amo iximachoni in amo macho in tlein itoca ihuan aic ittoni Auh ca ye ehuatl in oquinahuatilmacac in axcan toteouh in tetzauhteotl inic ompa techhuicaz",
+  "text_spanish": "… que aun no llega su cuenta de quien (es) Dios único, que en el cielo está de asiento, que no es conocido, que no se sabe cual (es) su nombre, y que nunca (es) visible. — Así es que ya él dió orden al que ahora (es) nuestro dios Tetçauhteotl para que allá nos lleve …",
+  "summary_en": "Huitzilopoch tells them not to lose heart: the long road still lies ahead, and the time of “the one God who is in heaven, who is not known, whose name is not known and who is never seen” has not yet come. That God has charged “our present god” Tetzauhteotl to lead them.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 4 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 67–68 (Nahuatl), 90 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2v, para. 126.",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v"
+   },
+   {
+    "label": "Paso p. 67",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n31/mode/1up"
+   },
+   {
+    "label": "Paso p. 68",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n32/mode/1up"
+   },
+   {
+    "label": "Paso p. 90",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n54/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-21",
+   "CAS-23"
+  ],
+  "page_fields": {
+   "sec": "I-4",
+   "tf": "2v",
+   "tp": "126",
+   "pn": "67–68",
+   "spp": "90",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capit. 4",
+   "chap": "cap. 4",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    67,
+    68,
+    90
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  },
+  "why_included": "Part of Huitzilopoch's deathbed speech (CAS-19)."
+ },
+ {
+  "id": "CAS-23",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 5: Farewell, bones and bundle",
+  "book": null,
+  "chapter": "cap. 5",
+  "folio": "Temoa, fol. 2v",
+  "page": "Paso y Troncoso 1908, p. 90",
+  "locator": "Part I, ch. 5 (Farewell, bones and bundle), cap. 5; Paso y Troncoso 1908, p. 90",
+  "title": "Chapter 5: his farewell at 160",
+  "tags": [
+   "euhem"
+  ],
+  "themes": [
+   "Man made god & colonial framing"
+  ],
+  "episode": [
+   "Death of the leader Huitzilopochtli; bones and bundle",
+   "Euhemerism and colonial polemic"
+  ],
+  "text_nahuatl": "Capit Nican mitoa in quenin oquincennahuati in Imacehualhuan in itlatocauh in Inteyacancauh in Huitzilopoch in oquincaquilti in quexquich ic oquinnahuatí in Tlacatecolotl Tetzauhteotl … auh ca in yehuatl in Huitzilopoch ca cenca ye omacic inic ohuehuetic ye onchicuepohualxiuhti aocmo huelli ye ihiyocauhtiuh ic imiquiztempan oquim ilhui in imacehualhuan",
+  "text_spanish": "Capit. 5: Aquí se dice como se despidió para siempre de sus vasallos, su señor, su gobernador Uitçilópox cuando les notificó todo cuanto les ordenó el mágico, Dios agorero (Tetçauhteotl). … así es que el mismo Uitçilópox, cierto, mucha (edad) alcanzó ya, de modo que envejeció; de modo que llegó á los 8 × 20 = 160 (años); ya no puede (moverse), ya va desfalleciendo; por eso al tiempo de su muerte les dijo á sus vasallos …",
+  "summary_en": "Heading of ch. 5: how Huitzilopoch, ruler and guide of the Mecitin, took leave of his vassals and told them everything the tlacatecolotl Tetzauhteotl had commanded. He speaks at Huei Colhuacan, aged 160 and failing.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 5 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 68 (Nahuatl), 90 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2v, para. 128–129.",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v"
+   },
+   {
+    "label": "Paso p. 68",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n32/mode/1up"
+   },
+   {
+    "label": "Paso p. 90",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n54/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-18",
+   "CAS-24"
+  ],
+  "page_fields": {
+   "sec": "I-5",
+   "tf": "2v",
+   "tp": "128–129",
+   "pn": "68",
+   "spp": "90",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capit. 5",
+   "chap": "cap. 5",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    68,
+    90
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  }
+ },
+ {
+  "id": "CAS-24",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 5: Farewell, bones and bundle",
+  "book": null,
+  "chapter": "cap. 5",
+  "folio": "Temoa, fol. 2v",
+  "page": "Paso y Troncoso 1908, p. 91",
+  "locator": "Part I, ch. 5 (Farewell, bones and bundle), cap. 5; Paso y Troncoso 1908, p. 91",
+  "title": "Carried on an eagle to the assembly of the gods",
+  "tags": [
+   "euhem",
+   "gods"
+  ],
+  "themes": [
+   "Man made god & colonial framing",
+   "Other gods"
+  ],
+  "episode": [
+   "Euhemerism and colonial polemic"
+  ],
+  "text_nahuatl": "ca zan niquintlaocoltia in teteô in totecuiyohuan in mache huel yehuatl in toteouh in totecuiyo in toteyacancauh in totlatocauh o mochtin mocennonotzque in ixquichtin nepapan teteô inic nechhuicazquê inic ompa intlan niyetiuh in canin itocayocan ximohuayan … Auh zan onechpatlanaltiquê quauhtli ipan niquiztiuh auh in iquac ompa onechaxiltique ca moch oncan cenquiztoquê in teteô totecuiyohuan huel temamauhtiquê huel teizahuique",
+  "text_spanish": "… ciertamente, no más muevo á compasión á los dioses, á nuestros principales (y) sobre todo al mismo Dios nuestro, á nuestro principal, á nuestro gobernador, á nuestro señor: todos juntamente se consultaron, todos los diversos dioses, de modo que me llevarán para que allá junto á ellos vaya á estar, donde (está) el lugar cuyo nombre (es) Ximouáyan … — Así pues, no más me hicieron volar, sobre un águila voy á ver, y cuando allá me hicieron llegar (ó me acompañaron), ciertamente allí estuvieron saliendo juntos los dioses todos, nuestros principales; bien temerosos, bien espantosos …",
+  "summary_en": "His farewell: the gods have agreed to take him to Ximoayan, the place of the dead. The night before last they carried him on an eagle to the mountain of Huei Colhua, where all the gods appeared in terrifying forms: great beasts, tzitzimime, jaguars, serpents and bat-like beings.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 5 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 68–69 (Nahuatl), 91 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2v, para. 130.",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v"
+   },
+   {
+    "label": "Paso p. 68",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n32/mode/1up"
+   },
+   {
+    "label": "Paso p. 69",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n33/mode/1up"
+   },
+   {
+    "label": "Paso p. 91",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n55/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-23",
+   "CAS-25"
+  ],
+  "page_fields": {
+   "sec": "I-5",
+   "tf": "2v",
+   "tp": "130",
+   "pn": "68–69",
+   "spp": "91",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capit. 5",
+   "chap": "cap. 5",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    68,
+    69,
+    91
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  },
+  "why_included": "Huitzilopoch speaks in the first person; he is named as the speaker in CAS-23 and is addressed by name in CAS-25."
+ },
+ {
+  "id": "CAS-25",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 5: Farewell, bones and bundle",
+  "book": null,
+  "chapter": "cap. 5",
+  "folio": "Temoa, fol. 2v",
+  "page": "Paso y Troncoso 1908, p. 91",
+  "locator": "Part I, ch. 5 (Farewell, bones and bundle), cap. 5; Paso y Troncoso 1908, p. 91",
+  "title": "“This is your name: you are Huitzilopochtli”",
+  "tags": [
+   "euhem",
+   "sacr"
+  ],
+  "themes": [
+   "Man made god & colonial framing",
+   "Sacrifice & offerings"
+  ],
+  "episode": [
+   "The god's name and the name Mexica",
+   "Euhemerism and colonial polemic"
+  ],
+  "text_nahuatl": "ximomauhti Huitzitlê opochmayeê ca yehuatl in motoca inic TiHuitzilopochtli ximoyollali amo ximomauhti … niman mochintin onech ilhuiquê otitlacneli macehuale Huitzitle opochmayeê tiacahuê totetlayecolticahuê",
+  "text_spanish": "Así pues, cuando me hizo llegar (ó me acompañó) nuestro gobernador, nuestro señor, nuestro dios, el que tiene trabajo en guerra, me dijo: « Que no to asustes, oh Uitçitl, oh zurdo; de veras, este mismo (será) tu nombre, de modo que tú (serás) Uitçilopoxtli; consuélate (ó regocíjate) … De modo que luego me dijeron todos: « Recibiste favor, oh vasallo, oh Uitçitl, oh zurdo, oh valiente, oh servidor nuestro …",
+  "summary_en": "In the vision “our leader, our god, the warrior” (yaotequihua) tells him: “Do not be afraid, Huitzitl, left-handed one; this is your name: you are Huitzilopochtli.” The assembled gods thank him for serving them and for bringing them the hearts and blood of their vassals.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 5 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 69 (Nahuatl), 91 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2v, para. 131 (first paragraph so numbered).",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v"
+   },
+   {
+    "label": "Paso p. 69",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n33/mode/1up"
+   },
+   {
+    "label": "Paso p. 91",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n55/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-04",
+   "CAS-05",
+   "CAS-29"
+  ],
+  "page_fields": {
+   "sec": "I-5",
+   "tf": "2v",
+   "tp": "131 (first paragraph so numbered)",
+   "pn": "69",
+   "spp": "91",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capit. 5",
+   "chap": "cap. 5",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    69,
+    91
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  }
+ },
+ {
+  "id": "CAS-26",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 5: Farewell, bones and bundle",
+  "book": null,
+  "chapter": "cap. 5",
+  "folio": "Temoa, fol. 2v",
+  "page": "Paso y Troncoso 1908, pp. 91–92",
+  "locator": "Part I, ch. 5 (Farewell, bones and bundle), cap. 5; Paso y Troncoso 1908, pp. 91–92",
+  "title": "Death in five days, in the sign of Mictlantecuhtli",
+  "tags": [
+   "tetz",
+   "cal",
+   "migr"
+  ],
+  "themes": [
+   "Tetzauhteotl & tlacatecolotl",
+   "Calendar & stars",
+   "Migration & Aztlan"
+  ],
+  "episode": [
+   "Death of the leader Huitzilopochtli; bones and bundle"
+  ],
+  "text_nahuatl": "ca otamechcahualtiquê in michtlatlamaliztli ihuan in occequintin yoyolimê patlantinemi … Auh inic timitzicnelia ca zan macuililhuitl in timiquiz icemilhuitlapohualpan in Mictlan Teuctli",
+  "text_spanish": "Y por eso mucho bien te hicimos, y tambien ciertamente á todos (vosotros) os hicimos dejar la caza del pescado y de las otras animalias que andan volando. … Y para que nosotros te hagamos bién, de verdad, no más (dentro de) 5 días morirás en su signo del señor de los muertos (Miktlanteuktli).",
+  "summary_en": "The gods recall that they ordered Tetzauhteotl to bring him and the Mecitin out of Aztlan, and that they made them give up fishing and fowling. As a favour, he will die within five days, in the day-sign of Mictlantecuhtli.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 5 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 69 (Nahuatl), 91–92 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2v, para. 131–132.",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v"
+   },
+   {
+    "label": "Paso p. 69",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n33/mode/1up"
+   },
+   {
+    "label": "Paso p. 91",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n55/mode/1up"
+   },
+   {
+    "label": "Paso p. 92",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n56/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-25",
+   "CAS-27"
+  ],
+  "page_fields": {
+   "sec": "I-5",
+   "tf": "2v",
+   "tp": "131–132",
+   "pn": "69",
+   "spp": "91–92",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capit. 5",
+   "chap": "cap. 5",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    69,
+    91,
+    92
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  },
+  "why_included": "The gods' speech is addressed to Huitzilopoch, who is named in CAS-25."
+ },
+ {
+  "id": "CAS-27",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 5: Farewell, bones and bundle",
+  "book": null,
+  "chapter": "cap. 5",
+  "folio": "Temoa, fol. 2v",
+  "page": "Paso y Troncoso 1908, p. 92",
+  "locator": "Part I, ch. 5 (Farewell, bones and bundle), cap. 5; Paso y Troncoso 1908, p. 92",
+  "title": "The god in his bones; the bundle on the temple",
+  "tags": [
+   "bundle",
+   "temple",
+   "tetz"
+  ],
+  "themes": [
+   "Bones, bundle & cult",
+   "Temple & priests",
+   "Tetzauhteotl & tlacatecolotl"
+  ],
+  "episode": [
+   "Teomamaque, bundle and carried god",
+   "Death of the leader Huitzilopochtli; bones and bundle"
+  ],
+  "text_nahuatl": "ca in momiyoitic in moquaxical itic ca oncan motlaliz ca oncan mopampatlatoz iuhquimma zan oncan tiyoltica … ma tepetlacalco quitocacan in monacayo oncan oc nauhxihuitl onoz in momiyo occenca palani tlalli mocuepa in monacayo catel oncan tiquinnotzaz in motetlayecolticahuan tlenamacaque in iquac mitzquixtilizque niman topco quimilco quitiemazque in momiyo momozticpac teocalticpac quitlalizquê qualcan yeccan onoz in iquimillo in itopyo in momiyo",
+  "text_spanish": "Y sin embargo, aunque tú morirás, para que junto, cerca de nosotros esté tu espíritu, de verdad no te apartarás con este motivo de nuestro principal, el dios de asombro (Tetçauhtéotl), cierto en el interior de tus huesos, dentro de tu cráneo, de veras allí se pondrá; cierto allí, por causa de tí, hablará semejantemente; allí no más estás viviendo … mándales así (mismo) que cuando acabe tu espíritu, cuando hayas muerto, en urna de piedra entierren tu cuerpo: allí todavia 4 años estará echada tu osamenta, hasta que se pudra (mucho) y se convierta en tierra tu carne; cierto empero allí citarás á tus servidores los incensadores (Tlenamakake) cuando te saquen (los huesos): luego en funda, en envoltorio depositarán tu osamenta; en lo alto del adoratorio, en lo alto del templo la pondrán; en lugar bueno y plácido estará asentado su envoltorio, su funda de tu osamenta.",
+  "summary_en": "Although he will die, Tetzauhteotl will not leave him: the god will settle inside his bones and skull and speak from there. His body is to lie in a stone chest (tepetlacalli) for four years. Then the fire priests are to take out the bones, wrap them in a bag and bundle (topco quimilco) and set the bundle on top of the temple.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 5 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 69–70 (Nahuatl), 92 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2v, para. 133.",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v"
+   },
+   {
+    "label": "Paso p. 69",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n33/mode/1up"
+   },
+   {
+    "label": "Paso p. 70",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n34/mode/1up"
+   },
+   {
+    "label": "Paso p. 92",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n56/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-28",
+   "CAS-29"
+  ],
+  "page_fields": {
+   "sec": "I-5",
+   "tf": "2v",
+   "tp": "133",
+   "pn": "69–70",
+   "spp": "92",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capit. 5",
+   "chap": "cap. 5",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    69,
+    70,
+    92
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  },
+  "why_included": "The gods' speech is addressed to Huitzilopoch, who is named in CAS-25 and CAS-29."
+ },
+ {
+  "id": "CAS-28",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 5: Farewell, bones and bundle",
+  "book": null,
+  "chapter": "cap. 5",
+  "folio": "Temoa, fol. 2v",
+  "page": "Paso y Troncoso 1908, p. 92",
+  "locator": "Part I, ch. 5 (Farewell, bones and bundle), cap. 5; Paso y Troncoso 1908, p. 92",
+  "title": "Copal for the ixiptla",
+  "tags": [
+   "bundle",
+   "temple",
+   "sacr"
+  ],
+  "themes": [
+   "Bones, bundle & cult",
+   "Temple & priests",
+   "Sacrifice & offerings"
+  ],
+  "episode": [
+   "Teomamaque, bundle and carried god",
+   "Death of the leader Huitzilopochtli; bones and bundle"
+  ],
+  "text_nahuatl": "Auh momoztlae mitztlayecoltizquê in copalli ic mitzpopochhuizquê inic mixpan tlenamacazque yeica ca tiixiptla in toteachcauh tetzauhteotl ihuan ca no oncan yez xochitl iyetl",
+  "text_spanish": "Y día con día te servirán con incienso (Kopalli), te sahumarán; de modo que incensarán en presencia tuya, porque, cierto, (eres) tu su semejanza de nuestro principal el dios agorero (Tetçauhtéotl); y también, de verdad, allí estará la flor, el tabaco …",
+  "summary_en": "He is to be served daily with copal and incense, flowers and tobacco, because he is the ixiptla of Tetzauhteotl. The priests will draw blood from their ears, arms, chests and shins. When the god wants something, the priests (tlamacazque, tlenamacaque, papahuaque) will tell the people.",
+  "named_or_inferred": "inferred",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 5 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 70 (Nahuatl), 92 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2v, para. 134 (first paragraph so numbered).",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v"
+   },
+   {
+    "label": "Paso p. 70",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n34/mode/1up"
+   },
+   {
+    "label": "Paso p. 92",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n56/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-27",
+   "CAS-29"
+  ],
+  "page_fields": {
+   "sec": "I-5",
+   "tf": "2v",
+   "tp": "134 (first paragraph so numbered)",
+   "pn": "70",
+   "spp": "92",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capit. 5",
+   "chap": "cap. 5",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    70,
+    92
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  },
+  "why_included": "The gods' speech is addressed to Huitzilopoch (CAS-25, CAS-29)."
+ },
+ {
+  "id": "CAS-29",
+  "source": "castillo",
+  "work": "Historia de la venida de los mexicanos",
+  "part": "Part I, ch. 5: Farewell, bones and bundle",
+  "book": null,
+  "chapter": "cap. 5",
+  "folio": "Temoa, fol. 2v",
+  "page": "Paso y Troncoso 1908, p. 93",
+  "locator": "Part I, ch. 5 (Farewell, bones and bundle), cap. 5; Paso y Troncoso 1908, p. 93",
+  "title": "“They will call you Huitzilopochtli Tetzauhteotl”",
+  "tags": [
+   "euhem",
+   "tetz"
+  ],
+  "themes": [
+   "Man made god & colonial framing",
+   "Tetzauhteotl & tlacatecolotl"
+  ],
+  "episode": [
+   "The god's name and the name Mexica",
+   "Euhemerism and colonial polemic"
+  ],
+  "text_nahuatl": "Auh noihuan ic timitzicnelia inic tehuatl tiez in titetzauhteotl canozo tiixiptla inic mitztocayotizque Huitzilopochtli tetzauhteotl O ca zan quicacque inic oninahuatiloc Auh ca yehuatl zan noye namechnahuatia ca nel ye ni ixiptla oninochiuh in Toteouh in tetzauhteotl",
+  "text_spanish": "Y también por eso nosotros te favorecemos para que tu seas, oh tu, dios de asombro (Tetçauhtéotl); ello es así, tú (eres) su semejanza; de modo que te llamarán Uitçilopoxtli Tetçauhtéotl: ¡ o ! de verdad vosotros oísteis cuanto me fué mandado. — Así es que ya no más esto mismo también os mando; pues así es, ya yo me hice su semejanza de nuestro dios Tetçauhteotl …",
+  "summary_en": "The gods' last words: “you will be Tetzauhteotl, or his ixiptla, and they will call you Huitzilopochtli Tetzauhteotl.” Huitzilopoch tells his people: “I have become the ixiptla of our god Tetzauhteotl.” The gods also told him he would reach 160 years. The Nahuatl copy breaks off here.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la venida de los mexicanos”, cap. 5 (BnF, Mexicain 263), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 70 (Nahuatl), 93 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 2v, para. 134–135.",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v",
+  "source_links": [
+   {
+    "label": "Temoa fol. 2v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/2v"
+   },
+   {
+    "label": "Paso p. 70",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n34/mode/1up"
+   },
+   {
+    "label": "Paso p. 93",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n57/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-04",
+   "CAS-25",
+   "CAS-27"
+  ],
+  "page_fields": {
+   "sec": "I-5",
+   "tf": "2v",
+   "tp": "134–135",
+   "pn": "70",
+   "spp": "93",
+   "tr": "paso",
+   "ms": "BnF, Mexicain 263",
+   "head": "Capit. 5",
+   "chap": "cap. 5",
+   "wk": "Historia de la venida de los mexicanos",
+   "pg": [
+    70,
+    93
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  },
+  "edition_note": "Paso, p. 93: “aquí se interrumpe la copia del texto náuatl en el Ms. mex. 263”. Part I of the surviving text ends here."
+ },
+ {
+  "id": "CAS-30",
+  "source": "castillo",
+  "work": "Historia de la conquista",
+  "part": "Part II, ch. 37: The flight from Mexico",
+  "book": null,
+  "chapter": "cap. 37",
+  "folio": "BnF, Mexicain 305, fols. 78v–79r",
+  "page": "Paso y Troncoso 1908, p. 101",
+  "locator": "Part II, ch. 37 (The flight from Mexico), cap. 37; Paso y Troncoso 1908, p. 101",
+  "title": "The gold “belonging to Huitsilopochtli”",
+  "tags": [
+   "conq"
+  ],
+  "themes": [
+   "Conquest"
+  ],
+  "episode": [
+   "Conquest of 1519–1521"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "Capit. 37 (2.ª Parte): En que se refiere como se cogieron y se repartieron los españoles todo el oro que estaba junto perteneciente á Huitsilopochtli y á Moteuhsoma, y como se ausentaron de noche, y murieron muchos en el paraje de Tulteca Acaloco.",
+  "summary_en": "Heading of Part II, ch. 37 in Pichardo's Spanish: the Spaniards seize and share out the gold “belonging to Huitzilopochtli and Moteuczoma”, leave by night, and many die at Tolteca Acaloco.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la conquista,” cap. 37, Spanish version by José Pichardo (BnF, Mexicain 305, fols. 78v–79r), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 101.",
+  "source_link": "https://archive.org/details/fragmentosdelao00castgoog/page/n65/mode/1up",
+  "source_links": [
+   {
+    "label": "Paso p. 101",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n65/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-31",
+   "CAS-32",
+   "CAS-33"
+  ],
+  "page_fields": {
+   "sec": "II-37",
+   "tf": "",
+   "tp": "",
+   "pn": "",
+   "spp": "101",
+   "tr": "pich",
+   "ms": "BnF, Mexicain 305, fols. 78v–79r",
+   "head": "Capit. 37 (2.ª Parte)",
+   "chap": "cap. 37",
+   "wk": "Historia de la conquista",
+   "pg": [
+    101
+   ],
+   "spanish_version": "Pichardo's Spanish version"
+  },
+  "edition_note": "No Nahuatl survives for this chapter. Paso: “Traduce aquí Pichardo todo el capítulo sin poner un solo vocablo del texto mexicano.” The wording is Pichardo's Spanish version, not Castillo's Nahuatl."
+ },
+ {
+  "id": "CAS-31",
+  "source": "castillo",
+  "work": "Historia de la conquista",
+  "part": "Part II, ch. 37: The flight from Mexico",
+  "book": null,
+  "chapter": "cap. 37",
+  "folio": "BnF, Mexicain 305, fols. 78v–79r",
+  "page": "Paso y Troncoso 1908, p. 101",
+  "locator": "Part II, ch. 37 (The flight from Mexico), cap. 37; Paso y Troncoso 1908, p. 101",
+  "title": "Thrown down from on top of Huitsilopochtli",
+  "tags": [
+   "conq",
+   "temple"
+  ],
+  "themes": [
+   "Conquest",
+   "Temple & priests"
+  ],
+  "episode": [
+   "Conquest of 1519–1521"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "Y después, quando los capitanes mexicanos los despeñaron de donde se havian subido encima de Huitsilopochtli, y los echaron de allá á todos los que se havian subido.",
+  "summary_en": "Before the flight, Mexica captains hurl down the Spaniards who had climbed up “on top of Huitzilopochtli”, that is, his temple. Earlier in the chapter Pichardo's text recalls that the Spaniards had killed Mexica treacherously while they were celebrating their feast.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la conquista,” cap. 37, Spanish version by José Pichardo (BnF, Mexicain 305, fols. 78v–79r), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 101.",
+  "source_link": "https://archive.org/details/fragmentosdelao00castgoog/page/n65/mode/1up",
+  "source_links": [
+   {
+    "label": "Paso p. 101",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n65/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-30",
+   "CAS-34"
+  ],
+  "page_fields": {
+   "sec": "II-37",
+   "tf": "",
+   "tp": "",
+   "pn": "",
+   "spp": "101",
+   "tr": "pich",
+   "ms": "BnF, Mexicain 305, fols. 78v–79r",
+   "head": "Capit. 37 (2.ª Parte)",
+   "chap": "cap. 37",
+   "wk": "Historia de la conquista",
+   "pg": [
+    101
+   ],
+   "spanish_version": "Pichardo's Spanish version"
+  },
+  "edition_note": "Pichardo's Spanish; no Nahuatl survives for this chapter."
+ },
+ {
+  "id": "CAS-32",
+  "source": "castillo",
+  "work": "Historia de la conquista",
+  "part": "Part II, ch. 37: The flight from Mexico",
+  "book": null,
+  "chapter": "cap. 37",
+  "folio": "BnF, Mexicain 305, fols. 78v–79r",
+  "page": "Paso y Troncoso 1908, p. 102",
+  "locator": "Part II, ch. 37 (The flight from Mexico), cap. 37; Paso y Troncoso 1908, p. 102",
+  "title": "Priests keeping watch on Huitsilopochtli",
+  "tags": [
+   "conq",
+   "temple"
+  ],
+  "themes": [
+   "Conquest",
+   "Temple & priests"
+  ],
+  "episode": [
+   "Conquest of 1519–1521"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "Pero quando llegó la media noche, ninguno hablaba en voz alta, y los sacerdotes incensadores y ayunadores que estaban encima del Huitsilopochtli guardándolo, por todas partes los centinelas de los Tlaxcaltecas y los de los españoles cuidaban con mucha diligencia que nadie gritase ni hablase en voz alta …",
+  "summary_en": "The night of the flight: incense-offering and fasting priests are on top of the Huitzilopochtli temple, keeping watch over it.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la conquista,” cap. 37, Spanish version by José Pichardo (BnF, Mexicain 305, fols. 78v–79r), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 102.",
+  "source_link": "https://archive.org/details/fragmentosdelao00castgoog/page/n66/mode/1up",
+  "source_links": [
+   {
+    "label": "Paso p. 102",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n66/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-33"
+  ],
+  "page_fields": {
+   "sec": "II-37",
+   "tf": "",
+   "tp": "",
+   "pn": "",
+   "spp": "102",
+   "tr": "pich",
+   "ms": "BnF, Mexicain 305, fols. 78v–79r",
+   "head": "Capit. 37 (2.ª Parte)",
+   "chap": "cap. 37",
+   "wk": "Historia de la conquista",
+   "pg": [
+    102
+   ],
+   "spanish_version": "Pichardo's Spanish version"
+  },
+  "edition_note": "Pichardo's Spanish; no Nahuatl survives for this chapter."
+ },
+ {
+  "id": "CAS-33",
+  "source": "castillo",
+  "work": "Historia de la conquista",
+  "part": "Part II, ch. 37: The flight from Mexico",
+  "book": null,
+  "chapter": "cap. 37",
+  "folio": "BnF, Mexicain 305, fols. 78v–79r",
+  "page": "Paso y Troncoso 1908, pp. 102–103",
+  "locator": "Part II, ch. 37 (The flight from Mexico), cap. 37; Paso y Troncoso 1908, pp. 102–103",
+  "title": "The cry from his temple: “el portentoso Huitsilopochtli”",
+  "tags": [
+   "conq",
+   "temple"
+  ],
+  "themes": [
+   "Conquest",
+   "Temple & priests"
+  ],
+  "episode": [
+   "Conquest of 1519–1521"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "… y en el mismo momento un hombre empezó á gritar encima del templo de Huitsilopochtli, y su grito se oyó en todas partes, de suerte que le oyeron todos los mexicanos y tlatilulcas porque es bien notorio y público que quando da un grito el portentoso Huitsilopochtli, todos generalmente lo oyen, y he aquí lo que dijo con sus gritos: “Capitanes mexicanos, ya se salen vuestros enemigos, corred á las canoas de guerra.”",
+  "summary_en": "A woman fetching water raises the alarm. At once a man shouts from the top of Huitzilopochtli's temple and is heard everywhere, “because it is well known that when the portentoso Huitzilopochtli gives a cry, everyone hears it”. He calls the Mexica captains to the war canoes.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la conquista,” cap. 37, Spanish version by José Pichardo (BnF, Mexicain 305, fols. 78v–79r), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 102–103.",
+  "source_link": "https://archive.org/details/fragmentosdelao00castgoog/page/n66/mode/1up",
+  "source_links": [
+   {
+    "label": "Paso p. 102",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n66/mode/1up"
+   },
+   {
+    "label": "Paso p. 103",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n67/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-32",
+   "CAS-30"
+  ],
+  "page_fields": {
+   "sec": "II-37",
+   "tf": "",
+   "tp": "",
+   "pn": "",
+   "spp": "102–103",
+   "tr": "pich",
+   "ms": "BnF, Mexicain 305, fols. 78v–79r",
+   "head": "Capit. 37 (2.ª Parte)",
+   "chap": "cap. 37",
+   "wk": "Historia de la conquista",
+   "pg": [
+    102,
+    103
+   ],
+   "spanish_version": "Pichardo's Spanish version"
+  },
+  "edition_note": "Pichardo's Spanish; no Nahuatl survives for this chapter. A short phrase on p. 102 (the feast of Tlazopilli) is marked by Paso as struck out in Pichardo's manuscript; it is not part of this excerpt."
+ },
+ {
+  "id": "CAS-34",
+  "source": "castillo",
+  "work": "Historia de la conquista",
+  "part": "Part II, ch. 39: Toxcatl",
+  "book": null,
+  "chapter": "cap. 39",
+  "folio": "BnF, Mexicain 305, fols. 78r, 86v",
+  "page": "Paso y Troncoso 1908, p. 103",
+  "locator": "Part II, ch. 39 (Toxcatl), cap. 39; Paso y Troncoso 1908, p. 103",
+  "title": "Toxcatl: the massacre in his courtyard",
+  "tags": [
+   "conq",
+   "temple",
+   "cal"
+  ],
+  "themes": [
+   "Conquest",
+   "Temple & priests",
+   "Calendar & stars"
+  ],
+  "episode": [
+   "Conquest of 1519–1521",
+   "Toxcatl massacre (1520)"
+  ],
+  "text_nahuatl": null,
+  "text_spanish": "… luego Toxcatl, y en este mes, en la fiesta de Toxcatl fué quando los Españoles mataron á los capitanes mexicanos que estaban bailando en el patio de Huitsilopochtli …",
+  "summary_en": "In Pichardo's run through the twenty-day months in ch. 39: in Toxcatl, at its feast, the Spaniards killed the Mexica captains who were dancing in the courtyard of Huitzilopochtli.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la conquista,” cap. 39, Spanish version by José Pichardo (BnF, Mexicain 305, fols. 78r, 86v), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 103.",
+  "source_link": "https://archive.org/details/fragmentosdelao00castgoog/page/n67/mode/1up",
+  "source_links": [
+   {
+    "label": "Paso p. 103",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n67/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-31"
+  ],
+  "page_fields": {
+   "sec": "II-39",
+   "tf": "",
+   "tp": "",
+   "pn": "",
+   "spp": "103",
+   "tr": "pich",
+   "ms": "BnF, Mexicain 305, fols. 78r, 86v",
+   "head": "Capit. 39 (2.ª Parte)",
+   "chap": "cap. 39",
+   "wk": "Historia de la conquista",
+   "pg": [
+    103
+   ],
+   "spanish_version": "Pichardo's Spanish version"
+  },
+  "edition_note": "Paso prints only the passages of Pichardo's Spanish that go beyond the surviving Nahuatl fragments of this chapter. Those Nahuatl fragments (translated by Paso, pp. 95–96) do not name Huitzilopochtli."
+ },
+ {
+  "id": "CAS-35",
+  "source": "castillo",
+  "work": "Historia de la conquista",
+  "part": "Part II, ch. 69: Calendar fragment",
+  "book": null,
+  "chapter": "cap. 69",
+  "folio": "Temoa, fol. 0v",
+  "page": "Paso y Troncoso 1908, p. 98",
+  "locator": "Part II, ch. 69 (Calendar fragment), cap. 69; Paso y Troncoso 1908, p. 98",
+  "title": "Teoyaotlatohua Huitzilopochtli: stars of the left-handed",
+  "tags": [
+   "cal",
+   "war"
+  ],
+  "themes": [
+   "Calendar & stars",
+   "War & rulership"
+  ],
+  "episode": [
+   "Festivals and calendar"
+  ],
+  "text_nahuatl": "Quitoa nican tlatoa iz cicitlaltin quintocayotia Teoyaotlatohua Huitzilopochtli ihuan in quitocayotia Teoyaomiqui Quitoa oncan tlacati in iciuhca teopochtia tiacauhti auh ye ce iciuhca yaomiqui",
+  "text_spanish": "….Dicen que aquí hablan (ó dominan) las estrellas que llaman Teoyaotlá'toua Uitçilopoxtli, y también la que llaman Teoyaomiki. — Dicen (que los que) allí nacen, prestamente se hacen zurdos, se hacen valientes, y empero pronto mueren en guerra.",
+  "summary_en": "Calendar fragment for the 15th trecena: it is governed by the “stars” called Teoyaotlatohua Huitzilopochtli and Teoyaomiqui. Those born then quickly become left-handed and brave, but soon die in war.",
+  "named_or_inferred": "named",
+  "check_note": null,
+  "citation": "Cristóbal del Castillo, “Historia de la conquista”, cap. 69 (fragment of the 15th trecena, after León y Gama, no. 27), in Fragmentos de la obra general sobre historia de los mexicanos, trans. Francisco del Paso y Troncoso (Florence: Tipografía de Salvador Landi, 1908), 76 (Nahuatl), 98 (Spanish). Nahuatl text after the Temoa transcription (UNAM, Instituto de Investigaciones Bibliográficas), fol. 0v, para. 84.",
+  "source_link": "http://temoa.iib.unam.mx/castillo-cristobal-del/0v",
+  "source_links": [
+   {
+    "label": "Temoa fol. 0v",
+    "url": "http://temoa.iib.unam.mx/castillo-cristobal-del/0v"
+   },
+   {
+    "label": "Paso p. 76",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n40/mode/1up"
+   },
+   {
+    "label": "Paso p. 98",
+    "url": "https://archive.org/details/fragmentosdelao00castgoog/page/n62/mode/1up"
+   }
+  ],
+  "images": [],
+  "related": [
+   "CAS-05"
+  ],
+  "page_fields": {
+   "sec": "II-69",
+   "tf": "0v",
+   "tp": "84",
+   "pn": "76",
+   "spp": "98",
+   "tr": "paso",
+   "ms": "León y Gama, no. 27 (Paso's source note)",
+   "head": "After cap. 69 (15.ª trecena)",
+   "chap": "cap. 69",
+   "wk": "Historia de la conquista",
+   "pg": [
+    76,
+    98
+   ],
+   "spanish_version": "trans. Paso y Troncoso"
+  },
+  "edition_note": "Paso: “La copia de Pichardo se interrumpe aquí en el Ms. mex. 306 … El fragmento que sigue, de la 15.ª trecena, es de Gama n.º 27.” Paso prints it at the end of cap. 69."
+ }
+]
